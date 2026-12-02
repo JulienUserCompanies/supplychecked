@@ -42,22 +42,35 @@ const nav = [
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap"
       rel="stylesheet"
     />
     {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+    <script is:inline>
+      (function () {
+        try {
+          if (localStorage.getItem('sc-theme') === 'light') {
+            document.documentElement.setAttribute('data-theme', 'light');
+          }
+        } catch (e) {}
+      })();
+    </script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="wrap">
         <a class="wordmark" href="/">
-          <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="1.5" y="5" width="23" height="17" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 13l4 4 7-8" fill="none" stroke="#b8841f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="1.5" y="5" width="23" height="17" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 13l4 4 7-8" fill="none" stroke="var(--accent)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <span>Supply<b>Checked</b></span>
         </a>
         <nav class="nav" aria-label="Main">
           {nav.map((n) => <a href={n.href} aria-current={path.startsWith(n.href) ? 'page' : undefined}>{n.label}</a>)}
         </nav>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to light theme">
+          <svg class="i-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2.5v2.5M12 19v2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M2.5 12h2.5M19 12h2.5M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg>
+          <svg class="i-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5a8.5 8.5 0 1 1-9.5-9.5 7 7 0 0 0 9.5 9.5Z"/></svg>
+        </button>
         <a class="hdr-cta" href="/#brief">Send a brief</a>
       </div>
     </header>
@@ -92,5 +105,28 @@ const nav = [
       <div class="wrap"><p class="ftr-legal">{site.name} is run by {site.legal} Contact: <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a></p></div>
     </footer>
     {/* Analytics consent banner intentionally omitted until this site has its own Clarity project ID — don't reuse CopackIndex's. */}
+    <script is:inline>
+      (function () {
+        var btn = document.getElementById('theme-toggle');
+        if (!btn) return;
+        function isLight() {
+          return document.documentElement.getAttribute('data-theme') === 'light';
+        }
+        function sync() {
+          btn.setAttribute('aria-label', isLight() ? 'Switch to dark theme' : 'Switch to light theme');
+        }
+        sync();
+        btn.addEventListener('click', function () {
+          if (isLight()) {
+            document.documentElement.removeAttribute('data-theme');
+            try { localStorage.setItem('sc-theme', 'dark'); } catch (e) {}
+          } else {
+            document.documentElement.setAttribute('data-theme', 'light');
+            try { localStorage.setItem('sc-theme', 'light'); } catch (e) {}
+          }
+          sync();
+        });
+      })();
+    </script>
   </body>
 </html>

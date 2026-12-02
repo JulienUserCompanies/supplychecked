@@ -375,6 +375,7 @@ form.lead .consent input { margin-top: 0.3rem; }
 .announce .tag { font-family: var(--mono); }
 .hp-hero h1 { font-weight: 800; letter-spacing: -0.035em; }
 .underline-accent { border-bottom: 4px solid var(--accent); }
+.hp-hero h1 .underline-accent { white-space: nowrap; }
 .finder-card label { font-family: var(--mono); text-transform: uppercase; font-weight: 500; color: var(--muted); font-size: 0.72rem; }
 .finder-stats { font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.04em; font-size: 0.68rem; }
 .cta-band .kicker { color: #f2b77a; font-family: var(--mono); }

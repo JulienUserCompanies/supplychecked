@@ -1,0 +1,20 @@
+---
+import Base from '../../layouts/Base.astro';
+import { regions } from '../../lib/data.mjs';
+const byCountry = Object.entries(regions.reduce((m, r) => ((m[r.country] ??= []).push(r), m), {}));
+---
+<Base title="Forwarders by region" description="Find AEO-verified customs agents and freight forwarders near you, by region across the UK and EU.">
+  <div class="wrap">
+    <p class="crumbs"><a href="/">Home</a> / By region</p>
+    <h1>Forwarders by region</h1>
+    <p class="lede">Being close to your port, airport or border crossing can matter for lead times and site visits.</p>
+    {byCountry.map(([country, rs]) => (
+      <section class="section">
+        <h2>{country}</h2>
+        <ul class="place-grid">
+          {rs.map((r) => <li><a href={`/regions/${r.slug}/`}><span>{r.name}</span><span class="n">{r.items.length}</span></a></li>)}
+        </ul>
+      </section>
+    ))}
+  </div>
+</Base>

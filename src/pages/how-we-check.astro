@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../site.config.mjs';
+---
+<Base title="How we check listings" description="Where our forwarder details come from, how often we check them, and how to read the AEO status we show.">
+  <div class="wrap">
+    <p class="crumbs"><a href="/">Home</a> / How we check</p>
+    <h1>How we check listings</h1>
+    <div class="prose">
+      <p>Every forwarder on {site.name} links to the page its details came from, and shows the date we last checked it.</p>
+      <h2>Who we list</h2>
+      <p>We only list a business when its own website, HMRC's published AEO data or a company registry shows it holds, or has publicly stated it holds, Authorised Economic Operator status, or is a BIFA member offering customs clearance or freight forwarding. Businesses that only move freight domestically with no customs or AEO role aren't included.</p>
+      <h2>Where the details come from</h2>
+      <ul>
+        <li><strong>The forwarder's own pages:</strong> what it specialises in, the modes it covers and the AEO status it states.</li>
+        <li><strong>HMRC's published AEO data and registers:</strong> the list of customs agents and express operators holding UK AEO status.</li>
+        <li><strong>Company registers:</strong> Companies House in the UK, to confirm the business exists and find a registered address.</li>
+        <li><strong>Trade bodies:</strong> BIFA (British International Freight Association) and FIATA membership, where stated.</li>
+      </ul>
+      <h2>AEO status</h2>
+      <p>We show AEO status as the company or the source states it. AEOC is Customs Simplification, AEOS is Security and Safety, and AEOF combines both. AEO status is audited by HMRC and can be suspended or withdrawn, so always ask for current confirmation before you sign. When a listing says "AEO not stated", it means we found no AEO claim in the sources we checked, not that the business definitely lacks it.</p>
+      <h2>How often we check</h2>
+      <p>We add and re-check listings every week. If a business closes or stops operating in this niche, it comes off the index.</p>
+      <h2>What we never do</h2>
+      <ul>
+        <li>We don't sell AEO status or change facts for featured listings. Featured listings are always labelled.</li>
+        <li>We don't publish reviews we can't verify.</li>
+        <li>We don't bulk-scrape a register whose terms forbid reselling its data — every listing is built from the company's own site or a public source.</li>
+      </ul>
+    </div>
+  </div>
+</Base>

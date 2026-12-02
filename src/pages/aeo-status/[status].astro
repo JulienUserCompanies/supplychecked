@@ -1,0 +1,20 @@
+---
+import Base from '../../layouts/Base.astro';
+import Index from '../../components/Index.astro';
+import { aeoStatusPages, aeoTypeName } from '../../lib/data.mjs';
+
+export function getStaticPaths() {
+  return aeoStatusPages.map((c) => ({ params: { status: c.slug }, props: { c } }));
+}
+const { c } = Astro.props;
+const full = aeoTypeName(c.key);
+---
+<Base title={`${c.key} forwarders`} description={`${c.items.length} customs agents and freight forwarders that state ${c.key} status. ${full !== c.key ? full + '.' : ''}`}>
+  <div class="wrap">
+    <p class="crumbs"><a href="/">Home</a> / <a href="/aeo-status/">AEO status</a> / {c.key}</p>
+    <h1>{c.key} forwarders</h1>
+    <p class="lede">{c.items.length} forwarders that state {c.key}{full !== c.key ? ` (${full})` : ''}.</p>
+    <Index items={c.items} />
+    <p class="small muted" style="margin-top:1rem">Listed as stated by the forwarder or its source. AEO status is audited by HMRC and can be suspended or withdrawn, so ask for current confirmation before you sign.</p>
+  </div>
+</Base>

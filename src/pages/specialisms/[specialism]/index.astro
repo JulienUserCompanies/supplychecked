@@ -1,0 +1,23 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Index from '../../../components/Index.astro';
+import Search from '../../../components/Search.astro';
+import { specialisms } from '../../../lib/data.mjs';
+
+export function getStaticPaths() {
+  return specialisms.map((t) => ({ params: { specialism: t.slug }, props: { t } }));
+}
+const { t } = Astro.props;
+const aeo = [...new Set(t.items.flatMap((c) => c.aeoTypes || []))];
+const heading = t.plural.charAt(0).toUpperCase() + t.plural.slice(1);
+---
+<Base title={`${heading} in the UK and EU`} description={`${t.items.length} ${t.plural} in the UK and EU. ${t.blurb} Compare AEO status and region.`}>
+  <div class="wrap">
+    <p class="crumbs"><a href="/">Home</a> / <a href="/specialisms/">By specialism</a> / {t.name}</p>
+    <h1>{heading}</h1>
+    <p class="lede">{t.blurb}</p>
+    {aeo.length > 0 && <p class="small">AEO status held here: {aeo.join(', ')}.</p>}
+    {t.items.length > 1 && <Search target={`spec-${t.slug}`} count={t.items.length} />}
+    <div style="margin-top:1.25rem"><Index items={t.items} id={`spec-${t.slug}`} /></div>
+  </div>
+</Base>

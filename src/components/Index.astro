@@ -1,0 +1,33 @@
+---
+import { specialismName } from '../lib/data.mjs';
+interface Props { items: any[]; id?: string; emptyText?: string }
+const { items, id, emptyText = 'No forwarders listed here yet. New ones are added every week.' } = Astro.props;
+---
+{items.length === 0 ? (
+  <p class="register empty-note muted">{emptyText}</p>
+) : (
+  <ul class="register" id={id}>
+    {items.map((c) => {
+      const text = [c.name, c.company, c.city, c.region, c.postcode, ...(c.specialisms || []).map(specialismName), ...(c.modes || []), ...(c.aeoTypes || [])].join(' ').toLowerCase();
+      return (
+        <li data-text={text}>
+          <a class="row" href={`/forwarders/${c.slug}/`}>
+            <span class="row-name">
+              {c.name}
+              <span class="row-provider">{(c.specialisms || []).map(specialismName).join(' · ')}</span>
+            </span>
+            <span class="row-meta place">{c.city ? `${c.city}, ${c.postcode}` : c.region}<span class="row-provider">{c.region}</span></span>
+            <span class="row-meta treat">{(c.modes || []).slice(0, 4).join(', ')}</span>
+            <span class="row-certs">
+              {(c.aeoTypes || []).length ? (
+                (c.aeoTypes || []).slice(0, 3).map((k) => <span class="cert">{k}</span>)
+              ) : (
+                <span class="cert none">AEO not stated</span>
+              )}
+            </span>
+          </a>
+        </li>
+      );
+    })}
+  </ul>
+)}

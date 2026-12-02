@@ -1,0 +1,96 @@
+---
+import Consent from '../components/Consent.astro';
+import '../styles/global.css';
+import { site } from '../site.config.mjs';
+
+interface Props {
+  title: string;
+  description?: string;
+  jsonLd?: object | object[];
+  noindex?: boolean;
+  lang?: string;
+}
+const { title, description = site.description, jsonLd, noindex = false, lang = 'en-GB' } = Astro.props;
+const canonical = new URL(Astro.url.pathname, site.url).href;
+const fullTitle = title === site.name ? `${site.name}: ${site.tagline}` : `${title} | ${site.name}`;
+const path = Astro.url.pathname;
+const nav = [
+  { href: '/forwarders/', label: 'Forwarders' },
+  { href: '/specialisms/', label: 'By specialism' },
+  { href: '/regions/', label: 'By region' },
+  { href: '/aeo-status/', label: 'AEO status' },
+  { href: '/guides/', label: 'Guides' },
+  { href: '/for-forwarders/', label: 'For forwarders' },
+];
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:site_name" content={site.name} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="wordmark" href="/">
+          <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="1.5" y="5" width="23" height="17" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 13l4 4 7-8" fill="none" stroke="#b8841f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Supply<b>Checked</b></span>
+        </a>
+        <nav class="nav" aria-label="Main">
+          {nav.map((n) => <a href={n.href} aria-current={path.startsWith(n.href) ? 'page' : undefined}>{n.label}</a>)}
+        </nav>
+        <a class="hdr-cta" href="/#brief">Send a brief</a>
+      </div>
+    </header>
+    <main id="main">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap cols">
+        <div>
+          <p><strong>{site.name}</strong> is an independent index. We don't move freight or clear customs ourselves, and listings are not endorsements. Every listing shows where its details came from and when we last checked them.</p>
+        </div>
+        <div>
+          <ul>
+            <li><a href="/forwarders/">All forwarders</a></li>
+            <li><a href="/specialisms/">By specialism</a></li>
+            <li><a href="/regions/">By region</a></li>
+            <li><a href="/countries/">By country</a></li>
+            <li><a href="/aeo-status/">By AEO status</a></li>
+            <li><a href="/guides/">Guides</a></li>
+          </ul>
+        </div>
+        <div>
+          <ul>
+            <li><a href="/how-we-check/">How we check listings</a></li>
+            <li><a href="/for-forwarders/">List or update your business</a></li>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/privacy/">Privacy</a></li>
+            <li><button type="button" class="cookie-link" data-cookie-settings>Cookie settings</button></li>
+          </ul>
+        </div>
+      </div>
+      <div class="wrap"><p class="ftr-legal">{site.name} is run by {site.legal} Contact: <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a></p></div>
+    </footer>
+    {/* Analytics consent banner intentionally omitted until this site has its own Clarity project ID — don't reuse CopackIndex's. */}
+  </body>
+</html>

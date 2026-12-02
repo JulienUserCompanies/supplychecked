@@ -1,0 +1,21 @@
+---
+import Base from '../../layouts/Base.astro';
+import Index from '../../components/Index.astro';
+import { liveCountries, regions } from '../../lib/data.mjs';
+
+export function getStaticPaths() {
+  return liveCountries.map((country) => ({ params: { country: country.slug }, props: { country } }));
+}
+const { country } = Astro.props;
+const where = country.name === 'United Kingdom' ? 'the UK' : country.name;
+const regs = regions.filter((r) => r.country === country.name);
+---
+<Base title={`Forwarders in ${where}`} description={`${country.items.length} AEO-verified customs agents and freight forwarders in ${where}.`}>
+  <div class="wrap">
+    <p class="crumbs"><a href="/">Home</a> / <a href="/countries/">By country</a> / {country.name}</p>
+    <h1>Forwarders in {where}</h1>
+    <p class="lede">{country.items.length} customs agents and freight forwarders listed in {where}.</p>
+    {regs.length > 1 && <p class="small">Regions: {regs.map((r, i) => <>{i > 0 && ' · '}<a href={`/regions/${r.slug}/`}>{r.name}</a> ({r.items.length})</>)}</p>}
+    <div style="margin-top:1.25rem"><Index items={country.items} /></div>
+  </div>
+</Base>

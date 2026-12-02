@@ -1,0 +1,98 @@
+---
+import Base from '../../layouts/Base.astro';
+import Index from '../../components/Index.astro';
+import EnquiryForm from '../../components/EnquiryForm.astro';
+import { site } from '../../site.config.mjs';
+import { forwarders, specialismName, aeoTypeName, formatDate, place, host } from '../../lib/data.mjs';
+
+export function getStaticPaths() {
+  return forwarders.map((c) => ({ params: { slug: c.slug }, props: { c } }));
+}
+const { c } = Astro.props;
+const specs = (c.specialisms || []).map(specialismName);
+const similar = forwarders.filter((x) => x.slug !== c.slug && x.specialisms.some((k) => c.specialisms.includes(k))).slice(0, 5);
+const title = `${c.name}: ${specs.join(', ').toLowerCase()} in ${c.city || c.region}`;
+const description = `${c.name} in ${c.city ? c.city + ', ' : ''}${c.region}. ${specs.join(', ')}.${c.aeoTypes?.length ? ` AEO status stated: ${c.aeoTypes.join(', ')}.` : ' No AEO status stated.'}`;
+const addressLine = [c.address, c.city, c.postcode].filter(Boolean).join(', ');
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: c.company || c.name,
+  url: new URL(`/forwarders/${c.slug}/`, site.url).href,
+  address: { '@type': 'PostalAddress', ...(c.address ? { streetAddress: c.address } : {}), ...(c.city ? { addressLocality: c.city } : {}), addressRegion: c.region, ...(c.postcode ? { postalCode: c.postcode } : {}), addressCountry: c.country },
+  ...(c.phone ? { telephone: c.phone } : {}),
+  ...(c.website ? { sameAs: [c.website] } : {}),
+};
+---
+<Base title={title} description={description} jsonLd={jsonLd}>
+  <div class="wrap">
+    <p class="crumbs"><a href="/">Home</a> / <a href={`/regions/${c.regionSlug}/`}>{c.region}</a> / {c.name}</p>
+    <header class="clinic-head">
+      <div>
+        <p class="spec" style="margin:0 0 .4rem">{specs.join(' · ')}</p>
+        <h1>{c.name}</h1>
+        <p class="muted" style="margin:0">{addressLine || c.region} · {c.region}</p>
+      </div>
+      <div class="cert-list" aria-label="AEO status stated">
+        {(c.aeoTypes || []).length ? c.aeoTypes.map((k) => <span class="cert">{k}</span>) : <span class="cert none">No AEO status stated</span>}
+      </div>
+    </header>
+
+    <div class="layout-2">
+      <div>
+        <h2>What they do</h2>
+        <p>{c.services}</p>
+
+        <h2>Specification</h2>
+        <dl class="facts">
+          <dt>Specialisms</dt><dd>{specs.join(', ')}</dd>
+          <dt>Modes / services</dt><dd>{(c.modes || []).join(', ')}</dd>
+          <dt>AEO status</dt>
+          <dd>
+            {(c.aeoTypes || []).length ? (
+              <ul style="margin:0;padding-left:1.1rem">{c.aeoTypes.map((k) => <li>{k} — {aeoTypeName(k)}</li>)}</ul>
+            ) : 'None stated in the sources we checked. Ask for current AEO certificate details.'}
+          </dd>
+        </dl>
+
+        <h2>Contact</h2>
+        <dl class="facts">
+          <dt>Company</dt><dd>{c.company}</dd>
+          <dt>Location</dt><dd>{addressLine || c.region}, {c.country}</dd>
+          {c.phone && <><dt>Phone</dt><dd><a href={`tel:${c.phone.replace(/\s/g, '')}`}>{c.phone}</a></dd></>}
+          {c.website && <><dt>Website</dt><dd><a href={c.website} rel="nofollow noopener" target="_blank">{host(c.website)}</a></dd></>}
+        </dl>
+
+        <p class="small muted">
+          Details from {c.sources.map((s, i) => <>{i > 0 && ', '}<a href={s} rel="nofollow noopener" target="_blank">{host(s)}</a></>)}. Last checked {formatDate(c.checked)}.
+          AEO status is as stated by the company or the source we checked; ask for current confirmation before you sign.
+          Is something out of date? <a href="/for-forwarders/">Tell us</a>.
+        </p>
+      </div>
+
+      <aside>
+        <div class="panel">
+          <h2>Send an enquiry</h2>
+          <EnquiryForm item={c} />
+        </div>
+        <div class="panel">
+          <h2>Questions to ask</h2>
+          <ul class="small" style="padding-left:1.1rem;margin:0">
+            <li>Can you confirm your current AEO certificate number and type (AEOC, AEOS or AEOF)?</li>
+            <li>Which ports, airports and modes do you cover for my routes?</li>
+            <li>What are your lead times for customs clearance and for a first shipment?</li>
+            <li>Do you hold BIFA or FIATA membership, and professional indemnity cover?</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+
+    {similar.length > 0 && (
+      <section class="section">
+        <div class="section-head"><h2>Similar forwarders</h2><a href="/forwarders/">See all</a></div>
+        <Index items={similar} />
+      </section>
+    )}
+  </div>
+</Base>

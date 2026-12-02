@@ -1,0 +1,43 @@
+---
+import Base from '../../layouts/Base.astro';
+import Index from '../../components/Index.astro';
+import { getCollection, render } from 'astro:content';
+import { site } from '../../site.config.mjs';
+import { forwarders, formatDate } from '../../lib/data.mjs';
+
+export async function getStaticPaths() {
+  const guides = await getCollection('guides', (g) => !g.data.draft);
+  return guides.map((g) => ({ params: { slug: g.id }, props: { g } }));
+}
+const { g } = Astro.props;
+const { Content } = await render(g);
+const related = forwarders
+  .filter((c) => (!g.data.specialism || c.specialisms.includes(g.data.specialism)) && (!g.data.region || c.regionSlug === g.data.region))
+  .slice(0, 5);
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: g.data.title,
+  description: g.data.description,
+  datePublished: g.data.date.toISOString(),
+  dateModified: (g.data.updated ?? g.data.date).toISOString(),
+  publisher: { '@type': 'Organization', name: site.name },
+  mainEntityOfPage: new URL(`/guides/${g.id}/`, site.url).href,
+};
+---
+<Base title={g.data.title} description={g.data.description} jsonLd={jsonLd}>
+  <div class="wrap">
+    <p class="crumbs"><a href="/">Home</a> / <a href="/guides/">Guides</a></p>
+    <article>
+      <h1 style="max-width:22ch">{g.data.title}</h1>
+      <p class="muted small">{g.data.updated ? `Updated ${formatDate(g.data.updated)}` : formatDate(g.data.date)}</p>
+      <div class="prose"><Content /></div>
+    </article>
+    {related.length > 0 && (
+      <section class="section">
+        <div class="section-head"><h2>Forwarders in the index</h2><a href="/forwarders/">All forwarders</a></div>
+        <Index items={related} />
+      </section>
+    )}
+  </div>
+</Base>

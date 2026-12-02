@@ -1,0 +1,20 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Index from '../../../components/Index.astro';
+import { regions, specialisms } from '../../../lib/data.mjs';
+
+export function getStaticPaths() {
+  return regions.map((r) => ({ params: { region: r.slug }, props: { r } }));
+}
+const { r } = Astro.props;
+const here = specialisms.map((t) => ({ ...t, n: r.items.filter((c) => c.specialisms.includes(t.slug)).length })).filter((t) => t.n > 0);
+---
+<Base title={`Forwarders in ${r.name}`} description={`${r.items.length} customs agents and freight forwarders in ${r.name}: ${here.map((t) => t.name.toLowerCase()).join(', ')}. Compare AEO status.`}>
+  <div class="wrap">
+    <p class="crumbs"><a href="/">Home</a> / <a href="/regions/">By region</a> / {r.name}</p>
+    <h1>Forwarders in {r.name}</h1>
+    <p class="lede">{r.items.length} {r.items.length === 1 ? 'forwarder' : 'forwarders'} listed in {r.name}.</p>
+    {here.length > 0 && <p class="small">Specialisms here: {here.map((t, i) => <>{i > 0 && ', '}<a href={`/specialisms/${t.slug}/`}>{t.name}</a> ({t.n})</>)}</p>}
+    <Index items={r.items} />
+  </div>
+</Base>

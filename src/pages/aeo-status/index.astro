@@ -1,0 +1,14 @@
+---
+import Base from '../../layouts/Base.astro';
+import { aeoStatusPages, aeoTypeName, MIN_LISTINGS } from '../../lib/data.mjs';
+---
+<Base title="Forwarders by AEO status" description="Find customs agents and freight forwarders that state AEOC, AEOS or AEOF Authorised Economic Operator status.">
+  <div class="wrap">
+    <p class="crumbs"><a href="/">Home</a> / AEO status</p>
+    <h1>Forwarders by AEO status</h1>
+    <p class="lede">AEO status types stated by at least {MIN_LISTINGS} forwarders. Read <a href="/how-we-check/">how we check</a> to see what each type means.</p>
+    <ul class="prose">
+      {aeoStatusPages.map((c) => <li><a href={`/aeo-status/${c.slug}/`}>{c.key}</a> ({c.items.length}){aeoTypeName(c.key) !== c.key && <span class="muted"> · {aeoTypeName(c.key)}</span>}</li>)}
+    </ul>
+  </div>
+</Base>

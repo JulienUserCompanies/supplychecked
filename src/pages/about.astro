@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../site.config.mjs';
+---
+<Base title="About" description={`About ${site.name}, an independent index of AEO-verified customs agents and freight forwarders in the UK and EU.`}>
+  <div class="wrap">
+    <p class="crumbs"><a href="/">Home</a> / About</p>
+    <h1>About {site.name}</h1>
+    <div class="prose">
+      <p>HMRC publishes a list of businesses holding Authorised Economic Operator (AEO) status, but it's a flat, unsearchable spreadsheet with no filtering by specialism or region. {site.name} gathers AEO-holding customs agents and freight forwarders into one searchable index, with what each one specialises in, its AEO status and where the details came from.</p>
+      <p>We are independent. We don't move freight or clear customs ourselves, a listing is not an endorsement, and you should always ask for current AEO certificate confirmation yourself before you commit.</p>
+      <p>We earn money from clearly labelled featured listings and from passing on enquiries when you ask us to. Neither changes the facts we show.</p>
+      {site.operator && <p>{site.name} is run by {site.operator}.</p>}
+    </div>
+  </div>
+</Base>

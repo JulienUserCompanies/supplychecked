@@ -1,0 +1,168 @@
+---
+import Base from '../layouts/Base.astro';
+import Index from '../components/Index.astro';
+import LeadExtras from '../components/LeadExtras.astro';
+import Newsletter from '../components/Newsletter.astro';
+import { getCollection } from 'astro:content';
+import { site } from '../site.config.mjs';
+import { forwarders, regions, specialisms, specialismName, formatDate, lastChecked, place } from '../lib/data.mjs';
+
+const example = forwarders.find((c) => (c.aeoTypes || []).length >= 1) ?? forwarders[0];
+const guides = (await getCollection('guides', (g) => !g.data.draft)).sort((a, b) => +b.data.date - +a.data.date).slice(0, 3);
+const modes = [...new Set(forwarders.flatMap((c) => c.modes || []))].sort();
+const icons = {
+  'customs-clearance': 'M60 40h40v12H60zM50 56h60v46a10 10 0 0 1-10 10H60a10 10 0 0 1-10-10z M70 70h20v20H70z',
+  'air-freight': 'M44 74l72-34-18 34 18 34-72-34zM80 74h0',
+  'sea-freight': 'M40 90h80l-10 20H50zM50 90V60h60v30M60 60V46h40v14',
+  'road-freight': 'M34 92h92M46 92V68h50l16 16v8M46 68V54h30v14 M70 100a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM124 100a8 8 0 1 0 0-16 8 8 0 0 0 0 16z',
+  warehousing: 'M40 60l40-26 40 26v40H40zM60 100V70h20v30',
+};
+const faqs = [
+  { q: 'What does AEO status actually mean?', a: 'Authorised Economic Operator status is an HMRC-audited mark showing a business meets high standards of customs compliance, record-keeping and (for AEOS/AEOF) supply chain security. It can mean faster customs clearance and fewer checks.', href: '/how-we-check/' },
+  { q: 'AEOC, AEOS or AEOF — what is the difference?', a: 'AEOC covers customs simplifications. AEOS covers security and safety. AEOF combines both and is the highest tier. Each listing shows which the forwarder states.' },
+  { q: 'Does it cost anything?', a: 'No. Importers and exporters never pay. Forwarders can pay for clearly labelled featured listings.' },
+  { q: 'Do you check AEO status yourselves?', a: 'We show what the company or a public source states, with the source and the date we checked. Always ask for current confirmation before you sign.', href: '/how-we-check/' },
+];
+const jsonLd = [
+  { '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: site.url, potentialAction: { '@type': 'SearchAction', target: `${site.url}/forwarders/?q={query}`, 'query-input': 'required name=query' } },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<Base title={site.name} jsonLd={jsonLd}>
+  <div class="wrap">
+    <section class="hp-hero">
+      <div>
+        <p class="spec">Customs agents · Freight forwarders · AEO-verified · UK and EU</p>
+        <h1 style="max-width:none">Clear customs<br />with someone checked.</h1>
+        <p class="lede">Find a customs agent or freight forwarder with Authorised Economic Operator (AEO) status, filtered by specialism and region.</p>
+        <form class="finder" action="/forwarders/" method="get" role="search">
+          <div class="modes" role="group" aria-label="Start with">
+            <span class="mode" aria-pressed="true">Browse forwarders</span>
+            <a class="mode" aria-pressed="false" href="#brief">Send a brief, we match you</a>
+          </div>
+          <div class="fields">
+            <label>Specialism
+              <select name="q">{specialisms.map((t) => <option value={t.name}>{t.name}</option>)}</select>
+            </label>
+            <label>Mode<select name="t"><option value="">Any mode</option>{modes.map((f) => <option>{f}</option>)}</select></label>
+          </div>
+          <button class="btn-accent" type="submit">Show matching forwarders</button>
+        </form>
+        <ul class="reassure"><li>Free for importers and exporters</li><li>Every listing links to its source</li></ul>
+      </div>
+      <div class="hero-side">
+        <div class="visual" aria-hidden="true">
+          <svg viewBox="0 0 520 240" preserveAspectRatio="xMidYMid slice">
+            <rect width="520" height="240" fill="#d7dee7"/>
+            <rect x="0" y="168" width="520" height="22" fill="#141e2b"/>
+            {[0, 1, 2, 3, 4, 5, 6].map((i) => <g><rect x={30 + i * 70} y="104" width="34" height="64" rx="4" fill={i === 3 ? '#b8841f' : '#17395c'}/><rect x={38 + i * 70} y="92" width="18" height="14" rx="2" fill="#141e2b"/></g>)}
+            {[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map((i) => <circle cx={20 + i * 40} cy="179" r="5" fill="#d7dee7"/>)}
+            <rect x="300" y="24" width="190" height="52" rx="4" fill="#fff" stroke="#141e2b" stroke-width="2"/>
+            <rect x="314" y="40" width="90" height="8" rx="2" fill="#141e2b"/>
+            <rect x="314" y="56" width="140" height="6" rx="2" fill="#a7b2bf"/>
+          </svg>
+        </div>
+        {example && (
+          <article class="sample">
+            <p class="label">Listing</p>
+            <p class="name"><a href={`/forwarders/${example.slug}/`}>{example.name}</a></p>
+            <p class="where">{place(example) || example.region} · {example.region}</p>
+            <p class="cert-list" style="margin:.75rem 0 0">{(example.aeoTypes || []).map((k) => <span class="cert">{k}</span>)}</p>
+            <p class="small" style="margin:.6rem 0 0">{(example.modes || []).join(' · ')}</p>
+          </article>
+        )}
+      </div>
+    </section>
+  </div>
+
+  <div class="stats-band">
+    <div class="wrap stats">
+      <div><p class="n">{forwarders.length}</p><p>forwarders in the index</p></div>
+      <div><p class="n">{specialisms.length}</p><p>specialisms: customs, air, sea, road, warehousing</p></div>
+      <div><p class="n">{regions.length}</p><p>regions covered so far</p></div>
+      <div><p class="n">£0</p><p>for importers and exporters, always</p></div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <section class="section" style="padding-top:4rem" aria-labelledby="h-cats">
+      <h2 id="h-cats">What do you need moved or cleared?</h2>
+      <ul class="cat-tiles">
+        {specialisms.map((t) => (
+          <li><a href={`/specialisms/${t.slug}/`}>
+            <span class="pic" aria-hidden="true"><svg viewBox="0 0 160 120" preserveAspectRatio="xMidYMid meet"><path d={icons[t.slug]} fill="none" stroke="#17395c" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/></svg></span>
+            <strong>{t.name}<span class="n">{t.items.length}</span></strong>
+            <p>{t.blurb}</p>
+          </a></li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="h-steps">
+      <h2 id="h-steps">From brief to booked in three steps</h2>
+      <ol class="steps3">
+        <li><h3>Describe your shipment</h3><p>Mode, route, commodity, and whether you need AEO-level customs handling.</p></li>
+        <li><h3>Shortlist forwarders</h3><p>Filter the index by specialism, AEO status and region, then compare listings.</p></li>
+        <li><h3>Confirm and book</h3><p>Check their current AEO certificate, agree terms, then book your first shipment.</p></li>
+      </ol>
+    </section>
+
+    <section class="section" id="brief">
+      <div class="cta-band">
+        <div>
+          <p class="kicker">Free for importers and exporters</p>
+          <h2>{site.inbox ? 'One brief. Three to five forwarders.' : 'Find a forwarder for your shipment'}</h2>
+          <p>{site.inbox ? 'Stop cold-emailing freight companies. Fill in one brief and the right forwarders come to you.' : 'Tell us what you need moved and see the forwarders whose specialisms fit it.'}</p>
+        </div>
+        {site.inbox ? (
+          <form action="/api/lead" method="post">
+            <LeadExtras kind="brief" />
+            <label>What you need<input name="product" required placeholder="e.g. customs clearance for sea freight imports" /></label>
+            <label>Specialism<select name="category">{specialisms.map((t) => <option>{t.name}</option>)}</select></label>
+            <label>Volume<select name="run_size"><option>One-off shipment</option><option>Occasional shipments</option><option>Regular / weekly shipments</option><option>High volume</option><option>Not sure yet</option></select></label>
+            <label>AEO status needed<input name="certifications" placeholder="e.g. AEOF, or not sure" /></label>
+            <label>Your name<input name="name" required autocomplete="name" /></label>
+            <label>Work email<input name="email" type="email" required autocomplete="email" /></label>
+            <label class="full">Company and route (optional)<input name="brand" placeholder="e.g. your company name, importing from the EU" /></label>
+            <label class="full" style="display:flex;gap:.5rem;align-items:start;font-weight:400"><input type="checkbox" name="consent" required style="width:auto;flex:none;margin-top:.25rem" /> <span>I agree to {site.name} sending my brief to matching forwarders so they can contact me. <a href="/privacy/">Privacy</a></span></label>
+            <button class="btn-accent full" type="submit">Send my brief</button>
+          </form>
+        ) : (
+          <form action="/forwarders/" method="get">
+            <label>Specialism<input name="q" placeholder="e.g. customs clearance, air freight" /></label>
+            <label>Region<select name="t"><option value="">Anywhere</option>{regions.map((r) => <option>{r.name}</option>)}</select></label>
+            <button class="btn-accent full" type="submit">Find forwarders</button>
+          </form>
+        )}
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="h-list">
+      <div class="section-head"><h2 id="h-list">In the index</h2><a href="/forwarders/">See all {forwarders.length}</a></div>
+      <Index items={forwarders.slice(0, 6)} />
+      <p class="small muted" style="margin-top:.75rem">Last checked {formatDate(lastChecked)}.</p>
+    </section>
+
+    <section class="section two-col" aria-label="Guides and questions">
+      <div>
+        <div class="section-head"><h2>Guides for importers and exporters</h2><a href="/guides/">All guides</a></div>
+        <ul class="guide-cards">
+          {guides.map((g) => <li><a href={`/guides/${g.id}/`}><span class="thumb" aria-hidden="true"></span><span><strong>{g.data.title}</strong><span class="d">{g.data.description}</span></span></a></li>)}
+        </ul>
+      </div>
+      <div class="faq">
+        <h2>Questions people ask</h2>
+        {faqs.map((f) => <details><summary>{f.q}</summary><p>{f.a} {f.href && <a href={f.href}>Read more</a>}</p></details>)}
+      </div>
+    </section>
+
+    <Newsletter title="New forwarders, monthly" text="Who's newly AEO-verified, by specialism and region." topic="new-forwarders" />
+
+    <section class="section" aria-labelledby="h-regions">
+      <div class="section-head"><h2 id="h-regions">By region</h2><a href="/regions/">All regions</a></div>
+      <ul class="place-grid">
+        {regions.map((r) => <li><a href={`/regions/${r.slug}/`}><span>{r.name}</span><span class="n">{r.items.length}</span></a></li>)}
+      </ul>
+    </section>
+  </div>
+</Base>

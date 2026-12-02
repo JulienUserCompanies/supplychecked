@@ -1,0 +1,41 @@
+---
+import { site } from '../site.config.mjs';
+import LeadExtras from './LeadExtras.astro';
+interface Props { item: any }
+const { item: c } = Astro.props;
+---
+{site.inbox ? (
+  <form class="lead" method="post" action="/api/lead">
+    <LeadExtras kind="enquiry" target={c.slug} />
+    <input type="hidden" name="forwarder" value={c.name} />
+    <label>Your name<input name="name" required autocomplete="name" /></label>
+    <label>Work email<input name="email" type="email" required autocomplete="email" /></label>
+    <label>Company<input name="brand" autocomplete="organization" /></label>
+    <label>What you need
+      <select name="product">
+        {site.specialisms.map((t) => <option>{t.name}</option>)}
+        <option>Something else</option>
+      </select>
+    </label>
+    <label>Route or volume (roughly)
+      <select name="run_size">
+        <option>One-off shipment</option>
+        <option>Occasional shipments</option>
+        <option>Regular / weekly shipments</option>
+        <option>High volume</option>
+        <option>Not sure yet</option>
+      </select>
+    </label>
+    <label>What you need<textarea name="message" rows="4" placeholder="Route, mode, commodity, timing"></textarea></label>
+    <label class="consent"><input type="checkbox" name="consent" required /> <span>I agree to {site.name} passing my details to {c.name} so they can reply. See our <a href="/privacy/">privacy notice</a>.</span></label>
+    <button class="button" type="submit">Send my enquiry</button>
+    <p class="small muted" style="margin:0">Don't share commercially confidential shipment details here before you've agreed terms with the forwarder.</p>
+  </form>
+) : (
+  <div>
+    <p class="small">Contact the forwarder directly to ask about your shipment.</p>
+    {c.phone && <p><a class="button" href={`tel:${c.phone.replace(/\s/g, '')}`}>Call {c.phone}</a></p>}
+    {c.website && <p><a class="button secondary" href={c.website} rel="nofollow noopener" target="_blank">Visit their website</a></p>}
+    {!c.phone && !c.website && <p><a class="button secondary" href={c.sources[0]} rel="nofollow noopener" target="_blank">See their contact details</a></p>}
+  </div>
+)}

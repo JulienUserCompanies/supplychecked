@@ -1,0 +1,20 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../site.config.mjs';
+import ListingForm from '../components/ListingForm.astro';
+const mail = site.contactEmail;
+---
+<Base title="For forwarders" description={`List your customs agency or freight forwarding business on ${site.name}, correct your details, or feature your listing.`}>
+  <div class="wrap">
+    <p class="crumbs"><a href="/">Home</a> / For forwarders</p>
+    <h1>For forwarders</h1>
+    <div class="prose">
+      <p>Importers and exporters use {site.name} to find AEO-verified customs agents and freight forwarders. Your basic listing is free, and you can't pay to change the facts we show.</p>
+      <h2>Get listed or correct your details</h2>
+      <p>Send us your specialisms, modes covered, current AEO status and a link to the page that shows it. We check and update listings within a week.</p>
+      <h2>Feature your business</h2>
+      <p>A featured listing puts you at the top of your specialism and region pages, shows your capabilities in more detail, and sends enquiries from importers and exporters, with their route and volume, straight to you. Featured listings are always labelled.</p>
+    </div>
+    <div style="margin-top:1.5rem"><ListingForm business="Company" button="Send to the SupplyChecked team" /></div>
+  </div>
+</Base>

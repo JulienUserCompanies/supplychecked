@@ -3,7 +3,7 @@ import Base from '../../layouts/Base.astro';
 import { regions } from '../../lib/data.mjs';
 const byCountry = Object.entries(regions.reduce((m, r) => ((m[r.country] ??= []).push(r), m), {}));
 ---
-<Base title="Forwarders by region" description="Find AEO-verified customs agents and freight forwarders near you, by region across the UK and EU.">
+<Base title="Forwarders by region" description="Find AEO-verified customs agents and freight forwarders near you, by region, worldwide.">
   <div class="wrap">
     <p class="crumbs"><a href="/">Home</a> / By region</p>
     <h1>Forwarders by region</h1>

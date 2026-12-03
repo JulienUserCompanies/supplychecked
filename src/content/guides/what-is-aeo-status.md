@@ -4,11 +4,13 @@ description: "What Authorised Economic Operator status means, the three types (A
 date: 2026-12-02
 ---
 
-Authorised Economic Operator (AEO) status is a mark awarded by HMRC (and the equivalent customs authority in the EU) to businesses that meet set standards for customs compliance, record-keeping, financial solvency and, for two of the three types, supply chain security. It is not automatic and not permanent: HMRC audits holders periodically, and status can be suspended or withdrawn.
+Authorised Economic Operator (AEO) status is a mark awarded by a country's customs authority — HMRC in the UK, the equivalent authority in each EU member state, and national customs administrations elsewhere running an equivalent "trusted trader" scheme — to businesses that meet set standards for customs compliance, record-keeping, financial solvency and, for two of the three types, supply chain security. It is not automatic and not permanent: the issuing authority audits holders periodically, and status can be suspended or withdrawn.
 
 ## The three types
 
-- **AEOC (Customs Simplification)** — the holder meets HMRC's standards for customs compliance and record-keeping, and can access certain customs simplifications.
+The AEOC/AEOS/AEOF naming comes from the EU and UK systems; many other countries run an equivalent scheme under the World Customs Organization's SAFE Framework, often with mutual recognition agreements between them.
+
+- **AEOC (Customs Simplification)** — the holder meets the authority's standards for customs compliance and record-keeping, and can access certain customs simplifications.
 - **AEOS (Security and Safety)** — the holder meets standards for the physical and procedural security of their premises and supply chain, which can mean fewer safety and security checks at the border.
 - **AEOF (Full)** — combines both AEOC and AEOS. It's the highest tier and the one most large shippers look for in a customs partner.
 

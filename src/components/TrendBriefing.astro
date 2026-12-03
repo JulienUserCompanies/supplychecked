@@ -1,0 +1,317 @@
+---
+// "Trade & Customs Trends" briefing panel. Same layout as Confhunt's Industry
+// Perspectives (share row, editor's summary accordion, data panel with a
+// period/measure switcher, snapshot line, disclosure), but built for one
+// documented trend rather than a debate: the left column groups the key data
+// points by source, the right column charts them. Content comes from the
+// frontmatter of src/content/trends/*.md.
+interface Item { name: string; role?: string; stat: string; note: string; source: string }
+interface Group { label: string; items: Item[] }
+interface View { key: string; label: string; total?: number }
+interface Row { label: string; [k: string]: string | number }
+interface Axis { label: string; min: number; max: number; mid: number; midLabel?: string; unit?: string; ticks?: number[] }
+interface Point { label: string; short: string; x: number; [k: string]: string | number }
+interface Chart {
+  type?: 'bars' | 'quadrant';
+  title: string; subtitle?: string; views: View[]; source?: string;
+  rows?: Row[];
+  x?: Axis; y?: Axis; quadrants?: { tl: string; tr: string; bl: string; br: string }; points?: Point[];
+}
+interface Props {
+  title: string;
+  headline?: string;
+  headlineLabel?: string;
+  summary: Group[];
+  chart: Chart;
+  snapshot: string;
+  disclosure: string;
+}
+const { title, headline, headlineLabel, summary, chart, snapshot, disclosure } = Astro.props;
+const first = chart.views[0];
+const max = 100;
+const isQuad = chart.type === 'quadrant';
+const X = chart.x!, Y = chart.y!;
+const px = (v: number) => ((v - X?.min) / (X?.max - X?.min)) * 100;
+const py = (v: number) => 100 - ((v - Y?.min) / (Y?.max - Y?.min)) * 100;
+const fmtY = (v: number) => `${v > 0 ? '+' : ''}${v.toFixed(1)}${Y?.unit ?? ''}`;
+---
+<div class="tb" data-trend>
+  <div class="tb-share">
+    <span class="tb-eyebrow">Share with a colleague:</span>
+    <a class="tb-icon" aria-label="Email this page" data-mail={`Trade & Customs Trends: ${title}`} href="#">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+    </a>
+    <button class="tb-icon" type="button" aria-label="Copy link" data-copy>
+      <svg class="i-link" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>
+      <svg class="i-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>
+    </button>
+  </div>
+
+  <div class="tb-grid">
+    <section class="tb-card tb-summary" aria-labelledby="tb-sum">
+      <h2 id="tb-sum">Editor’s summary</h2>
+      {summary.map((g) => (
+        <div class="tb-group">
+          <div class="tb-group-label">{g.label} ({g.items.length})</div>
+          {g.items.map((it, i) => (
+            <details open={i === 0 && g === summary[0]}>
+              <summary><span class="tb-dot" aria-hidden="true"></span>{it.name}</summary>
+              <div class="tb-body">
+                {it.role && <div class="tb-role">{it.role}</div>}
+                <div class="tb-stat">{it.stat}</div>
+                <div class="tb-note">{it.note}</div>
+                <a class="tb-src" href={it.source} target="_blank" rel="noopener noreferrer">Source ↗</a>
+              </div>
+            </details>
+          ))}
+        </div>
+      ))}
+      <div class="tb-foot">Trade & Customs Trends is published by SupplyChecked.</div>
+    </section>
+
+    <section class="tb-card tb-chart" aria-labelledby="tb-chart-title">
+      <span class="tb-badge">The data</span>
+      {headline && (
+        <div class="tb-headline"><span class="tb-big">{headline}</span><span class="tb-big-label">{headlineLabel}</span></div>
+      )}
+      <h2 id="tb-chart-title" class="tb-chart-title">{chart.title}</h2>
+      {chart.subtitle && <p class="tb-sub">{chart.subtitle}</p>}
+
+{isQuad ? (
+<Fragment>
+      <div class="tb-switch" role="group" aria-label="Period">
+        {chart.views.map((v, i) => (
+          <button type="button" data-view={v.key} aria-pressed={i === 0 ? 'true' : 'false'}>{v.label}</button>
+        ))}
+      </div>
+      <span class="tb-plot-hint">+ Click the map to plot your market</span>
+
+      <div class="tb-q-wrap">
+        <div class="tb-q-ylabel">{Y.label} ↑</div>
+        <div class="tb-q" data-quad data-xmin={X.min} data-xmax={X.max} data-ymin={Y.min} data-ymax={Y.max} data-xunit={X.unit ?? ''} data-yunit={Y.unit ?? ''}>
+          <div class="tb-q-vline" style={`left:${px(X.mid)}%`}></div>
+          <div class="tb-q-hline" style={`top:${py(Y.mid)}%`}></div>
+          <div class="tb-q-label tl">{chart.quadrants?.tl}</div>
+          <div class="tb-q-label tr">{chart.quadrants?.tr}</div>
+          <div class="tb-q-label bl">{chart.quadrants?.bl}</div>
+          <div class="tb-q-label br">{chart.quadrants?.br}</div>
+          {(Y.ticks ?? []).map((t) => <span class="tb-q-ytick" style={`top:${py(t)}%`}>{fmtY(t)}</span>)}
+          {(chart.points ?? []).map((pt) => (
+            <div class="tb-pt" tabindex="0" data-pt style={`left:${px(pt.x)}%;top:${py(Number(pt[first.key]))}%`}
+              {...Object.fromEntries(chart.views.map((v) => [`data-${v.key}`, String(pt[v.key])]))}>
+              <span class="tb-pt-dot"></span>
+              <span class={`tb-pt-lab${pt.labelPos ? ` ${pt.labelPos}` : ''}`}>{pt.short}</span>
+              <span class="tb-pt-tip"><b>{pt.label}</b><br />Share {pt.x}{X.unit}<br />Change <span data-chg>{fmtY(Number(pt[first.key]))}</span></span>
+            </div>
+          ))}
+          <div class="tb-you" data-you hidden><span class="tb-you-dot"></span><span class="tb-you-lab">You</span></div>
+        </div>
+        <div class="tb-q-xaxis">
+          {(X.ticks ?? []).map((t) => <span style={`left:${px(t)}%`}>{t}{X.unit}</span>)}
+        </div>
+        <div class="tb-q-xlabel">{X.label} →</div>
+      </div>
+      <div class="tb-legend">
+        <span><span class="tb-key"></span>Country</span>
+        <span><span class="tb-key tb-key-avg"></span>{X.midLabel}</span>
+        <span class="tb-you-read" data-you-read hidden></span>
+        <button type="button" class="tb-clear" data-clear hidden>Clear your market</button>
+        {chart.source && <span>Source: {chart.source}</span>}
+      </div>
+</Fragment>
+) : (
+<Fragment>
+      <div class="tb-switch" role="group" aria-label="Measure">
+        {chart.views.map((v, i) => (
+          <button type="button" data-view={v.key} aria-pressed={i === 0 ? 'true' : 'false'}>{v.label}</button>
+        ))}
+      </div>
+
+      <ol class="tb-bars">
+        {chart.rows.map((r) => (
+          <li data-row tabindex="0">
+            <span class="tb-bar-label">{r.label}</span>
+            <span class="tb-track">
+              <span class="tb-fill" style={`width:${(Number(r[first.key]) / max) * 100}%`}
+                {...Object.fromEntries(chart.views.map((v) => [`data-${v.key}`, String(r[v.key])]))}></span>
+              {first.total !== undefined && <span class="tb-avg" style={`left:${(first.total / max) * 100}%`} aria-hidden="true"></span>}
+            </span>
+            <span class="tb-val">{r[first.key]}%</span>
+          </li>
+        ))}
+      </ol>
+      <div class="tb-legend">
+        <span><span class="tb-key"></span>Share by country</span>
+        {first.total !== undefined && <span><span class="tb-key tb-key-avg"></span>Six-market total: <b data-total
+          {...Object.fromEntries(chart.views.map((v) => [`data-${v.key}`, String(v.total ?? '')]))}>{first.total}%</b></span>}
+        {chart.source && <span>Source: {chart.source}</span>}
+      </div>
+</Fragment>
+)}
+
+      <div class="tb-snap">{snapshot}</div>
+    </section>
+  </div>
+
+  <p class="tb-disclose"><strong>Interest disclosure.</strong> {disclosure}</p>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-trend]').forEach((root) => {
+    const mail = root.querySelector<HTMLAnchorElement>('[data-mail]');
+    mail?.addEventListener('click', (e) => {
+      e.preventDefault();
+      const s = encodeURIComponent(mail.dataset.mail || document.title);
+      window.location.href = `mailto:?subject=${s}&body=${encodeURIComponent(window.location.href)}`;
+    });
+    const copy = root.querySelector<HTMLButtonElement>('[data-copy]');
+    copy?.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(window.location.href); } catch {}
+      copy.classList.add('done');
+      copy.setAttribute('aria-label', 'Link copied');
+      setTimeout(() => { copy.classList.remove('done'); copy.setAttribute('aria-label', 'Copy link'); }, 1600);
+    });
+    const quad = root.querySelector<HTMLElement>('[data-quad]');
+    const xmin = Number(quad?.dataset.xmin), xmax = Number(quad?.dataset.xmax);
+    const ymin = Number(quad?.dataset.ymin), ymax = Number(quad?.dataset.ymax);
+    const you = root.querySelector<HTMLElement>('[data-you]');
+    const read = root.querySelector<HTMLElement>('[data-you-read]');
+    const clear = root.querySelector<HTMLButtonElement>('[data-clear]');
+    quad?.addEventListener('click', (e) => {
+      if ((e.target as HTMLElement).closest('[data-pt]')) return;
+      const r = quad.getBoundingClientRect();
+      const fx = Math.max(0.02, Math.min(0.98, (e.clientX - r.left) / r.width));
+      const fy = Math.max(0.02, Math.min(0.98, (e.clientY - r.top) / r.height));
+      you!.style.left = `${fx * 100}%`; you!.style.top = `${fy * 100}%`; you!.hidden = false;
+      const sx = xmin + fx * (xmax - xmin), sy = ymax - fy * (ymax - ymin);
+      read!.textContent = `Your market: about ${sx.toFixed(0)}${quad.dataset.xunit} share, ${sy > 0 ? '+' : ''}${sy.toFixed(1)}${quad.dataset.yunit}`;
+      read!.hidden = false; clear!.hidden = false;
+    });
+    clear?.addEventListener('click', () => { you!.hidden = true; read!.hidden = true; clear.hidden = true; });
+    const btns = root.querySelectorAll<HTMLButtonElement>('[data-view]');
+    btns.forEach((b) => b.addEventListener('click', () => {
+      const k = b.dataset.view!;
+      btns.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      root.querySelectorAll<HTMLElement>('[data-row]').forEach((row) => {
+        const fill = row.querySelector<HTMLElement>('.tb-fill');
+        if (!fill) return;
+        const v = fill.dataset[k] || '0';
+        fill.style.width = `${v}%`;
+        row.querySelector('.tb-val')!.textContent = `${v}%`;
+      });
+      const yr = (v: number) => `${v > 0 ? '+' : ''}${v.toFixed(1)}${quad?.dataset.yunit ?? ''}`;
+      root.querySelectorAll<HTMLElement>('[data-pt]').forEach((pt) => {
+        const v = Number(pt.dataset[k]);
+        pt.style.top = `${100 - ((v - ymin) / (ymax - ymin)) * 100}%`;
+        const c = pt.querySelector('[data-chg]'); if (c) c.textContent = yr(v);
+      });
+      const tot = root.querySelector<HTMLElement>('[data-total]');
+      if (tot && tot.dataset[k]) {
+        tot.textContent = `${tot.dataset[k]}%`;
+        root.querySelectorAll<HTMLElement>('.tb-avg').forEach((a) => (a.style.left = `${tot.dataset[k]}%`));
+      }
+    }));
+  });
+</script>
+
+<style>
+  .tb { display: flex; flex-direction: column; gap: 1.5rem; }
+  .tb-share { display: flex; align-items: center; gap: 0.5rem; }
+  .tb-eyebrow, .tb-group-label, .tb-foot, .tb-badge { font-family: var(--mono); font-size: 0.7rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+  .tb-icon { width: 2rem; height: 2rem; display: inline-flex; align-items: center; justify-content: center; border-radius: var(--btn-radius, 999px); border: 1px solid var(--line); background: var(--surface); color: var(--muted); cursor: pointer; padding: 0; }
+  .tb-icon:hover { border-color: var(--ink); color: var(--ink); }
+  .tb-icon .i-check, .tb-icon.done .i-link { display: none; }
+  .tb-icon.done .i-check { display: block; color: var(--brand); }
+
+  .tb-grid { display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: flex-start; }
+  .tb-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--card-radius, 14px); padding: 1.25rem 1.35rem; }
+  .tb-summary { flex: 1 1 18rem; min-width: 0; }
+  .tb-chart { flex: 2 1 22rem; min-width: 0; position: relative; box-shadow: var(--card-shadow, none); }
+  .tb-card h2 { font-size: var(--step-1); margin: 0 0 0.75rem; }
+
+  .tb-group { margin-bottom: 1rem; }
+  .tb-group-label { border-bottom: 1px solid var(--line); padding-bottom: 0.4rem; margin-bottom: 0.15rem; }
+  details { border-bottom: 1px solid var(--line); }
+  details:last-child { border-bottom: 0; }
+  summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 0.6rem; padding: 0.55rem 0; font-weight: 600; font-size: 0.95rem; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: ''; margin-left: auto; width: 0.45rem; height: 0.45rem; border-right: 1.5px solid var(--muted); border-bottom: 1.5px solid var(--muted); transform: rotate(45deg); transition: transform 0.15s; }
+  details[open] summary::after { transform: rotate(-135deg); }
+  .tb-dot { width: 0.6rem; height: 0.6rem; border-radius: 2px; background: var(--brand); flex: none; }
+  .tb-body { padding: 0 0 0.85rem 1.2rem; }
+  .tb-role { font-size: 0.78rem; color: var(--muted); margin-bottom: 0.35rem; }
+  .tb-stat { font-family: var(--serif); font-size: 1.08rem; line-height: 1.4; }
+  .tb-note { font-size: 0.8rem; color: var(--muted); line-height: 1.55; margin-top: 0.4rem; }
+  .tb-src { display: inline-block; margin-top: 0.5rem; font-size: 0.8rem; color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line); }
+  .tb-src:hover { border-color: var(--ink); }
+  .tb-foot { padding-top: 0.5rem; }
+
+  .tb-badge { position: absolute; top: 1.25rem; right: 1.35rem; background: var(--ink); color: var(--surface); padding: 0.35rem 0.8rem; font-weight: 600; border-radius: var(--tag-radius, 0); }
+  .tb-headline { display: flex; align-items: baseline; gap: 0.9rem; flex-wrap: wrap; max-width: 85%; margin-bottom: 1rem; }
+  .tb-big { font-size: clamp(2.75rem, 2rem + 3vw, 4rem); font-weight: 800; letter-spacing: -0.04em; line-height: 1; color: var(--brand); }
+  .tb-big-label { font-family: var(--serif); font-size: 1.05rem; line-height: 1.35; flex: 1 1 14rem; }
+  .tb-chart-title { font-family: var(--serif); font-weight: 600; max-width: 85%; }
+  .tb-sub { font-size: 0.875rem; color: var(--muted); max-width: 52ch; margin: -0.35rem 0 0.9rem; }
+
+  .tb-switch { display: inline-flex; border: 1px solid var(--line); border-radius: var(--pill-radius, 999px); padding: 0.2rem; margin-bottom: 1rem; background: var(--paper); }
+  .tb-switch button { font: inherit; font-size: 0.8rem; font-weight: 600; border: 0; background: transparent; color: var(--muted); padding: 0.35rem 0.9rem; border-radius: var(--pill-radius, 999px); cursor: pointer; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.04em; }
+  .tb-switch button[aria-pressed='true'] { background: var(--ink); color: var(--surface); }
+
+  .tb-bars { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.55rem; }
+  .tb-bars li { display: grid; grid-template-columns: 6.5rem 1fr 3rem; align-items: center; gap: 0.75rem; font-size: 0.875rem; border-radius: 6px; outline-offset: 3px; }
+  .tb-bar-label { font-weight: 600; }
+  .tb-track { position: relative; height: 1.4rem; background: var(--paper); border-radius: 4px; }
+  .tb-fill { position: absolute; inset: 0 auto 0 0; background: var(--brand); border-radius: 4px; transition: width 0.35s ease; }
+  .tb-bars li:hover .tb-fill, .tb-bars li:focus .tb-fill { background: var(--accent); }
+  .tb-avg { position: absolute; top: -0.25rem; bottom: -0.25rem; width: 0; border-left: 2px dashed var(--ink); transition: left 0.35s ease; }
+  .tb-val { font-family: var(--mono); font-size: 0.85rem; text-align: right; }
+  .tb-legend { display: flex; flex-wrap: wrap; gap: 0.4rem 1.1rem; margin-top: 0.9rem; font-size: 0.75rem; color: var(--muted); align-items: center; }
+  .tb-legend > span { display: inline-flex; align-items: center; gap: 0.4rem; }
+  .tb-key { width: 0.7rem; height: 0.7rem; background: var(--brand); border-radius: 2px; display: inline-block; }
+  .tb-key-avg { background: none; border-left: 2px dashed var(--ink); border-radius: 0; width: 0; height: 0.8rem; }
+  .tb-snap { margin-top: 1rem; padding-top: 0.6rem; border-top: 1px solid var(--line); font-size: 0.72rem; line-height: 1.55; color: var(--muted); }
+
+  .tb-plot-hint { font-size: 0.75rem; color: var(--muted); margin-left: 0.75rem; }
+  .tb-q-wrap { position: relative; padding-left: 0; }
+  .tb-q-ylabel, .tb-q-xlabel { font-family: var(--mono); font-size: 0.66rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+  .tb-q-ylabel { margin-bottom: 0.35rem; }
+  .tb-q-xlabel { text-align: right; margin-top: 0.35rem; }
+  .tb-q { position: relative; aspect-ratio: 16 / 11; border: 1px solid var(--line); border-radius: var(--card-radius, 10px); background: var(--paper); cursor: crosshair; }
+  .tb-q-vline { position: absolute; top: 0; bottom: 0; width: 0; border-left: 2px dashed var(--ink); opacity: 0.55; }
+  .tb-q-hline { position: absolute; left: 0; right: 0; height: 0; border-top: 1px solid var(--line); border-top-color: var(--muted); opacity: 0.6; }
+  .tb-q-label { position: absolute; max-width: 40%; font-size: 0.7rem; color: var(--muted); line-height: 1.3; pointer-events: none; }
+  .tb-q-label.tl { top: 0.6rem; left: 0.7rem; }
+  .tb-q-label.tr { top: 0.6rem; right: 0.7rem; text-align: right; }
+  .tb-q-label.bl { bottom: 0.6rem; left: 0.7rem; }
+  .tb-q-label.br { bottom: 0.6rem; right: 0.7rem; text-align: right; }
+  .tb-q-ytick { position: absolute; left: 0.35rem; transform: translateY(-50%); font-family: var(--mono); font-size: 0.62rem; color: var(--muted); pointer-events: none; }
+  .tb-q-xaxis { position: relative; height: 1rem; margin-top: 0.3rem; }
+  .tb-q-xaxis span { position: absolute; transform: translateX(-50%); font-family: var(--mono); font-size: 0.62rem; color: var(--muted); }
+  .tb-pt { position: absolute; transform: translate(-50%, -50%); transition: top 0.45s ease; outline: none; z-index: 1; }
+  .tb-pt-dot { display: block; width: 0.7rem; height: 0.7rem; border-radius: 999px; background: var(--brand); box-shadow: 0 0 0 2px var(--surface); }
+  .tb-pt-lab { position: absolute; left: 0.95rem; top: 50%; transform: translateY(-50%); font-family: var(--mono); font-size: 0.66rem; font-weight: 500; color: var(--ink); white-space: nowrap; pointer-events: none; }
+  .tb-pt-lab.top { left: 50%; top: auto; bottom: 0.85rem; transform: translateX(-50%); }
+  .tb-pt-lab.left { left: auto; right: 0.95rem; }
+  .tb-pt:hover .tb-pt-dot, .tb-pt:focus .tb-pt-dot { background: var(--accent); }
+  .tb-pt-tip { position: absolute; bottom: calc(100% + 0.5rem); left: 50%; transform: translateX(-50%); background: var(--ink); color: var(--surface); font-size: 0.72rem; line-height: 1.45; padding: 0.45rem 0.6rem; border-radius: 4px; white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity 0.15s; z-index: 3; }
+  .tb-pt:hover, .tb-pt:focus { z-index: 4; }
+  .tb-pt:hover .tb-pt-tip, .tb-pt:focus .tb-pt-tip { opacity: 1; }
+  .tb-you { position: absolute; transform: translate(-50%, -50%); pointer-events: none; z-index: 2; }
+  .tb-you-dot { display: block; width: 0.85rem; height: 0.85rem; border-radius: 999px; border: 2px dashed var(--ink); background: var(--surface); }
+  .tb-you-lab { position: absolute; top: 1.05rem; left: 50%; transform: translateX(-50%); background: var(--accent); color: var(--on-accent); font-size: 0.62rem; font-weight: 700; padding: 0.05rem 0.35rem; }
+  .tb-you-read { color: var(--ink); font-weight: 600; }
+  .tb-clear { font: inherit; font-size: 0.72rem; font-weight: 600; background: var(--surface); border: 1px solid var(--line); border-radius: var(--btn-radius, 4px); padding: 0.2rem 0.6rem; cursor: pointer; color: var(--muted); }
+  .tb-clear:hover { border-color: var(--ink); color: var(--ink); }
+
+  .tb-disclose { font-size: 0.875rem; color: var(--muted); max-width: 80ch; margin: 0; }
+  .tb-disclose strong { color: var(--ink); }
+
+  @media (max-width: 40rem) {
+    .tb-badge { position: static; display: inline-block; margin-bottom: 0.75rem; }
+    .tb-headline, .tb-chart-title { max-width: none; }
+    .tb-bars li { grid-template-columns: 5.5rem 1fr 2.75rem; }
+    .tb-q { aspect-ratio: 4 / 5; }
+    .tb-q-label { font-size: 0.62rem; }
+    .tb-plot-hint { display: block; margin: -0.5rem 0 0.75rem; }
+  }
+</style>

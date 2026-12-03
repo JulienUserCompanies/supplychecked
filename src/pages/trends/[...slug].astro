@@ -1,0 +1,83 @@
+---
+import Base from '../../layouts/Base.astro';
+import TrendBriefing from '../../components/TrendBriefing.astro';
+import Newsletter from '../../components/Newsletter.astro';
+import { getCollection, render } from 'astro:content';
+import { site } from '../../site.config.mjs';
+
+export async function getStaticPaths() {
+  const items = await getCollection('trends', (t) => !t.data.draft);
+  return items.map((t) => ({ params: { slug: t.id }, props: { t } }));
+}
+const { t } = Astro.props;
+const d = t.data;
+const { Content } = await render(t);
+const fmt = (x: Date) => x.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: d.title,
+  description: d.description,
+  datePublished: d.date.toISOString(),
+  dateModified: (d.updated ?? d.date).toISOString(),
+  publisher: { '@type': 'Organization', name: site.name },
+  mainEntityOfPage: new URL(`/trends/${t.id}/`, site.url).href,
+};
+---
+<Base title={d.title} description={d.description} jsonLd={jsonLd}>
+  <article class="trend">
+    <div class="wrap trend-head">
+      <p class="crumbs"><a href="/">Home</a> / <a href="/trends/">Trade &amp; Customs Trends</a></p>
+      <div class="trend-meta">
+        <span class="trend-tag">Trade &amp; Customs Trends{d.issue ? ` · No. ${d.issue}` : ''}</span>
+        {d.kicker && <span>{d.kicker}</span>}
+        <time datetime={d.date.toISOString()}>{fmt(d.date)}</time>
+      </div>
+      <h1>{d.title}</h1>
+      <p class="lede trend-lede">{d.description}</p>
+    </div>
+
+    <div class="trend-wide">
+      <TrendBriefing
+        title={d.title}
+        headline={d.headline}
+        headlineLabel={d.headlineLabel}
+        summary={d.summary}
+        chart={d.chart}
+        snapshot={d.snapshot}
+        disclosure={d.disclosure}
+      />
+    </div>
+
+    <div class="wrap">
+      <div class="prose trend-body"><Content /></div>
+
+      {d.sources.length > 0 && (
+        <div class="trend-sources">
+          <h2>Sources</h2>
+          <ul>
+            {d.sources.map((s) => (
+              <li><a href={s.url} target="_blank" rel="noopener noreferrer">{s.title} ↗</a></li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </div>
+  </article>
+  <div class="wrap">
+    <Newsletter title="Get Trade & Customs Trends by email" text="One trend a week on global customs and freight, with the data and sources behind it." topic="trends" />
+  </div>
+</Base>
+
+<style>
+  .trend-head { max-width: 52rem; margin-inline: auto; }
+  .trend-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; font-size: var(--step--1); color: var(--muted); margin: 1.25rem 0 1rem; }
+  .trend-tag { background: var(--brand-soft); color: var(--brand); font-family: var(--mono); font-size: 0.72rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.06em; padding: 0.3rem 0.7rem; }
+  .trend h1 { max-width: 22ch; }
+  .trend-lede { max-width: 60ch; font-size: var(--step-1); }
+  .trend-wide { max-width: 88rem; margin: 2rem auto 2.5rem; padding-inline: var(--gutter); }
+  .trend-body { margin-inline: auto; max-width: var(--measure); }
+  .trend-sources { max-width: var(--measure); margin: 2.5rem auto 0; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 1.25rem 1.5rem; }
+  .trend-sources h2 { font-family: var(--mono); font-size: 0.75rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.06em; margin: 0 0 0.75rem; }
+  .trend-sources ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; font-size: var(--step--1); }
+</style>

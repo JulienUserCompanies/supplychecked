@@ -1,0 +1,36 @@
+---
+import Base from '../../layouts/Base.astro';
+import Newsletter from '../../components/Newsletter.astro';
+import { getCollection } from 'astro:content';
+const items = (await getCollection('trends', (t) => !t.data.draft)).sort((a, b) => +b.data.date - +a.data.date);
+const fmt = (x: Date) => x.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+---
+<Base title="Trade & Customs Trends" description="One documented trend a week in customs, freight and trade compliance, with the data, named sources and what it means for shippers and forwarders.">
+  <div class="wrap">
+    <p class="crumbs"><a href="/">Home</a> / Trade &amp; Customs Trends</p>
+    <h1>Trade &amp; Customs Trends</h1>
+    <p class="lede" style="max-width:52ch">One trend a week in global customs and freight: the headline number, what changed, who measured it, and what it means for shippers and forwarders.</p>
+
+    {items.length === 0 ? (
+      <p class="muted">The first issue is on its way.</p>
+    ) : (
+      <ul class="guide-list trend-list">
+        {items.map((t) => (
+          <li>
+            <p class="small muted trend-li-meta">{t.data.issue ? `No. ${t.data.issue} · ` : ''}{fmt(t.data.date)}{t.data.kicker ? ` · ${t.data.kicker}` : ''}</p>
+            <a href={`/trends/${t.id}/`}>{t.data.title}</a>
+            <p>{t.data.description}</p>
+          </li>
+        ))}
+      </ul>
+    )}
+  </div>
+  <div class="wrap">
+    <Newsletter title="Get Trade & Customs Trends by email" text="One trend a week on global customs and freight, with the data and sources behind it." topic="trends" />
+  </div>
+</Base>
+
+<style>
+  .trend-list { margin-top: 1.5rem; }
+  .trend-li-meta { margin: 0 0 0.25rem !important; font-family: var(--mono); font-size: 0.75rem; }
+</style>

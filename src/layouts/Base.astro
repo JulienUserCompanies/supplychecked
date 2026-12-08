@@ -110,7 +110,7 @@ const nav = [
       </div>
       <div class="wrap"><p class="ftr-legal">{site.name} is run by {site.legal} Contact: <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a></p></div>
     </footer>
-    {/* Analytics consent banner intentionally omitted until this site has its own Clarity project ID — don't reuse CopackIndex's. */}
+    <Consent gtmId="GTM-T9SCLCBH" />
     <script is:inline>
       (function () {
         var btn = document.getElementById('theme-toggle');

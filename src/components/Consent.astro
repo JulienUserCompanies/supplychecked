@@ -1,24 +1,37 @@
 ---
-// Cookie consent for Microsoft Clarity. Clarity only loads after the visitor clicks "Accept".
+// Cookie consent for analytics (Google Tag Manager/GA4 and, once this site has its own
+// project ID, Microsoft Clarity). Nothing loads until the visitor clicks "Accept".
 // The choice is kept in this browser (localStorage); "Cookie settings" in the footer reopens it.
-interface Props { clarityId: string }
-const { clarityId } = Astro.props;
+interface Props { clarityId?: string; gtmId?: string }
+const { clarityId = '', gtmId = '' } = Astro.props;
 ---
 <div class="consent" id="consent" role="region" aria-label="Cookie choice" hidden>
-  <p>We’d like to use analytics cookies (Microsoft Clarity) to see how people use this site so we can improve it. They’re off unless you accept. <a href="/privacy/">Privacy notice</a></p>
+  <p>We’d like to use analytics cookies (Google Analytics{clarityId ? ' and Microsoft Clarity' : ''}) to see how people use this site so we can improve it. They’re off unless you accept. <a href="/privacy/">Privacy notice</a></p>
   <div class="consent-actions">
     <button type="button" class="consent-btn" data-consent="denied">Reject</button>
     <button type="button" class="consent-btn" data-consent="granted">Accept</button>
   </div>
 </div>
-<script is:inline define:vars={{ clarityId }}>
+<script is:inline define:vars={{ clarityId, gtmId }}>
   (function () {
     var KEY = 'analytics-consent';
     var box = document.getElementById('consent');
     function read() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
     function save(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+    function loadGtm() {
+      if (!gtmId || window.__gtmLoaded) return;
+      window.__gtmLoaded = true;
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { window.dataLayer.push(arguments); }
+      gtag('consent', 'default', { ad_storage: 'denied', analytics_storage: 'granted' });
+      gtag('js', new Date());
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtm.js?id=' + gtmId;
+      document.head.appendChild(s);
+    }
     function loadClarity() {
-      if (window.__clarityLoaded) return;
+      if (!clarityId || window.__clarityLoaded) return;
       window.__clarityLoaded = true;
       (function(c,l,a,r,i,t,y){
         c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
@@ -27,19 +40,23 @@ const { clarityId } = Astro.props;
       })(window, document, "clarity", "script", clarityId);
       window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'granted' });
     }
+    function loadAll() { loadGtm(); loadClarity(); }
     function choose(v) {
       save(v);
       box.hidden = true;
-      if (v === 'granted') loadClarity();
+      if (v === 'granted') loadAll();
       else if (window.__clarityLoaded && window.clarity) {
         // Withdrawn: tell Clarity to stop and erase its cookies, then reload without it.
         window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'denied' });
         window.clarity('consent', false);
         setTimeout(function () { location.reload(); }, 300);
+      } else if (window.__gtmLoaded) {
+        // Withdrawn after GTM loaded this session: simplest safe option is a reload without it.
+        setTimeout(function () { location.reload(); }, 300);
       }
     }
     var current = read();
-    if (current === 'granted') loadClarity();
+    if (current === 'granted') loadAll();
     else if (current !== 'denied') box.hidden = false;
     box.addEventListener('click', function (e) {
       var v = e.target && e.target.getAttribute && e.target.getAttribute('data-consent');

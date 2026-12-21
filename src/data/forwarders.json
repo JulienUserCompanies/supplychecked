@@ -1,109 +1,5 @@
 [
   {
-    "slug": "simarco-worldwide-logistics-witham",
-    "name": "Simarco Worldwide Logistics",
-    "company": "Simarco Worldwide Logistics Ltd",
-    "specialisms": [
-      "air-freight",
-      "sea-freight",
-      "road-freight",
-      "customs-clearance",
-      "warehousing"
-    ],
-    "services": "Freight forwarding across air, ocean and UK/European road transport, with customs compliance, customs brokerage and advisory, DDP exports to the EU via France, UK and EU CBAM compliance, and warehousing and storage. Serves automotive, FMCG, industrial and manufacturing, retail and fashion, and SME customers.",
-    "modes": [
-      "Air freight",
-      "Ocean freight (export and import)",
-      "UK and European road transport",
-      "Warehousing and storage"
-    ],
-    "aeoTypes": [
-      "AEOF"
-    ],
-    "address": "Simarco House, Crittall Road",
-    "city": "Witham",
-    "region": "Essex",
-    "postcode": "CM8 3DR",
-    "country": "United Kingdom",
-    "phone": "+44 (0)1376 501 110",
-    "website": "https://www.simarco.com",
-    "sources": [
-      "https://www.simarco.com/aeo-certification-explained-why-it-matters-and-how-simarco-leads-the-way/"
-    ],
-    "checked": "2026-12-02",
-    "featured": false
-  },
-  {
-    "slug": "tudor-international-freight-horsforth",
-    "name": "Tudor International Freight",
-    "company": "Tudor International Freight Limited",
-    "specialisms": [
-      "air-freight",
-      "sea-freight",
-      "road-freight",
-      "customs-clearance"
-    ],
-    "services": "Air, sea and road freight forwarding for businesses and individuals, with export and import documentation, customs clearance, courier and express services, freight packaging, warehousing and specialist project logistics including dangerous goods and out-of-gauge cargo.",
-    "modes": [
-      "Air freight",
-      "Sea freight",
-      "Road freight",
-      "Customs clearance",
-      "Project logistics"
-    ],
-    "aeoTypes": [
-      "AEOF"
-    ],
-    "address": "Low Hall Business Park, Low Hall Road",
-    "city": "Horsforth, Leeds",
-    "region": "Yorkshire and the Humber",
-    "postcode": "LS18 4EF",
-    "country": "United Kingdom",
-    "phone": "+44 (0)333 1234 747",
-    "website": "https://tudorfreight.com",
-    "sources": [
-      "https://tudorfreight.com/logistics/latest-news/2016/tudor-international-is-an-authorised-economic-operator/"
-    ],
-    "checked": "2026-12-02",
-    "featured": false
-  },
-  {
-    "slug": "denholm-good-logistics-liverpool",
-    "name": "Denholm Good Logistics",
-    "company": "Denholm Good Logistics Limited",
-    "specialisms": [
-      "sea-freight",
-      "air-freight",
-      "road-freight",
-      "customs-clearance",
-      "warehousing"
-    ],
-    "services": "Supply chain management and freight forwarding by sea, air and road (European road freight and UK road haulage), with import and export consolidation, project forwarding, customs clearance, bonded and port-centric warehousing, port and liner agency, and real-time tracking including carbon emissions reporting.",
-    "modes": [
-      "Sea freight",
-      "Air freight",
-      "Road freight",
-      "Customs clearance",
-      "Bonded warehousing"
-    ],
-    "aeoTypes": [
-      "AEOC"
-    ],
-    "address": "2nd Floor, 5 St Paul's Square, Old Hall Street",
-    "city": "Liverpool",
-    "region": "North West England",
-    "postcode": "L3 9SJ",
-    "country": "United Kingdom",
-    "phone": "+44 (0)151 519 0770",
-    "website": "https://denholmgoodlogistics.com",
-    "sources": [
-      "https://denholmgoodlogistics.com/authorised-economic-operator/",
-      "https://denholmgoodlogistics.com/customs-clearance"
-    ],
-    "checked": "2026-12-02",
-    "featured": false
-  },
-  {
     "slug": "aaa-freight-services-london",
     "name": "AAA Freight Services",
     "company": "AAA Freight Services Ltd",
@@ -132,6 +28,107 @@
     "website": "https://aaafreightservices.com",
     "sources": [
       "https://pl.trustpilot.com/review/aaafreightservices.com"
+    ],
+    "checked": "2026-12-02",
+    "featured": false
+  },
+  {
+    "slug": "ace-express-freight-lusk",
+    "name": "Ace Express Freight",
+    "company": "Ace Express Freight",
+    "specialisms": [
+      "customs-clearance",
+      "air-freight",
+      "sea-freight",
+      "road-freight",
+      "warehousing"
+    ],
+    "services": "Irish forwarder with head office and cross-dock at Lusk offering customs clearance, air/sea/road freight and warehousing. Holds general AEO accreditation; the specific AEO tier (C/S/F) is not published on their site.",
+    "modes": [
+      "Customs clearance",
+      "Air freight",
+      "Sea freight",
+      "Road freight",
+      "Cross-dock warehousing"
+    ],
+    "aeoTypes": [],
+    "address": "Head Office & Cross Dock, Blakes Cross",
+    "city": "Lusk, Co. Dublin",
+    "region": "Dublin",
+    "postcode": "K45 WY42",
+    "country": "Ireland",
+    "phone": "+353 1 870 2600",
+    "website": "https://www.aceexpressfreight.com",
+    "sources": [
+      "https://www.aceexpressfreight.com/excellence/our-accreditations"
+    ],
+    "checked": "2026-12-02",
+    "featured": false
+  },
+  {
+    "slug": "acp-freight-services-portsmouth",
+    "name": "ACP Freight Services",
+    "company": "ACP Freight Services Limited",
+    "specialisms": [
+      "road-freight",
+      "sea-freight",
+      "air-freight",
+      "customs-clearance"
+    ],
+    "services": "Family-run freight transport business trading since 1996, offering road, sea and air freight for foodstuffs, excise goods, agricultural products and general cargo, with an in-house customs team handling UK clearance including EMCS, IPAFFS and ATA carnets. Full trading member of the RHA, BIFA, FIATA and Lognet.",
+    "modes": [
+      "Road freight",
+      "Sea freight",
+      "Air freight",
+      "Customs clearance"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "address": "373-375 Old Commercial Road",
+    "city": "Portsmouth",
+    "region": "South East England",
+    "postcode": "PO1 4QG",
+    "country": "United Kingdom",
+    "phone": "02392 862112",
+    "website": "",
+    "sources": [
+      "https://cdn.asp.events/CLIENT_Montgome_B1B4C8FA_E3BA_05DA_18BFD74DA8885CDB/sites/IFE-2025/media/libraries/exhibitors-brochures/134628-acp-brochure-2024.pdf",
+      "https://find-and-update.company-information.service.gov.uk/company/03244314"
+    ],
+    "checked": "2026-12-02",
+    "featured": false
+  },
+  {
+    "slug": "arnold-spedition-rimpar",
+    "name": "Arnold Speditions",
+    "company": "Arnold Speditions GmbH",
+    "specialisms": [
+      "air-freight",
+      "sea-freight",
+      "road-freight",
+      "warehousing"
+    ],
+    "services": "Bavarian freight forwarder offering air, sea and road freight plus contract logistics and warehousing.",
+    "modes": [
+      "Air freight",
+      "Sea freight",
+      "Road freight",
+      "Contract logistics",
+      "Warehousing"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "address": "Technologiepark, Kettelerstr. 3-11",
+    "city": "Rimpar",
+    "region": "Bavaria",
+    "postcode": "97222",
+    "country": "Germany",
+    "phone": "+49 (9365) 3008-0",
+    "website": "https://www.arnold-spedition.de",
+    "sources": [
+      "https://www.arnold-spedition.de/"
     ],
     "checked": "2026-12-02",
     "featured": false
@@ -172,93 +169,196 @@
     "featured": false
   },
   {
-    "slug": "derry-bros-customs-clearance-loughgall",
-    "name": "Derry Bros Customs Clearance",
-    "company": "Derry Bros Customs Clearance Ltd",
+    "slug": "bdo-denmark-copenhagen",
+    "name": "BDO Denmark — Customs & International Trade",
+    "company": "BDO Statsautoriseret revisionsaktieselskab",
     "specialisms": [
       "customs-clearance"
     ],
-    "services": "Customs clearance for imports and exports, including GMR/PBN, TSS, EXP, Supplementary Declarations, transits, ENS and Safety & Security declarations, via its own Digicom platform, serving hauliers across the UK, Ireland and mainland Europe.",
+    "services": "Customs advisory practice of BDO Denmark, a leading Danish-owned accounting and advisory firm, offering tariff guidance, customs procedure reviews and international customs cooperation through BDO's global network. A customs-only advisory business; no freight modes are claimed. Holds Danish AEO certification; the specific tier is not published on its site.",
     "modes": [
-      "Customs clearance"
+      "Customs advisory",
+      "Tariff classification guidance",
+      "Customs procedure review"
     ],
-    "aeoTypes": [
-      "AEOC"
-    ],
-    "address": "130 Cloveneden Road, Loughgall",
-    "city": "Armagh",
-    "region": "Northern Ireland",
-    "postcode": "BT61 8LE",
-    "country": "United Kingdom",
-    "phone": "+44 (0)28 8878 4949",
-    "website": "https://derrybroscc.com",
+    "aeoTypes": [],
+    "address": "Havneholmen 29",
+    "city": "Copenhagen V",
+    "region": "Capital Region",
+    "postcode": "1561",
+    "country": "Denmark",
+    "phone": "+45 39 15 55 00",
+    "website": "https://www.bdo.dk",
     "sources": [
-      "https://www.hgvireland.com/?p=28912",
-      "https://www.multimodal.org.uk/article/derry-bros-achieves-aeo-accreditation"
+      "https://www.bdo.dk/en-gb/services/tax/customs-1",
+      "https://dk-www.bdo.global/en-gb/locations/copenhagen"
     ],
-    "checked": "2026-12-02",
+    "checked": "2026-12-21",
     "featured": false
   },
   {
-    "slug": "eori-uk-limited",
-    "name": "EORI (UK)",
-    "company": "EORI (UK) Limited",
+    "slug": "bertschi-ag-durrenasch",
+    "name": "Bertschi AG",
+    "company": "Bertschi AG",
     "specialisms": [
-      "customs-clearance"
-    ],
-    "services": "Customs brokerage and clearance through its own Customs Clearance Consortium and CABIE platform (Customs & Borders Import Export), covering consultancy, ICS2, GB Safety & Security declarations, whitelabel services and ENS, plus EIDR, FlexPay and tariff classification support.",
-    "modes": [
-      "Customs clearance"
-    ],
-    "aeoTypes": [
-      "AEOC"
-    ],
-    "address": "Turbine Innovation Centre, Coach Close, Shireoaks",
-    "city": "Worksop",
-    "region": "East Midlands",
-    "postcode": "S81 8AP",
-    "country": "United Kingdom",
-    "phone": "",
-    "website": "https://www.eori.uk",
-    "sources": [
-      "https://www.eori.uk/accreditations",
-      "https://find-and-update.company-information.service.gov.uk/company/10666593"
-    ],
-    "checked": "2026-12-02",
-    "featured": false
-  },
-  {
-    "slug": "dsv-air-and-sea-harwich",
-    "name": "DSV Air & Sea",
-    "company": "DSV Air & Sea (UK) Limited",
-    "specialisms": [
-      "air-freight",
-      "sea-freight",
-      "road-freight",
       "customs-clearance",
+      "road-freight",
+      "sea-freight",
       "warehousing"
     ],
-    "services": "Global transport and logistics group offering air, sea, road and rail freight, contract logistics and warehousing ('Solutions'), and customs clearance, with full Authorised Economic Operator accreditation covering its Road, Air & Sea and Solutions operations in the UK.",
+    "services": "Swiss chemical-logistics group specialising in intermodal tank and silo container transport for liquids and granulates, by road, rail and sea across Europe and beyond, with its own customs operations. Holds Swiss AEO status (mutually recognised with the EU AEO programme); the specific tier is not published in the public Swiss customs register.",
+    "modes": [
+      "Intermodal tank/silo container transport",
+      "Road freight",
+      "Rail freight",
+      "Sea freight",
+      "Customs clearance",
+      "Warehousing"
+    ],
+    "aeoTypes": [],
+    "address": "Hutmattstrasse 22",
+    "city": "Dürrenäsch",
+    "region": "Aargau",
+    "postcode": "5724",
+    "country": "Switzerland",
+    "phone": "+41 62 767 67 00",
+    "website": "https://www.bertschi.com",
+    "sources": [
+      "https://www.bazg.admin.ch/dam/it/sd-web/fJPTNZCnARWE/AEO-Firmen-Liste-internet%20-%20Stand_2026_05_01%20-alphabetisch.pdf",
+      "https://www.bertschi.com/en/location/bertschi-durrenasch-group-headquarters"
+    ],
+    "checked": "2026-12-21",
+    "featured": false
+  },
+  {
+    "slug": "bring-intermodal-as-jaren",
+    "name": "Bring Intermodal",
+    "company": "Bring Intermodal AS",
+    "specialisms": [
+      "customs-clearance",
+      "road-freight",
+      "warehousing"
+    ],
+    "services": "Part of the Posten Bring group, offering intermodal and road logistics, parcel, mail and warehousing solutions across Norway and internationally. Holds AEOS (security and safety) status from Norwegian Customs.",
+    "modes": [
+      "Intermodal transport",
+      "Road freight",
+      "Warehousing",
+      "Customs clearance"
+    ],
+    "aeoTypes": [
+      "AEOS"
+    ],
+    "address": "Gjefsenmyrvegen 5",
+    "city": "Jaren",
+    "region": "Innlandet",
+    "postcode": "2770",
+    "country": "Norway",
+    "phone": "+47 22 03 00 00",
+    "website": "https://www.bring.no",
+    "sources": [
+      "https://toll.no/files/b8a31938ecd63f8c814661dbfcf2807cc7ff4380.pdf",
+      "https://virksomhet.brreg.no/en/oppslag/enheter/862259092"
+    ],
+    "checked": "2026-12-21",
+    "featured": false
+  },
+  {
+    "slug": "casper-logistics-newcastle",
+    "name": "Casper Logistics",
+    "company": "Casper Logistics Ltd",
+    "specialisms": [
+      "customs-clearance",
+      "air-freight",
+      "sea-freight",
+      "road-freight"
+    ],
+    "services": "Freight forwarder at Newcastle Airport Freight Village offering air, sea, road and courier forwarding, customs clearance and export documentation/NCTS. Holds general AEO accreditation; the specific AEO tier (C/S/F) is not published on their site.",
     "modes": [
       "Air freight",
       "Sea freight",
       "Road freight",
-      "Warehousing and contract logistics",
-      "Customs clearance"
+      "Courier forwarding",
+      "Customs clearance",
+      "Export documentation (NCTS)"
+    ],
+    "aeoTypes": [],
+    "address": "Airport Freightway, Freight Village, Woolsington",
+    "city": "Newcastle upon Tyne",
+    "region": "North East England",
+    "postcode": "NE13 8BH",
+    "country": "United Kingdom",
+    "phone": "+44 (0)191 214 0888",
+    "website": "https://www.casperltd.com/logistics",
+    "sources": [
+      "https://www.casperltd.com/logistics/about"
+    ],
+    "checked": "2026-12-02",
+    "featured": false
+  },
+  {
+    "slug": "cd-cargo-praha",
+    "name": "ČD Cargo",
+    "company": "ČD Cargo, a.s.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "services": "The largest Czech rail freight carrier, providing customs representatives at its operating plants across the Czech Republic who handle customs documents, representation in customs proceedings and simplified-procedure clearance alongside its core rail-freight business. Holds the combined AEO \"Simplified Customs Procedures/Safety and Security\" certification since September 2009.",
+    "modes": [
+      "Rail freight",
+      "Customs representation",
+      "Simplified customs procedures"
+    ],
+    "aeoTypes": [
+      "AEOC",
+      "AEOS"
+    ],
+    "address": "Jankovcova 1569/2c",
+    "city": "Praha 7 - Holešovice",
+    "region": "Prague",
+    "postcode": "170 00",
+    "country": "Czech Republic",
+    "phone": "+420 226 066 066",
+    "website": "https://www.cdcargo.cz",
+    "sources": [
+      "https://www.cdcargo.cz/celni-sluzby",
+      "https://www.cdcargo.cz/iso-system-rizeni-jakosti"
+    ],
+    "checked": "2026-12-21",
+    "featured": false
+  },
+  {
+    "slug": "clearfast-hadleigh",
+    "name": "Clearfast",
+    "company": "Clearfast Ltd",
+    "specialisms": [
+      "customs-clearance",
+      "sea-freight",
+      "air-freight",
+      "road-freight",
+      "warehousing"
+    ],
+    "services": "Customs clearance and export documentation specialist with sea and air freight, UK/European transport and warehousing.",
+    "modes": [
+      "Customs clearance",
+      "Export documentation",
+      "Sea freight",
+      "Air freight",
+      "UK and European transport",
+      "Warehousing"
     ],
     "aeoTypes": [
       "AEOF"
     ],
-    "address": "Scandinavia House, Refinery Road, Parkeston",
-    "city": "Harwich",
-    "region": "Essex",
-    "postcode": "CO12 4QG",
+    "address": "9 Byford Court, Crockatt Road",
+    "city": "Hadleigh",
+    "region": "East of England",
+    "postcode": "IP7 6RD",
     "country": "United Kingdom",
-    "phone": "+44 (0)20 8587 9000",
-    "website": "https://www.dsv.com/en-gb",
+    "phone": "+44 (0)1394 695090",
+    "website": "https://www.clearfast.co.uk",
     "sources": [
-      "https://ciltuk.org.uk/News/News-Centre/ArtMID/7018/ArticleID/19260/DSV-validates-high-standard-of-service-with-AEO-Accreditation",
-      "https://find-and-update.company-information.service.gov.uk/company/11642985"
+      "https://www.clearfast.co.uk/we-have-aeo/"
     ],
     "checked": "2026-12-02",
     "featured": false
@@ -301,375 +401,324 @@
     "featured": false
   },
   {
-    "slug": "acp-freight-services-portsmouth",
-    "name": "ACP Freight Services",
-    "company": "ACP Freight Services Limited",
+    "slug": "denholm-good-logistics-liverpool",
+    "name": "Denholm Good Logistics",
+    "company": "Denholm Good Logistics Limited",
     "specialisms": [
-      "road-freight",
       "sea-freight",
       "air-freight",
-      "customs-clearance"
+      "road-freight",
+      "customs-clearance",
+      "warehousing"
     ],
-    "services": "Family-run freight transport business trading since 1996, offering road, sea and air freight for foodstuffs, excise goods, agricultural products and general cargo, with an in-house customs team handling UK clearance including EMCS, IPAFFS and ATA carnets. Full trading member of the RHA, BIFA, FIATA and Lognet.",
+    "services": "Supply chain management and freight forwarding by sea, air and road (European road freight and UK road haulage), with import and export consolidation, project forwarding, customs clearance, bonded and port-centric warehousing, port and liner agency, and real-time tracking including carbon emissions reporting.",
     "modes": [
-      "Road freight",
       "Sea freight",
       "Air freight",
+      "Road freight",
+      "Customs clearance",
+      "Bonded warehousing"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "address": "2nd Floor, 5 St Paul's Square, Old Hall Street",
+    "city": "Liverpool",
+    "region": "North West England",
+    "postcode": "L3 9SJ",
+    "country": "United Kingdom",
+    "phone": "+44 (0)151 519 0770",
+    "website": "https://denholmgoodlogistics.com",
+    "sources": [
+      "https://denholmgoodlogistics.com/authorised-economic-operator/",
+      "https://denholmgoodlogistics.com/customs-clearance"
+    ],
+    "checked": "2026-12-02",
+    "featured": false
+  },
+  {
+    "slug": "derry-bros-customs-clearance-loughgall",
+    "name": "Derry Bros Customs Clearance",
+    "company": "Derry Bros Customs Clearance Ltd",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "services": "Customs clearance for imports and exports, including GMR/PBN, TSS, EXP, Supplementary Declarations, transits, ENS and Safety & Security declarations, via its own Digicom platform, serving hauliers across the UK, Ireland and mainland Europe.",
+    "modes": [
+      "Customs clearance"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "address": "130 Cloveneden Road, Loughgall",
+    "city": "Armagh",
+    "region": "Northern Ireland",
+    "postcode": "BT61 8LE",
+    "country": "United Kingdom",
+    "phone": "+44 (0)28 8878 4949",
+    "website": "https://derrybroscc.com",
+    "sources": [
+      "https://www.hgvireland.com/?p=28912",
+      "https://www.multimodal.org.uk/article/derry-bros-achieves-aeo-accreditation"
+    ],
+    "checked": "2026-12-02",
+    "featured": false
+  },
+  {
+    "slug": "dfds-copenhagen",
+    "name": "DFDS",
+    "company": "DFDS A/S",
+    "specialisms": [
+      "customs-clearance",
+      "sea-freight",
+      "road-freight",
+      "warehousing"
+    ],
+    "services": "Danish ferry, freight and logistics group offering customs clearance across its European routes (Belgium, France, Germany, UK, Netherlands, Norway, Sweden and Denmark), with around 250 staff working on customs, plus freight ferry, road transport and warehousing/contract logistics. Many DFDS entities are AEO-certified; the specific tier varies by country and is not published centrally.",
+    "modes": [
+      "Sea freight (ferry)",
+      "Road transport",
+      "Customs clearance",
+      "Warehousing and contract logistics"
+    ],
+    "aeoTypes": [],
+    "address": "Marmorvej 18",
+    "city": "Copenhagen Ø",
+    "region": "Capital Region",
+    "postcode": "2100",
+    "country": "Denmark",
+    "phone": "+45 33 42 30 00",
+    "website": "https://www.dfds.com",
+    "sources": [
+      "https://www.dfds.com/en-gb/logistics-solutions/customs-services",
+      "https://www.dfds.com/en/freight-ferries-and-logistics/offices/denmark"
+    ],
+    "checked": "2026-12-21",
+    "featured": false
+  },
+  {
+    "slug": "dsv-air-and-sea-harwich",
+    "name": "DSV Air & Sea",
+    "company": "DSV Air & Sea (UK) Limited",
+    "specialisms": [
+      "air-freight",
+      "sea-freight",
+      "road-freight",
+      "customs-clearance",
+      "warehousing"
+    ],
+    "services": "Global transport and logistics group offering air, sea, road and rail freight, contract logistics and warehousing ('Solutions'), and customs clearance, with full Authorised Economic Operator accreditation covering its Road, Air & Sea and Solutions operations in the UK.",
+    "modes": [
+      "Air freight",
+      "Sea freight",
+      "Road freight",
+      "Warehousing and contract logistics",
       "Customs clearance"
     ],
     "aeoTypes": [
       "AEOF"
     ],
-    "address": "373-375 Old Commercial Road",
-    "city": "Portsmouth",
-    "region": "South East England",
-    "postcode": "PO1 4QG",
+    "address": "Scandinavia House, Refinery Road, Parkeston",
+    "city": "Harwich",
+    "region": "Essex",
+    "postcode": "CO12 4QG",
     "country": "United Kingdom",
-    "phone": "02392 862112",
-    "website": "",
+    "phone": "+44 (0)20 8587 9000",
+    "website": "https://www.dsv.com/en-gb",
     "sources": [
-      "https://cdn.asp.events/CLIENT_Montgome_B1B4C8FA_E3BA_05DA_18BFD74DA8885CDB/sites/IFE-2025/media/libraries/exhibitors-brochures/134628-acp-brochure-2024.pdf",
-      "https://find-and-update.company-information.service.gov.uk/company/03244314"
+      "https://ciltuk.org.uk/News/News-Centre/ArtMID/7018/ArticleID/19260/DSV-validates-high-standard-of-service-with-AEO-Accreditation",
+      "https://find-and-update.company-information.service.gov.uk/company/11642985"
     ],
     "checked": "2026-12-02",
     "featured": false
   },
   {
-    "slug": "jjx-logistics-kingswinford",
-    "name": "JJX Logistics",
-    "company": "JJX Limited",
+    "slug": "dsv-air-sea-ag-basel",
+    "name": "DSV Air & Sea AG",
+    "company": "DSV Air & Sea AG (Switzerland)",
     "specialisms": [
       "customs-clearance",
-      "road-freight",
       "air-freight",
       "sea-freight",
+      "road-freight",
       "warehousing"
     ],
-    "services": "Time-critical and European road haulage with ADR/hazardous goods capability, plus air and sea freight, in-house customs clearance and bonded/excise warehousing and fulfilment.",
+    "services": "Swiss arm of the global DSV group (formed from the former Panalpina Switzerland business), offering air, sea, road and rail freight, contract logistics and customs clearance from its Basel head office. Holds Swiss AEO status; the specific tier is not published in the public Swiss customs register.",
     "modes": [
-      "European road haulage (ADR/hazardous goods)",
       "Air freight",
       "Sea freight",
-      "Customs clearance",
-      "Bonded and excise warehousing"
+      "Road transport",
+      "Contract logistics",
+      "Customs clearance"
     ],
-    "aeoTypes": [
-      "AEOS"
-    ],
-    "address": "Unit 66, Third Avenue, Pensnett Trading Estate",
-    "city": "Kingswinford",
-    "region": "West Midlands",
-    "postcode": "DY6 7GA",
-    "country": "United Kingdom",
-    "phone": "+44 (0)1384 221 642",
-    "website": "https://www.jjxlogistics.co.uk",
+    "aeoTypes": [],
+    "address": "St. Jakobs-Strasse 220",
+    "city": "Basel",
+    "region": "Basel-Stadt",
+    "postcode": "4052",
+    "country": "Switzerland",
+    "phone": "+41 61 226 11 11",
+    "website": "https://www.dsv.com/en/countries/switzerland/dsv-in-switzerland",
     "sources": [
-      "https://www.jjxlogistics.co.uk/uk-aeo-certified"
+      "https://www.bazg.admin.ch/dam/it/sd-web/fJPTNZCnARWE/AEO-Firmen-Liste-internet%20-%20Stand_2026_05_01%20-alphabetisch.pdf",
+      "https://www.dsv.com/en/countries/europe/switzerland/basel/dsv-chbsl010"
     ],
-    "checked": "2026-12-02",
+    "checked": "2026-12-21",
     "featured": false
   },
   {
-    "slug": "jeavons-eurotir-birmingham",
-    "name": "Jeavons Eurotir",
-    "company": "Jeavons Eurotir Ltd",
+    "slug": "dynamic-forwarding-international-como",
+    "name": "Dynamic Forwarding International",
+    "company": "Dynamic Forwarding International S.r.l.",
     "specialisms": [
       "customs-clearance",
-      "road-freight",
       "sea-freight",
       "air-freight",
+      "road-freight",
       "warehousing"
     ],
-    "services": "Customs brokerage and European road/ADR groupage and full-load transport, with LCL/FCL sea freight, air freight and bonded plus general warehousing.",
+    "services": "Forwarder and customs broker near Milan Malpensa offering customs clearance, sea/air/road freight and warehousing/logistics.",
     "modes": [
       "Customs brokerage",
-      "European road/ADR groupage and full loads",
-      "LCL/FCL sea freight",
+      "Sea freight",
       "Air freight",
-      "Bonded and general warehousing"
+      "Road freight",
+      "Warehousing and logistics"
     ],
     "aeoTypes": [
       "AEOF"
     ],
-    "address": "Unit 4, Seeleys Park, Seeleys Road, Tyseley",
-    "city": "Birmingham",
-    "region": "West Midlands",
-    "postcode": "B11 2LR",
-    "country": "United Kingdom",
-    "phone": "+44 (0)121 765 4166",
-    "website": "https://www.jeavonseurotir.co.uk",
+    "address": "Via Francesco Petrarca 35/A",
+    "city": "Rovello Porro (CO)",
+    "region": "Lombardy",
+    "postcode": "22070",
+    "country": "Italy",
+    "phone": "+39 02 6630 0640",
+    "website": "https://mildynamic.it",
     "sources": [
-      "https://www.jeavonseurotir.co.uk/accreditations"
+      "https://mildynamic.it/certificazioni"
     ],
     "checked": "2026-12-02",
     "featured": false
   },
   {
-    "slug": "isca-forwarding-exeter",
-    "name": "Isca Forwarding",
-    "company": "Isca Forwarding Ltd",
+    "slug": "eglobe-intermodal-barcelona",
+    "name": "Eglobe Intermodal",
+    "company": "EGLOBE INTERMODAL S.A.",
     "specialisms": [
       "customs-clearance",
-      "air-freight",
       "sea-freight",
+      "air-freight",
       "road-freight"
     ],
-    "services": "Regional freight forwarder operating from Exeter Airport with air, sea and road freight, customs clearance and case packing for fragile or oversize cargo. Holds general AEO accreditation; the specific AEO tier (C/S/F) is not published on their site.",
+    "services": "Barcelona forwarder offering customs clearance plus sea, air and road freight and logistics.",
     "modes": [
-      "Air freight",
-      "Sea freight",
-      "Road freight",
       "Customs clearance",
-      "Fragile and oversize case packing"
-    ],
-    "aeoTypes": [],
-    "address": "Unit 6, Newbery Commercial Centre, Exeter Airport Business Park, Clyst Honiton",
-    "city": "Exeter",
-    "region": "South West England",
-    "postcode": "EX5 2UL",
-    "country": "United Kingdom",
-    "phone": "+44 (0)1392 369923",
-    "website": "https://www.iscaforwarding.co.uk",
-    "sources": [
-      "https://www.iscaforwarding.co.uk/aeo-certified"
-    ],
-    "checked": "2026-12-02",
-    "featured": false
-  },
-  {
-    "slug": "seaport-freight-services-felixstowe",
-    "name": "Seaport Freight Services",
-    "company": "Seaport Freight Services Ltd",
-    "specialisms": [
-      "customs-clearance",
-      "sea-freight",
-      "air-freight",
-      "warehousing"
-    ],
-    "services": "International freight forwarding and customs clearance at Felixstowe, with container deliveries, warehousing/distribution and port health work.",
-    "modes": [
       "Sea freight",
       "Air freight",
-      "Customs clearance",
-      "Container deliveries",
-      "Warehousing and distribution"
+      "Road freight"
     ],
     "aeoTypes": [
-      "AEOC",
       "AEOS"
     ],
-    "address": "Suite 9, Orwell House, Ferry Lane",
-    "city": "Felixstowe",
-    "region": "East of England",
-    "postcode": "IP11 3QL",
-    "country": "United Kingdom",
-    "phone": "+44 (0)1394 676691",
-    "website": "https://www.seaportfreight.co.uk",
+    "address": "Gran Via de les Corts Catalanes 641, 6th floor, doors 3-4",
+    "city": "Barcelona",
+    "region": "Catalonia",
+    "postcode": "08010",
+    "country": "Spain",
+    "phone": "+34 930 180 003",
+    "website": "https://eglobe-cargo.com",
     "sources": [
-      "https://www.seaportfreight.co.uk/about-us/aeo"
+      "https://eglobe-cargo.com/aeo-certification?lang=en"
     ],
     "checked": "2026-12-02",
     "featured": false
   },
   {
-    "slug": "global-container-services-felixstowe",
-    "name": "Global Container Services",
-    "company": "Global Container Services Ltd",
+    "slug": "eori-uk-limited",
+    "name": "EORI (UK)",
+    "company": "EORI (UK) Limited",
     "specialisms": [
-      "customs-clearance",
-      "sea-freight",
-      "air-freight",
-      "road-freight",
-      "warehousing"
+      "customs-clearance"
     ],
-    "services": "Container and cargo handling freight forwarder with customs clearance, sea/air/road freight, container haulage and warehousing and distribution.",
+    "services": "Customs brokerage and clearance through its own Customs Clearance Consortium and CABIE platform (Customs & Borders Import Export), covering consultancy, ICS2, GB Safety & Security declarations, whitelabel services and ENS, plus EIDR, FlexPay and tariff classification support.",
     "modes": [
-      "Sea freight",
-      "Air freight",
-      "Road freight",
-      "Customs clearance",
-      "Container haulage",
-      "Warehousing and distribution"
-    ],
-    "aeoTypes": [
-      "AEOF"
-    ],
-    "address": "Ordnance House, 1 Garrison Lane",
-    "city": "Felixstowe",
-    "region": "East of England",
-    "postcode": "IP11 7SH",
-    "country": "United Kingdom",
-    "phone": "+44 (0)1394 451200",
-    "website": "https://www.globalcontainers.com",
-    "sources": [
-      "https://www.globalcontainers.com/about"
-    ],
-    "checked": "2026-12-02",
-    "featured": false
-  },
-  {
-    "slug": "clearfast-hadleigh",
-    "name": "Clearfast",
-    "company": "Clearfast Ltd",
-    "specialisms": [
-      "customs-clearance",
-      "sea-freight",
-      "air-freight",
-      "road-freight",
-      "warehousing"
-    ],
-    "services": "Customs clearance and export documentation specialist with sea and air freight, UK/European transport and warehousing.",
-    "modes": [
-      "Customs clearance",
-      "Export documentation",
-      "Sea freight",
-      "Air freight",
-      "UK and European transport",
-      "Warehousing"
-    ],
-    "aeoTypes": [
-      "AEOF"
-    ],
-    "address": "9 Byford Court, Crockatt Road",
-    "city": "Hadleigh",
-    "region": "East of England",
-    "postcode": "IP7 6RD",
-    "country": "United Kingdom",
-    "phone": "+44 (0)1394 695090",
-    "website": "https://www.clearfast.co.uk",
-    "sources": [
-      "https://www.clearfast.co.uk/we-have-aeo/"
-    ],
-    "checked": "2026-12-02",
-    "featured": false
-  },
-  {
-    "slug": "casper-logistics-newcastle",
-    "name": "Casper Logistics",
-    "company": "Casper Logistics Ltd",
-    "specialisms": [
-      "customs-clearance",
-      "air-freight",
-      "sea-freight",
-      "road-freight"
-    ],
-    "services": "Freight forwarder at Newcastle Airport Freight Village offering air, sea, road and courier forwarding, customs clearance and export documentation/NCTS. Holds general AEO accreditation; the specific AEO tier (C/S/F) is not published on their site.",
-    "modes": [
-      "Air freight",
-      "Sea freight",
-      "Road freight",
-      "Courier forwarding",
-      "Customs clearance",
-      "Export documentation (NCTS)"
-    ],
-    "aeoTypes": [],
-    "address": "Airport Freightway, Freight Village, Woolsington",
-    "city": "Newcastle upon Tyne",
-    "region": "North East England",
-    "postcode": "NE13 8BH",
-    "country": "United Kingdom",
-    "phone": "+44 (0)191 214 0888",
-    "website": "https://www.casperltd.com/logistics",
-    "sources": [
-      "https://www.casperltd.com/logistics/about"
-    ],
-    "checked": "2026-12-02",
-    "featured": false
-  },
-  {
-    "slug": "arnold-spedition-rimpar",
-    "name": "Arnold Speditions",
-    "company": "Arnold Speditions GmbH",
-    "specialisms": [
-      "air-freight",
-      "sea-freight",
-      "road-freight",
-      "warehousing"
-    ],
-    "services": "Bavarian freight forwarder offering air, sea and road freight plus contract logistics and warehousing.",
-    "modes": [
-      "Air freight",
-      "Sea freight",
-      "Road freight",
-      "Contract logistics",
-      "Warehousing"
-    ],
-    "aeoTypes": [
-      "AEOF"
-    ],
-    "address": "Technologiepark, Kettelerstr. 3-11",
-    "city": "Rimpar",
-    "region": "Bavaria",
-    "postcode": "97222",
-    "country": "Germany",
-    "phone": "+49 (9365) 3008-0",
-    "website": "https://www.arnold-spedition.de",
-    "sources": [
-      "https://www.arnold-spedition.de/"
-    ],
-    "checked": "2026-12-02",
-    "featured": false
-  },
-  {
-    "slug": "hintzen-logistik-eschweiler",
-    "name": "Hintzen Logistik",
-    "company": "Hintzen Logistik GmbH",
-    "specialisms": [
-      "customs-clearance",
-      "road-freight",
-      "warehousing"
-    ],
-    "services": "Logistics and customs services with road transport and warehousing near the Belgian/Dutch border.",
-    "modes": [
-      "Customs clearance",
-      "Road transport",
-      "Warehousing"
-    ],
-    "aeoTypes": [
-      "AEOF"
-    ],
-    "address": "Hermann-Hollerith-Str. 1",
-    "city": "Eschweiler",
-    "region": "North Rhine-Westphalia",
-    "postcode": "52249",
-    "country": "Germany",
-    "phone": "+49 (0)2403 87 85 0",
-    "website": "https://www.hintzen.de",
-    "sources": [
-      "https://www.hintzen.de/authorized-economic-operator.html"
-    ],
-    "checked": "2026-12-02",
-    "featured": false
-  },
-  {
-    "slug": "woac-hamburg",
-    "name": "WOAC",
-    "company": "WOAC GmbH",
-    "specialisms": [
-      "customs-clearance",
-      "air-freight",
-      "sea-freight",
-      "road-freight"
-    ],
-    "services": "Hamburg forwarding and customs house covering customs clearance, air and sea freight and road transport.",
-    "modes": [
-      "Customs clearance",
-      "Air freight",
-      "Sea freight",
-      "Road transport"
+      "Customs clearance"
     ],
     "aeoTypes": [
       "AEOC"
     ],
-    "address": "Elbberg 8",
-    "city": "Hamburg",
-    "region": "Hamburg",
-    "postcode": "22767",
-    "country": "Germany",
-    "phone": "+49 40 54005 0",
-    "website": "https://woac.de",
+    "address": "Turbine Innovation Centre, Coach Close, Shireoaks",
+    "city": "Worksop",
+    "region": "East Midlands",
+    "postcode": "S81 8AP",
+    "country": "United Kingdom",
+    "phone": "",
+    "website": "https://www.eori.uk",
     "sources": [
-      "https://woac.de/unternehmen"
+      "https://www.eori.uk/accreditations",
+      "https://find-and-update.company-information.service.gov.uk/company/10666593"
+    ],
+    "checked": "2026-12-02",
+    "featured": false
+  },
+  {
+    "slug": "es-customs-eupen",
+    "name": "ES Customs",
+    "company": "ES Customs",
+    "specialisms": [
+      "customs-clearance",
+      "warehousing"
+    ],
+    "services": "Customs agency handling import/export declarations and clearance, plus bonded warehouse management, on the German-speaking Belgian border.",
+    "modes": [
+      "Import/export declarations",
+      "Customs clearance",
+      "Bonded warehouse management"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "address": "Gewerbestrasse 8, Z.I. Eupen",
+    "city": "Eupen",
+    "region": "Wallonia",
+    "postcode": "4700",
+    "country": "Belgium",
+    "phone": "+32 (0)87 858 040",
+    "website": "https://www.escustoms.be",
+    "sources": [
+      "https://www.escustoms.be/en/home"
+    ],
+    "checked": "2026-12-02",
+    "featured": false
+  },
+  {
+    "slug": "eurofret-marseille",
+    "name": "Eurofret",
+    "company": "Eurofret",
+    "specialisms": [
+      "customs-clearance",
+      "sea-freight",
+      "road-freight"
+    ],
+    "services": "Marseille-based freight forwarder and customs representative handling customs clearance and sea freight, including North Africa trades.",
+    "modes": [
+      "Customs clearance",
+      "Sea freight",
+      "Road freight"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "address": "151 boulevard Danielle Casanova (BP 345, 13309 Marseille Cedex 14)",
+    "city": "Marseille",
+    "region": "Provence-Alpes-Cote d’Azur",
+    "postcode": "13014",
+    "country": "France",
+    "phone": "+33 4 88 66 15 00",
+    "website": "https://www.eurofret-mrs.com",
+    "sources": [
+      "https://www.eurofret-mrs.com/"
     ],
     "checked": "2026-12-02",
     "featured": false
@@ -710,42 +759,75 @@
     "featured": false
   },
   {
-    "slug": "huttges-transport-service-ridderkerk",
-    "name": "Huttges Transport-Service Nederland",
-    "company": "Huttges Transport-Service Nederland",
+    "slug": "fracht-ag-basel",
+    "name": "Fracht AG",
+    "company": "Fracht AG",
     "specialisms": [
       "customs-clearance",
-      "air-freight",
       "sea-freight",
+      "air-freight",
       "road-freight"
     ],
-    "services": "Transport and customs service provider offering customs formalities alongside air, sea and road freight.",
+    "services": "Basel-headquartered independent freight forwarder (Fracht Group), operating as an NVOCC and general forwarder across air and sea freight, rail, trucking and project cargo, with customs clearance and blockchain-based documentation. Holds Swiss AEO status; the specific tier is not published in the public Swiss customs register.",
     "modes": [
-      "Customs formalities",
       "Air freight",
-      "Sea freight",
-      "Road freight"
+      "Sea freight (NVOCC)",
+      "Rail freight",
+      "Road freight",
+      "Project cargo",
+      "Customs clearance"
     ],
-    "aeoTypes": [
-      "AEOC"
-    ],
-    "address": "Euroweg 2",
-    "city": "Ridderkerk",
-    "region": "South Holland",
-    "postcode": "2988 CM",
-    "country": "Netherlands",
-    "phone": "+31 (0)10 245 1180",
-    "website": "https://www.hts-nederland.nl",
+    "aeoTypes": [],
+    "address": "Birsigstrasse 79",
+    "city": "Basel",
+    "region": "Basel-Stadt",
+    "postcode": "4002",
+    "country": "Switzerland",
+    "phone": "+41 61 287 98 00",
+    "website": "https://www.fracht.com",
     "sources": [
-      "https://www.hts-nederland.nl/nl/aeo-certificering"
+      "https://www.bazg.admin.ch/dam/it/sd-web/fJPTNZCnARWE/AEO-Firmen-Liste-internet%20-%20Stand_2026_05_01%20-alphabetisch.pdf",
+      "https://www.fracht.com"
     ],
-    "checked": "2026-12-02",
+    "checked": "2026-12-21",
     "featured": false
   },
   {
-    "slug": "nouveau-shipping-and-transport-dordrecht",
-    "name": "Nouveau Shipping & Transport",
-    "company": "Nouveau Shipping & Transport B.V.",
+    "slug": "freja-transport-logistics-as-langhus",
+    "name": "FREJA Transport & Logistics",
+    "company": "FREJA Transport & Logistics AS",
+    "specialisms": [
+      "customs-clearance",
+      "road-freight",
+      "warehousing"
+    ],
+    "services": "Norwegian arm of the Danish-founded FREJA group, offering road freight and logistics to and from Norway and across more than 50 countries, with regional offices including Ålesund. Holds AEOS (security and safety) status from Norwegian Customs.",
+    "modes": [
+      "Road freight",
+      "Warehousing",
+      "Customs clearance"
+    ],
+    "aeoTypes": [
+      "AEOS"
+    ],
+    "address": "Snipetjernveien 2",
+    "city": "Langhus",
+    "region": "Viken",
+    "postcode": "1405",
+    "country": "Norway",
+    "phone": "+47 22 07 50 00",
+    "website": "https://no.freja.com",
+    "sources": [
+      "https://toll.no/files/04d53ab96aa7a7dcc29314ae2c4f92c93588c7b3.pdf",
+      "https://www.topograph.co/companies/no/freja-transport-logistics-as-927908492"
+    ],
+    "checked": "2026-12-21",
+    "featured": false
+  },
+  {
+    "slug": "gebruder-weiss-ag-altenrhein",
+    "name": "Gebrüder Weiss",
+    "company": "Gebrüder Weiss AG",
     "specialisms": [
       "customs-clearance",
       "air-freight",
@@ -753,28 +835,92 @@
       "road-freight",
       "warehousing"
     ],
-    "services": "Rotterdam-area forwarder and customs broker handling customs formalities plus air, sea and road freight and warehousing.",
+    "services": "Swiss arm of the Austrian-founded Gebrüder Weiss logistics group, offering air, sea and road freight, logistics terminals and customs clearance from its Altenrhein site near the Austrian and German borders. Holds Swiss AEO status; the specific tier is not published in the public Swiss customs register.",
     "modes": [
-      "Customs brokerage",
       "Air freight",
       "Sea freight",
       "Road freight",
-      "Warehousing"
+      "Logistics terminals",
+      "Customs clearance"
+    ],
+    "aeoTypes": [],
+    "address": "Werftstrasse 1",
+    "city": "Altenrhein",
+    "region": "St. Gallen",
+    "postcode": "9423",
+    "country": "Switzerland",
+    "phone": "+41 58 458 55 55",
+    "website": "https://www.gw-world.com",
+    "sources": [
+      "https://www.bazg.admin.ch/dam/it/sd-web/fJPTNZCnARWE/AEO-Firmen-Liste-internet%20-%20Stand_2026_05_01%20-alphabetisch.pdf",
+      "https://www.gw-world.com/fileadmin/Country_Documents/CH_documents/Information__fuer_Kunden_gem_Art_19_DSG_-_Schweiz_final.pdf"
+    ],
+    "checked": "2026-12-21",
+    "featured": false
+  },
+  {
+    "slug": "global-container-services-felixstowe",
+    "name": "Global Container Services",
+    "company": "Global Container Services Ltd",
+    "specialisms": [
+      "customs-clearance",
+      "sea-freight",
+      "air-freight",
+      "road-freight",
+      "warehousing"
+    ],
+    "services": "Container and cargo handling freight forwarder with customs clearance, sea/air/road freight, container haulage and warehousing and distribution.",
+    "modes": [
+      "Sea freight",
+      "Air freight",
+      "Road freight",
+      "Customs clearance",
+      "Container haulage",
+      "Warehousing and distribution"
     ],
     "aeoTypes": [
-      "AEOS"
+      "AEOF"
     ],
-    "address": "Bomkade 20",
-    "city": "Dordrecht",
-    "region": "South Holland",
-    "postcode": "3311 JD",
-    "country": "Netherlands",
-    "phone": "+31 (0)85 273 3977",
-    "website": "https://nouveautransport.com",
+    "address": "Ordnance House, 1 Garrison Lane",
+    "city": "Felixstowe",
+    "region": "East of England",
+    "postcode": "IP11 7SH",
+    "country": "United Kingdom",
+    "phone": "+44 (0)1394 451200",
+    "website": "https://www.globalcontainers.com",
     "sources": [
-      "https://nouveautransport.com/aeo"
+      "https://www.globalcontainers.com/about"
     ],
     "checked": "2026-12-02",
+    "featured": false
+  },
+  {
+    "slug": "gls-austria-ansfelden",
+    "name": "GLS Austria",
+    "company": "General Logistics Systems Austria GmbH",
+    "specialisms": [
+      "customs-clearance",
+      "road-freight"
+    ],
+    "services": "Austrian national parcel and express carrier (part of the GLS Group), registered with Austrian customs as an Authorised Economic Operator since 2019, enabling faster handling of international consignments including growing export volumes to Switzerland. Holds general Austrian AEO status; the specific tier (C/S/F) is not published in its press materials.",
+    "modes": [
+      "Parcel and express delivery",
+      "International shipping",
+      "Customs clearance"
+    ],
+    "aeoTypes": [],
+    "address": "Traunuferstraße 105a",
+    "city": "Ansfelden",
+    "region": "Upper Austria",
+    "postcode": "4052",
+    "country": "Austria",
+    "phone": "+43 5 9876 3000",
+    "website": "https://gls-group.eu/AT/en/home/",
+    "sources": [
+      "https://api.gls-group.eu/AT/en/newsroom/press-room/press-releases/custom-certification/",
+      "https://gls-group.eu/AT/en/corporate-information"
+    ],
+    "checked": "2026-12-21",
     "featured": false
   },
   {
@@ -813,97 +959,65 @@
     "featured": false
   },
   {
-    "slug": "eurofret-marseille",
-    "name": "Eurofret",
-    "company": "Eurofret",
+    "slug": "hintzen-logistik-eschweiler",
+    "name": "Hintzen Logistik",
+    "company": "Hintzen Logistik GmbH",
     "specialisms": [
       "customs-clearance",
+      "road-freight",
+      "warehousing"
+    ],
+    "services": "Logistics and customs services with road transport and warehousing near the Belgian/Dutch border.",
+    "modes": [
+      "Customs clearance",
+      "Road transport",
+      "Warehousing"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "address": "Hermann-Hollerith-Str. 1",
+    "city": "Eschweiler",
+    "region": "North Rhine-Westphalia",
+    "postcode": "52249",
+    "country": "Germany",
+    "phone": "+49 (0)2403 87 85 0",
+    "website": "https://www.hintzen.de",
+    "sources": [
+      "https://www.hintzen.de/authorized-economic-operator.html"
+    ],
+    "checked": "2026-12-02",
+    "featured": false
+  },
+  {
+    "slug": "huttges-transport-service-ridderkerk",
+    "name": "Huttges Transport-Service Nederland",
+    "company": "Huttges Transport-Service Nederland",
+    "specialisms": [
+      "customs-clearance",
+      "air-freight",
       "sea-freight",
       "road-freight"
     ],
-    "services": "Marseille-based freight forwarder and customs representative handling customs clearance and sea freight, including North Africa trades.",
+    "services": "Transport and customs service provider offering customs formalities alongside air, sea and road freight.",
     "modes": [
-      "Customs clearance",
+      "Customs formalities",
+      "Air freight",
       "Sea freight",
       "Road freight"
     ],
     "aeoTypes": [
-      "AEOF"
-    ],
-    "address": "151 boulevard Danielle Casanova (BP 345, 13309 Marseille Cedex 14)",
-    "city": "Marseille",
-    "region": "Provence-Alpes-Cote d’Azur",
-    "postcode": "13014",
-    "country": "France",
-    "phone": "+33 4 88 66 15 00",
-    "website": "https://www.eurofret-mrs.com",
-    "sources": [
-      "https://www.eurofret-mrs.com/"
-    ],
-    "checked": "2026-12-02",
-    "featured": false
-  },
-  {
-    "slug": "transrad-fleurus",
-    "name": "Transrad",
-    "company": "Transrad SA",
-    "specialisms": [
-      "customs-clearance",
-      "road-freight",
-      "air-freight",
-      "sea-freight",
-      "warehousing"
-    ],
-    "services": "Customs representation and transport group offering road, rail, air and sea transport plus storage and customs representation.",
-    "modes": [
-      "Customs representation",
-      "Road and rail transport",
-      "Air freight",
-      "Sea freight",
-      "Storage"
-    ],
-    "aeoTypes": [
-      "AEOF"
-    ],
-    "address": "Avenue de l’Esperance 1, Zoning Industriel - Site IRE",
-    "city": "Fleurus",
-    "region": "Wallonia",
-    "postcode": "6220",
-    "country": "Belgium",
-    "phone": "+32 71 15 20 60",
-    "website": "https://www.transrad.be",
-    "sources": [
-      "https://www.transrad.be/en/aeo-certification"
-    ],
-    "checked": "2026-12-02",
-    "featured": false
-  },
-  {
-    "slug": "es-customs-eupen",
-    "name": "ES Customs",
-    "company": "ES Customs",
-    "specialisms": [
-      "customs-clearance",
-      "warehousing"
-    ],
-    "services": "Customs agency handling import/export declarations and clearance, plus bonded warehouse management, on the German-speaking Belgian border.",
-    "modes": [
-      "Import/export declarations",
-      "Customs clearance",
-      "Bonded warehouse management"
-    ],
-    "aeoTypes": [
       "AEOC"
     ],
-    "address": "Gewerbestrasse 8, Z.I. Eupen",
-    "city": "Eupen",
-    "region": "Wallonia",
-    "postcode": "4700",
-    "country": "Belgium",
-    "phone": "+32 (0)87 858 040",
-    "website": "https://www.escustoms.be",
+    "address": "Euroweg 2",
+    "city": "Ridderkerk",
+    "region": "South Holland",
+    "postcode": "2988 CM",
+    "country": "Netherlands",
+    "phone": "+31 (0)10 245 1180",
+    "website": "https://www.hts-nederland.nl",
     "sources": [
-      "https://www.escustoms.be/en/home"
+      "https://www.hts-nederland.nl/nl/aeo-certificering"
     ],
     "checked": "2026-12-02",
     "featured": false
@@ -944,102 +1058,103 @@
     "featured": false
   },
   {
-    "slug": "ace-express-freight-lusk",
-    "name": "Ace Express Freight",
-    "company": "Ace Express Freight",
+    "slug": "isca-forwarding-exeter",
+    "name": "Isca Forwarding",
+    "company": "Isca Forwarding Ltd",
     "specialisms": [
       "customs-clearance",
       "air-freight",
       "sea-freight",
-      "road-freight",
-      "warehousing"
+      "road-freight"
     ],
-    "services": "Irish forwarder with head office and cross-dock at Lusk offering customs clearance, air/sea/road freight and warehousing. Holds general AEO accreditation; the specific AEO tier (C/S/F) is not published on their site.",
+    "services": "Regional freight forwarder operating from Exeter Airport with air, sea and road freight, customs clearance and case packing for fragile or oversize cargo. Holds general AEO accreditation; the specific AEO tier (C/S/F) is not published on their site.",
     "modes": [
-      "Customs clearance",
       "Air freight",
       "Sea freight",
       "Road freight",
-      "Cross-dock warehousing"
+      "Customs clearance",
+      "Fragile and oversize case packing"
     ],
     "aeoTypes": [],
-    "address": "Head Office & Cross Dock, Blakes Cross",
-    "city": "Lusk, Co. Dublin",
-    "region": "Dublin",
-    "postcode": "K45 WY42",
-    "country": "Ireland",
-    "phone": "+353 1 870 2600",
-    "website": "https://www.aceexpressfreight.com",
+    "address": "Unit 6, Newbery Commercial Centre, Exeter Airport Business Park, Clyst Honiton",
+    "city": "Exeter",
+    "region": "South West England",
+    "postcode": "EX5 2UL",
+    "country": "United Kingdom",
+    "phone": "+44 (0)1392 369923",
+    "website": "https://www.iscaforwarding.co.uk",
     "sources": [
-      "https://www.aceexpressfreight.com/excellence/our-accreditations"
+      "https://www.iscaforwarding.co.uk/aeo-certified"
     ],
     "checked": "2026-12-02",
     "featured": false
   },
   {
-    "slug": "terramar-gdynia",
-    "name": "Terramar Spedycja Miedzynarodowa",
-    "company": "Terramar Spedycja Miedzynarodowa Sp. z o.o.",
+    "slug": "jeavons-eurotir-birmingham",
+    "name": "Jeavons Eurotir",
+    "company": "Jeavons Eurotir Ltd",
     "specialisms": [
       "customs-clearance",
+      "road-freight",
       "sea-freight",
       "air-freight",
-      "road-freight",
       "warehousing"
     ],
-    "services": "International freight forwarder and customs agency at Gdynia offering clearance including simplified procedures, temporary and customs warehousing, and sea, air, road and rail freight.",
+    "services": "Customs brokerage and European road/ADR groupage and full-load transport, with LCL/FCL sea freight, air freight and bonded plus general warehousing.",
     "modes": [
-      "Customs clearance (incl. simplified procedures)",
-      "Sea freight",
+      "Customs brokerage",
+      "European road/ADR groupage and full loads",
+      "LCL/FCL sea freight",
       "Air freight",
-      "Road and rail freight",
-      "Temporary and customs warehousing"
+      "Bonded and general warehousing"
     ],
     "aeoTypes": [
       "AEOF"
     ],
-    "address": "ul. Rotterdamska 3",
-    "city": "Gdynia",
-    "region": "Pomerania",
-    "postcode": "81-337",
-    "country": "Poland",
-    "phone": "+48 58 627 48 53",
-    "website": "https://www.terramar.pl",
+    "address": "Unit 4, Seeleys Park, Seeleys Road, Tyseley",
+    "city": "Birmingham",
+    "region": "West Midlands",
+    "postcode": "B11 2LR",
+    "country": "United Kingdom",
+    "phone": "+44 (0)121 765 4166",
+    "website": "https://www.jeavonseurotir.co.uk",
     "sources": [
-      "https://www.terramar.pl/en/customs-clearances"
+      "https://www.jeavonseurotir.co.uk/accreditations"
     ],
     "checked": "2026-12-02",
     "featured": false
   },
   {
-    "slug": "sea-logistics-suchy-dwor",
-    "name": "Sea-Logistics",
-    "company": "Sea-Logistics Sp. z o.o.",
+    "slug": "jjx-logistics-kingswinford",
+    "name": "JJX Logistics",
+    "company": "JJX Limited",
     "specialisms": [
       "customs-clearance",
-      "sea-freight",
       "road-freight",
+      "air-freight",
+      "sea-freight",
       "warehousing"
     ],
-    "services": "Customs agency and forwarder near Gdansk handling customs clearance, sea and road freight and warehousing.",
+    "services": "Time-critical and European road haulage with ADR/hazardous goods capability, plus air and sea freight, in-house customs clearance and bonded/excise warehousing and fulfilment.",
     "modes": [
-      "Customs clearance",
+      "European road haulage (ADR/hazardous goods)",
+      "Air freight",
       "Sea freight",
-      "Road freight",
-      "Warehousing"
+      "Customs clearance",
+      "Bonded and excise warehousing"
     ],
     "aeoTypes": [
-      "AEOC"
+      "AEOS"
     ],
-    "address": "ul. Slowikowa 13",
-    "city": "Suchy Dwor",
-    "region": "Pomerania",
-    "postcode": "81-198",
-    "country": "Poland",
-    "phone": "+48 58 781 77 77",
-    "website": "https://www.sealog.pl",
+    "address": "Unit 66, Third Avenue, Pensnett Trading Estate",
+    "city": "Kingswinford",
+    "region": "West Midlands",
+    "postcode": "DY6 7GA",
+    "country": "United Kingdom",
+    "phone": "+44 (0)1384 221 642",
+    "website": "https://www.jjxlogistics.co.uk",
     "sources": [
-      "https://www.sealog.pl/pl/aeo"
+      "https://www.jjxlogistics.co.uk/uk-aeo-certified"
     ],
     "checked": "2026-12-02",
     "featured": false
@@ -1081,36 +1196,204 @@
     "featured": false
   },
   {
-    "slug": "eglobe-intermodal-barcelona",
-    "name": "Eglobe Intermodal",
-    "company": "EGLOBE INTERMODAL S.A.",
+    "slug": "nouveau-shipping-and-transport-dordrecht",
+    "name": "Nouveau Shipping & Transport",
+    "company": "Nouveau Shipping & Transport B.V.",
     "specialisms": [
       "customs-clearance",
-      "sea-freight",
       "air-freight",
-      "road-freight"
+      "sea-freight",
+      "road-freight",
+      "warehousing"
     ],
-    "services": "Barcelona forwarder offering customs clearance plus sea, air and road freight and logistics.",
+    "services": "Rotterdam-area forwarder and customs broker handling customs formalities plus air, sea and road freight and warehousing.",
     "modes": [
-      "Customs clearance",
-      "Sea freight",
+      "Customs brokerage",
       "Air freight",
-      "Road freight"
+      "Sea freight",
+      "Road freight",
+      "Warehousing"
     ],
     "aeoTypes": [
       "AEOS"
     ],
-    "address": "Gran Via de les Corts Catalanes 641, 6th floor, doors 3-4",
-    "city": "Barcelona",
-    "region": "Catalonia",
-    "postcode": "08010",
-    "country": "Spain",
-    "phone": "+34 930 180 003",
-    "website": "https://eglobe-cargo.com",
+    "address": "Bomkade 20",
+    "city": "Dordrecht",
+    "region": "South Holland",
+    "postcode": "3311 JD",
+    "country": "Netherlands",
+    "phone": "+31 (0)85 273 3977",
+    "website": "https://nouveautransport.com",
     "sources": [
-      "https://eglobe-cargo.com/aeo-certification?lang=en"
+      "https://nouveautransport.com/aeo"
     ],
     "checked": "2026-12-02",
+    "featured": false
+  },
+  {
+    "slug": "postnord-tpl-solna",
+    "name": "PostNord TPL",
+    "company": "PostNord TPL",
+    "specialisms": [
+      "customs-clearance",
+      "warehousing"
+    ],
+    "services": "Third-party logistics and customs arm of the PostNord group, offering Nordic customs clearance, import and export declarations and preferential-treatment guidance from its Solna head office. Holds both AEOC (customs simplification) and AEOS (security and safety) status.",
+    "modes": [
+      "Customs clearance",
+      "Import/export declarations",
+      "Contract logistics/warehousing"
+    ],
+    "aeoTypes": [
+      "AEOC",
+      "AEOS"
+    ],
+    "address": "Terminalvägen 24",
+    "city": "Solna",
+    "region": "Stockholm",
+    "postcode": "171 73",
+    "country": "Sweden",
+    "phone": "",
+    "website": "https://www.tpl.postnord.com",
+    "sources": [
+      "https://www.tpl.postnord.com/en/services/customs-services/",
+      "https://www.tpl.postnord.com/en/contact"
+    ],
+    "checked": "2026-12-21",
+    "featured": false
+  },
+  {
+    "slug": "rhenus-logistics-ag-basel",
+    "name": "Rhenus Logistics",
+    "company": "Rhenus Logistics AG",
+    "specialisms": [
+      "customs-clearance",
+      "road-freight",
+      "sea-freight",
+      "air-freight",
+      "warehousing"
+    ],
+    "services": "Swiss arm of the Rhenus Group, a worldwide logistics provider, offering freight forwarding, logistics and customs advisory from its Basel office, alongside archiving, mobile data destruction and warehouse rental. Holds Swiss AEO status; the specific tier is not published in the public Swiss customs register.",
+    "modes": [
+      "Road freight",
+      "Sea freight",
+      "Air freight",
+      "Warehousing",
+      "Customs advisory"
+    ],
+    "aeoTypes": [],
+    "address": "Wiesendamm 4",
+    "city": "Basel",
+    "region": "Basel-Stadt",
+    "postcode": "4057",
+    "country": "Switzerland",
+    "phone": "+41 61 639 37 37",
+    "website": "https://www.rhenus.group",
+    "sources": [
+      "https://www.bazg.admin.ch/dam/it/sd-web/fJPTNZCnARWE/AEO-Firmen-Liste-internet%20-%20Stand_2026_05_01%20-alphabetisch.pdf",
+      "https://search.ch/tel/basel/wiesendamm-4/rhenus-logistics-ag.en.html"
+    ],
+    "checked": "2026-12-21",
+    "featured": false
+  },
+  {
+    "slug": "sea-logistics-suchy-dwor",
+    "name": "Sea-Logistics",
+    "company": "Sea-Logistics Sp. z o.o.",
+    "specialisms": [
+      "customs-clearance",
+      "sea-freight",
+      "road-freight",
+      "warehousing"
+    ],
+    "services": "Customs agency and forwarder near Gdansk handling customs clearance, sea and road freight and warehousing.",
+    "modes": [
+      "Customs clearance",
+      "Sea freight",
+      "Road freight",
+      "Warehousing"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "address": "ul. Slowikowa 13",
+    "city": "Suchy Dwor",
+    "region": "Pomerania",
+    "postcode": "81-198",
+    "country": "Poland",
+    "phone": "+48 58 781 77 77",
+    "website": "https://www.sealog.pl",
+    "sources": [
+      "https://www.sealog.pl/pl/aeo"
+    ],
+    "checked": "2026-12-02",
+    "featured": false
+  },
+  {
+    "slug": "seaport-freight-services-felixstowe",
+    "name": "Seaport Freight Services",
+    "company": "Seaport Freight Services Ltd",
+    "specialisms": [
+      "customs-clearance",
+      "sea-freight",
+      "air-freight",
+      "warehousing"
+    ],
+    "services": "International freight forwarding and customs clearance at Felixstowe, with container deliveries, warehousing/distribution and port health work.",
+    "modes": [
+      "Sea freight",
+      "Air freight",
+      "Customs clearance",
+      "Container deliveries",
+      "Warehousing and distribution"
+    ],
+    "aeoTypes": [
+      "AEOC",
+      "AEOS"
+    ],
+    "address": "Suite 9, Orwell House, Ferry Lane",
+    "city": "Felixstowe",
+    "region": "East of England",
+    "postcode": "IP11 3QL",
+    "country": "United Kingdom",
+    "phone": "+44 (0)1394 676691",
+    "website": "https://www.seaportfreight.co.uk",
+    "sources": [
+      "https://www.seaportfreight.co.uk/about-us/aeo"
+    ],
+    "checked": "2026-12-02",
+    "featured": false
+  },
+  {
+    "slug": "seko-logistics-denmark-brondby",
+    "name": "SEKO Logistics Denmark",
+    "company": "SEKO Logistics Denmark",
+    "specialisms": [
+      "customs-clearance",
+      "warehousing"
+    ],
+    "services": "Nordic-gateway office of the global SEKO Logistics network, providing customs brokerage, import/export trade services and pick-up and delivery across Scandinavia and Europe from its Brøndby warehouse near Copenhagen. Holds AEO status for both customs formalities and security.",
+    "modes": [
+      "Customs brokerage",
+      "Import/export trade services",
+      "Warehousing"
+    ],
+    "aeoTypes": [
+      "AEOC",
+      "AEOS"
+    ],
+    "address": "Kirkebjerg Parkvej 9, 1st Floor",
+    "city": "Brøndby",
+    "region": "Capital Region",
+    "postcode": "DK-2605",
+    "country": "Denmark",
+    "phone": "+45 63 23 23 23",
+    "website": "https://www.sekologistics.com",
+    "sources": [
+      "https://www.sekologistics.com/emea-en/resource-hub/news/seko-logistics-denmark-obtains-aeo-certification-status",
+      "https://www.sekologistics.com/apac-en/regions/europe/denmark/seko-logistics-denmark"
+    ],
+    "checked": "2026-12-21",
     "featured": false
   },
   {
@@ -1143,9 +1426,43 @@
     "featured": false
   },
   {
-    "slug": "dynamic-forwarding-international-como",
-    "name": "Dynamic Forwarding International",
-    "company": "Dynamic Forwarding International S.r.l.",
+    "slug": "simarco-worldwide-logistics-witham",
+    "name": "Simarco Worldwide Logistics",
+    "company": "Simarco Worldwide Logistics Ltd",
+    "specialisms": [
+      "air-freight",
+      "sea-freight",
+      "road-freight",
+      "customs-clearance",
+      "warehousing"
+    ],
+    "services": "Freight forwarding across air, ocean and UK/European road transport, with customs compliance, customs brokerage and advisory, DDP exports to the EU via France, UK and EU CBAM compliance, and warehousing and storage. Serves automotive, FMCG, industrial and manufacturing, retail and fashion, and SME customers.",
+    "modes": [
+      "Air freight",
+      "Ocean freight (export and import)",
+      "UK and European road transport",
+      "Warehousing and storage"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "address": "Simarco House, Crittall Road",
+    "city": "Witham",
+    "region": "Essex",
+    "postcode": "CM8 3DR",
+    "country": "United Kingdom",
+    "phone": "+44 (0)1376 501 110",
+    "website": "https://www.simarco.com",
+    "sources": [
+      "https://www.simarco.com/aeo-certification-explained-why-it-matters-and-how-simarco-leads-the-way/"
+    ],
+    "checked": "2026-12-02",
+    "featured": false
+  },
+  {
+    "slug": "terramar-gdynia",
+    "name": "Terramar Spedycja Miedzynarodowa",
+    "company": "Terramar Spedycja Miedzynarodowa Sp. z o.o.",
     "specialisms": [
       "customs-clearance",
       "sea-freight",
@@ -1153,26 +1470,95 @@
       "road-freight",
       "warehousing"
     ],
-    "services": "Forwarder and customs broker near Milan Malpensa offering customs clearance, sea/air/road freight and warehousing/logistics.",
+    "services": "International freight forwarder and customs agency at Gdynia offering clearance including simplified procedures, temporary and customs warehousing, and sea, air, road and rail freight.",
     "modes": [
-      "Customs brokerage",
+      "Customs clearance (incl. simplified procedures)",
       "Sea freight",
       "Air freight",
-      "Road freight",
-      "Warehousing and logistics"
+      "Road and rail freight",
+      "Temporary and customs warehousing"
     ],
     "aeoTypes": [
       "AEOF"
     ],
-    "address": "Via Francesco Petrarca 35/A",
-    "city": "Rovello Porro (CO)",
-    "region": "Lombardy",
-    "postcode": "22070",
-    "country": "Italy",
-    "phone": "+39 02 6630 0640",
-    "website": "https://mildynamic.it",
+    "address": "ul. Rotterdamska 3",
+    "city": "Gdynia",
+    "region": "Pomerania",
+    "postcode": "81-337",
+    "country": "Poland",
+    "phone": "+48 58 627 48 53",
+    "website": "https://www.terramar.pl",
     "sources": [
-      "https://mildynamic.it/certificazioni"
+      "https://www.terramar.pl/en/customs-clearances"
+    ],
+    "checked": "2026-12-02",
+    "featured": false
+  },
+  {
+    "slug": "transrad-fleurus",
+    "name": "Transrad",
+    "company": "Transrad SA",
+    "specialisms": [
+      "customs-clearance",
+      "road-freight",
+      "air-freight",
+      "sea-freight",
+      "warehousing"
+    ],
+    "services": "Customs representation and transport group offering road, rail, air and sea transport plus storage and customs representation.",
+    "modes": [
+      "Customs representation",
+      "Road and rail transport",
+      "Air freight",
+      "Sea freight",
+      "Storage"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "address": "Avenue de l’Esperance 1, Zoning Industriel - Site IRE",
+    "city": "Fleurus",
+    "region": "Wallonia",
+    "postcode": "6220",
+    "country": "Belgium",
+    "phone": "+32 71 15 20 60",
+    "website": "https://www.transrad.be",
+    "sources": [
+      "https://www.transrad.be/en/aeo-certification"
+    ],
+    "checked": "2026-12-02",
+    "featured": false
+  },
+  {
+    "slug": "tudor-international-freight-horsforth",
+    "name": "Tudor International Freight",
+    "company": "Tudor International Freight Limited",
+    "specialisms": [
+      "air-freight",
+      "sea-freight",
+      "road-freight",
+      "customs-clearance"
+    ],
+    "services": "Air, sea and road freight forwarding for businesses and individuals, with export and import documentation, customs clearance, courier and express services, freight packaging, warehousing and specialist project logistics including dangerous goods and out-of-gauge cargo.",
+    "modes": [
+      "Air freight",
+      "Sea freight",
+      "Road freight",
+      "Customs clearance",
+      "Project logistics"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "address": "Low Hall Business Park, Low Hall Road",
+    "city": "Horsforth, Leeds",
+    "region": "Yorkshire and the Humber",
+    "postcode": "LS18 4EF",
+    "country": "United Kingdom",
+    "phone": "+44 (0)333 1234 747",
+    "website": "https://tudorfreight.com",
+    "sources": [
+      "https://tudorfreight.com/logistics/latest-news/2016/tudor-international-is-an-authorised-economic-operator/"
     ],
     "checked": "2026-12-02",
     "featured": false
@@ -1206,6 +1592,39 @@
     "website": "https://varova.fi",
     "sources": [
       "https://varova.fi/en/aeo"
+    ],
+    "checked": "2026-12-02",
+    "featured": false
+  },
+  {
+    "slug": "woac-hamburg",
+    "name": "WOAC",
+    "company": "WOAC GmbH",
+    "specialisms": [
+      "customs-clearance",
+      "air-freight",
+      "sea-freight",
+      "road-freight"
+    ],
+    "services": "Hamburg forwarding and customs house covering customs clearance, air and sea freight and road transport.",
+    "modes": [
+      "Customs clearance",
+      "Air freight",
+      "Sea freight",
+      "Road transport"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "address": "Elbberg 8",
+    "city": "Hamburg",
+    "region": "Hamburg",
+    "postcode": "22767",
+    "country": "Germany",
+    "phone": "+49 40 54005 0",
+    "website": "https://woac.de",
+    "sources": [
+      "https://woac.de/unternehmen"
     ],
     "checked": "2026-12-02",
     "featured": false

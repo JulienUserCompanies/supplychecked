@@ -1,5 +1,59 @@
 [
   {
+    "slug": "alfa-forwarding-sp-z-o-o",
+    "name": "'Alfa Forwarding' Sp. z o.o.",
+    "company": "'Alfa Forwarding' Sp. z o.o.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Poland",
+    "country": "Poland",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOS (Security and safety) status, effective 13/05/2016, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOS"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25forward%25&aeoCountry=PL&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "a-ferstl-speditionsgesellschaft-m-b-h",
+    "name": "A. Ferstl Speditionsgesellschaft m.b.H.",
+    "company": "A. Ferstl Speditionsgesellschaft m.b.H.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Austria",
+    "country": "Austria",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 05/08/2009, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=AT&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
     "slug": "aaa-freight-services-london",
     "name": "AAA Freight Services",
     "company": "AAA Freight Services Ltd",
@@ -30,6 +84,33 @@
       "https://pl.trustpilot.com/review/aaafreightservices.com"
     ],
     "checked": "2026-12-02",
+    "featured": false
+  },
+  {
+    "slug": "aarus-aduanas-transitos-sl",
+    "name": "Aarus Aduanas & Tránsitos, SL",
+    "company": "Aarus Aduanas & Tránsitos, SL",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Spain",
+    "country": "Spain",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 08/06/2015, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25transit%25&aeoCountry=ES&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
     "featured": false
   },
   {
@@ -100,6 +181,222 @@
     "featured": false
   },
   {
+    "slug": "aduanas-y-transitos-luis-felipe-suarez-sl",
+    "name": "Aduanas y Tránsitos Luis Felipe Suárez SL",
+    "company": "Aduanas y Tránsitos Luis Felipe Suárez SL",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Spain",
+    "country": "Spain",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 21/07/2018, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25transit%25&aeoCountry=ES&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "aduanas-y-transitos-valira-sl",
+    "name": "Aduanas y Tránsitos Valira, SL",
+    "company": "Aduanas y Tránsitos Valira, SL",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Spain",
+    "country": "Spain",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 26/12/2011, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25transit%25&aeoCountry=ES&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "advantage-forwarding-limited",
+    "name": "Advantage Forwarding Limited",
+    "company": "Advantage Forwarding Limited",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Ireland",
+    "country": "Ireland",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 12/08/2020, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25forward%25&aeoCountry=IE&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "agencia-transitaria-del-nalon-slu",
+    "name": "Agencia Transitaria del Nalón SLU",
+    "company": "Agencia Transitaria del Nalón SLU",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Spain",
+    "country": "Spain",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 11/09/2012, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25transit%25&aeoCountry=ES&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "agencja-celna-i-spedycja-merkuriusz-sp-z-o-o",
+    "name": "Agencja Celna i Spedycja Merkuriusz Sp. z o.o.",
+    "company": "Agencja Celna i Spedycja Merkuriusz Sp. z o.o.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Poland",
+    "country": "Poland",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 28/05/2010, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=PL&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "al-va-transitos-y-aduanas-sl",
+    "name": "Al-Va Tránsitos y Aduanas, SL",
+    "company": "Al-Va Tránsitos y Aduanas, SL",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Spain",
+    "country": "Spain",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 31/10/2017, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25transit%25&aeoCountry=ES&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "algetransit-s-l",
+    "name": "Algetransit, S.L.",
+    "company": "Algetransit, S.L.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Spain",
+    "country": "Spain",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 28/01/2017, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25transit%25&aeoCountry=ES&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "allsta-express-spedition-gmbh",
+    "name": "ALLSTA Express Spedition GmbH",
+    "company": "ALLSTA Express Spedition GmbH",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Austria",
+    "country": "Austria",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 04/04/2021, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=AT&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
     "region": "Basel-Stadt",
     "country": "Switzerland",
     "phone": "",
@@ -124,6 +421,114 @@
     "name": "ALS Customs Services AG",
     "company": "ALS Customs Services AG",
     "services": "Swiss branch of the ALS Customs Services group, a customs brokerage specialist operating in 17 countries handling import, export and transit declarations. Holds general AEO status; the specific tier is not published by the Federal Office for Customs and Border Security."
+  },
+  {
+    "slug": "am-zoll-service-spedition-gmbh",
+    "name": "AM Zoll-Service, Spedition GmbH",
+    "company": "AM Zoll-Service, Spedition GmbH",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Austria",
+    "country": "Austria",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 02/12/2011, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=AT&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "annsped-agencja-celna",
+    "name": "ANNSPED Agencja Celna",
+    "company": "ANNSPED Agencja Celna",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Poland",
+    "country": "Poland",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 04/01/2012, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=PL&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "antwerp-forwarding-customs-services",
+    "name": "Antwerp Forwarding & Customs Services",
+    "company": "Antwerp Forwarding & Customs Services",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Belgium",
+    "country": "Belgium",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 19/09/2014, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25forward%25&aeoCountry=BE&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "antwerp-shipping-and-forwarding-company",
+    "name": "Antwerp Shipping and Forwarding Company",
+    "company": "Antwerp Shipping and Forwarding Company",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Belgium",
+    "country": "Belgium",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 28/03/2018, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25forward%25&aeoCountry=BE&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
   },
   {
     "slug": "arnold-spedition-rimpar",
@@ -157,6 +562,87 @@
       "https://www.arnold-spedition.de/"
     ],
     "checked": "2026-12-02",
+    "featured": false
+  },
+  {
+    "slug": "asesores-de-aduanas-y-transitarios-sl",
+    "name": "Asesores de Aduanas y Transitarios SL",
+    "company": "Asesores de Aduanas y Transitarios SL",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Spain",
+    "country": "Spain",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 29/08/2021, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25transit%25&aeoCountry=ES&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "aso-transitos-y-despachos-sl",
+    "name": "ASO Tránsitos y Despachos SL",
+    "company": "ASO Tránsitos y Despachos SL",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Spain",
+    "country": "Spain",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 19/12/2025, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25transit%25&aeoCountry=ES&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "atilla-spedition-gmbh",
+    "name": "ATILLA Spedition GmbH",
+    "company": "ATILLA Spedition GmbH",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Austria",
+    "country": "Austria",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 23/10/2023, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=AT&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
     "featured": false
   },
   {
@@ -252,6 +738,33 @@
     "featured": false
   },
   {
+    "slug": "belgian-fruit-forwarding-company",
+    "name": "Belgian Fruit Forwarding Company",
+    "company": "Belgian Fruit Forwarding Company",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Belgium",
+    "country": "Belgium",
+    "phone": "",
+    "website": "",
+    "services": "Perishables-focused forwarder and customs agent. Holds AEOF (Customs simplifications/Security and safety) status, effective 17/05/2012, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25forward%25&aeoCountry=BE&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
     "slug": "bertschi-ag-durrenasch",
     "name": "Bertschi AG",
     "company": "Bertschi AG",
@@ -283,6 +796,87 @@
       "https://www.bertschi.com/en/location/bertschi-durrenasch-group-headquarters"
     ],
     "checked": "2026-12-21",
+    "featured": false
+  },
+  {
+    "slug": "beskid-sped-spo-ka-jawna",
+    "name": "Beskid-Sped Spółka Jawna",
+    "company": "Beskid-Sped Spółka Jawna",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Poland",
+    "country": "Poland",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 11/07/2014, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=PL&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "biuro-spedycji-miedzynarodowej-polbod-sp-z-o-o",
+    "name": "Biuro Spedycji Międzynarodowej Polbod Sp. z o.o.",
+    "company": "Biuro Spedycji Międzynarodowej Polbod Sp. z o.o.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Poland",
+    "country": "Poland",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 16/02/2010, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=PL&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "biuro-spedycji-tar-sped-jan-oleksy",
+    "name": "Biuro Spedycji Tar-Sped Jan Oleksy",
+    "company": "Biuro Spedycji Tar-Sped Jan Oleksy",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Poland",
+    "country": "Poland",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 09/11/2011, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=PL&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
     "featured": false
   },
   {
@@ -371,6 +965,114 @@
       "https://virksomhet.brreg.no/en/oppslag/enheter/862259092"
     ],
     "checked": "2026-12-21",
+    "featured": false
+  },
+  {
+    "slug": "btg-spedition-und-logistik-gmbh",
+    "name": "BTG Spedition und Logistik GmbH",
+    "company": "BTG Spedition und Logistik GmbH",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Austria",
+    "country": "Austria",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 23/10/2016, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=AT&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "c-hartwig-szczecin-spedytorzy-miedzynarodowi-sp-z-o-o",
+    "name": "C.Hartwig Szczecin Spedytorzy Międzynarodowi Sp. z o.o.",
+    "company": "C.Hartwig Szczecin Spedytorzy Międzynarodowi Sp. z o.o.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Poland",
+    "country": "Poland",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 28/10/2009, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=PL&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "carbo-sped-sp-z-o-o",
+    "name": "Carbo-Sped Sp. z o.o.",
+    "company": "Carbo-Sped Sp. z o.o.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Poland",
+    "country": "Poland",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 08/09/2011, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=PL&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "cargosped-terminal-braniewo-sp-z-o-o",
+    "name": "Cargosped Terminal Braniewo Sp. z o.o.",
+    "company": "Cargosped Terminal Braniewo Sp. z o.o.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Poland",
+    "country": "Poland",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 15/11/2012, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=PL&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
     "featured": false
   },
   {
@@ -474,6 +1176,60 @@
     "featured": false
   },
   {
+    "slug": "condor-speditions-und-transportgesellschaft-m-b-h-co",
+    "name": "Condor Speditions- und Transportgesellschaft m.b.H. & Co.",
+    "company": "Condor Speditions- und Transportgesellschaft m.b.H. & Co.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Austria",
+    "country": "Austria",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 08/05/2014, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=AT&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "consignaciones-transitos-y-transportes-internacionales-sa",
+    "name": "Consignaciones Tránsitos y Transportes Internacionales SA",
+    "company": "Consignaciones Tránsitos y Transportes Internacionales SA",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Spain",
+    "country": "Spain",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 24/06/2010, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25transit%25&aeoCountry=ES&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
     "slug": "customs-support-norway-oslo",
     "name": "Customs Support Norway AS",
     "company": "Customs Support Norway AS",
@@ -558,6 +1314,33 @@
     "featured": false
   },
   {
+    "slug": "dachser-portugal-air-and-sea-logistics-s-a",
+    "name": "Dachser Portugal Air and Sea Logistics, S.A.",
+    "company": "Dachser Portugal Air and Sea Logistics, S.A.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Portugal",
+    "country": "Portugal",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 28/03/2018, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25log%25&aeoCountry=PT&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
     "slug": "dachser-spedition-regensdorf",
     "name": "Dachser Spedition AG",
     "company": "Dachser Spedition AG",
@@ -626,6 +1409,33 @@
       "https://www.food.gov.uk/sites/default/files/media/document/external-temporary-storage-facility-list-july-2018.xlsx_2.pdf"
     ],
     "checked": "2026-12-02",
+    "featured": false
+  },
+  {
+    "slug": "delta-transitario-sa",
+    "name": "Delta Transitario, SA",
+    "company": "Delta Transitario, SA",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Spain",
+    "country": "Spain",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 06/06/2013, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25transit%25&aeoCountry=ES&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
     "featured": false
   },
   {
@@ -842,6 +1652,60 @@
     "featured": false
   },
   {
+    "slug": "dhl-global-forwarding-belgium",
+    "name": "DHL Global Forwarding (Belgium)",
+    "company": "DHL Global Forwarding (Belgium)",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Belgium",
+    "country": "Belgium",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 26/12/2012, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25forward%25&aeoCountry=BE&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "dhl-global-forwarding-denmark",
+    "name": "DHL Global Forwarding (Denmark)",
+    "company": "DHL Global Forwarding (Denmark)",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Denmark",
+    "country": "Denmark",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 25/10/2018, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25forward%25&aeoCountry=DK&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
     "slug": "dhl-global-forwarding-finland-vantaa",
     "name": "DHL Global Forwarding (Finland) Oy",
     "company": "DHL Global Forwarding (Finland) Oy",
@@ -868,6 +1732,60 @@
     "sources": [
       "https://tulli.fi/businesses/customer-status-and-cooperation/customs-customer",
       "https://largestcompanies.com/company/DHL-Global-Forwarding-Finland-Oy-128369"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "dhl-global-forwarding-sweden",
+    "name": "DHL Global Forwarding (Sweden)",
+    "company": "DHL Global Forwarding (Sweden)",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Sweden",
+    "country": "Sweden",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 28/05/2009, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25forward%25&aeoCountry=SE&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "dhl-global-forwarding-ireland-ltd",
+    "name": "DHL Global Forwarding Ireland Ltd.",
+    "company": "DHL Global Forwarding Ireland Ltd.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Ireland",
+    "country": "Ireland",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 27/10/2009, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25forward%25&aeoCountry=IE&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
     ],
     "featured": false
   },
@@ -906,6 +1824,33 @@
     "featured": false
   },
   {
+    "slug": "dhl-global-forwarding-poland-sp-z-o-o",
+    "name": "DHL Global Forwarding Poland Sp. z o.o.",
+    "company": "DHL Global Forwarding Poland Sp. z o.o.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Poland",
+    "country": "Poland",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 18/11/2008, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25forward%25&aeoCountry=PL&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
     "region": "Basel-Stadt",
     "country": "Switzerland",
     "phone": "",
@@ -933,6 +1878,33 @@
     "name": "DHL Logistics (Schweiz) AG",
     "company": "DHL Logistics (Schweiz) AG",
     "services": "Swiss freight and contract-logistics division of DHL Group, handling road freight, warehousing and customs clearance. Holds general AEO status; the specific tier is not published by the Federal Office for Customs and Border Security."
+  },
+  {
+    "slug": "drautrans-speditions-und-transportgesellschaft-mbh",
+    "name": "Drautrans Speditions- und Transportgesellschaft mbH",
+    "company": "Drautrans Speditions- und Transportgesellschaft mbH",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Austria",
+    "country": "Austria",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 03/05/2025, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=AT&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
   },
   {
     "slug": "dsv-air-and-sea-harwich",
@@ -1070,6 +2042,33 @@
     "featured": false
   },
   {
+    "slug": "eastway-global-forwarding-limited",
+    "name": "Eastway Global Forwarding Limited",
+    "company": "Eastway Global Forwarding Limited",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Ireland",
+    "country": "Ireland",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 20/05/2017, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25forward%25&aeoCountry=IE&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
     "slug": "eglobe-intermodal-barcelona",
     "name": "Eglobe Intermodal",
     "company": "EGLOBE INTERMODAL S.A.",
@@ -1161,6 +2160,87 @@
     "featured": false
   },
   {
+    "slug": "ete-logistica-s-a",
+    "name": "ETE - Logística, S.A.",
+    "company": "ETE - Logística, S.A.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Portugal",
+    "country": "Portugal",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 23/08/2020, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25log%25&aeoCountry=PT&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "euro-forwarding-and-shipping-agency-sp-z-o-o",
+    "name": "Euro Forwarding and Shipping Agency Sp. z o.o.",
+    "company": "Euro Forwarding and Shipping Agency Sp. z o.o.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Poland",
+    "country": "Poland",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 30/01/2017, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25forward%25&aeoCountry=PL&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "euro-sped-service-sp-z-o-o",
+    "name": "Euro-Sped-Service Sp. z o.o.",
+    "company": "Euro-Sped-Service Sp. z o.o.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Poland",
+    "country": "Poland",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 08/10/2012, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=PL&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
     "slug": "eurofret-marseille",
     "name": "Eurofret",
     "company": "Eurofret",
@@ -1189,6 +2269,114 @@
       "https://www.eurofret-mrs.com/"
     ],
     "checked": "2026-12-02",
+    "featured": false
+  },
+  {
+    "slug": "ev-cargo-global-forwarding-belgium",
+    "name": "EV Cargo Global Forwarding (Belgium)",
+    "company": "EV Cargo Global Forwarding (Belgium)",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Belgium",
+    "country": "Belgium",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOS (Security and safety) status, effective 27/06/2021, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOS"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25forward%25&aeoCountry=BE&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "ev-cargo-global-forwarding-poland",
+    "name": "EV Cargo Global Forwarding (Poland)",
+    "company": "EV Cargo Global Forwarding (Poland)",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Poland",
+    "country": "Poland",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 03/12/2018, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25forward%25&aeoCountry=PL&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "expeditors-speditionsgesellschaft-m-b-h-austria",
+    "name": "Expeditors Speditionsgesellschaft m.b.H. (Austria)",
+    "company": "Expeditors Speditionsgesellschaft m.b.H. (Austria)",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Austria",
+    "country": "Austria",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 16/01/2018, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=AT&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "falcon-airfreight-speditionsgesellschaft-m-b-h",
+    "name": "Falcon Airfreight Speditionsgesellschaft m.b.H.",
+    "company": "Falcon Airfreight Speditionsgesellschaft m.b.H.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Austria",
+    "country": "Austria",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 28/01/2019, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=AT&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
     "featured": false
   },
   {
@@ -1317,6 +2505,60 @@
       "https://www.topograph.co/companies/no/freja-transport-logistics-as-927908492"
     ],
     "checked": "2026-12-21",
+    "featured": false
+  },
+  {
+    "slug": "g-englmayer-spedition-gmbh",
+    "name": "G. Englmayer Spedition GmbH",
+    "company": "G. Englmayer Spedition GmbH",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Austria",
+    "country": "Austria",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 22/05/2009, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=AT&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "garpez-transitarios-sl",
+    "name": "Garpez Transitarios SL",
+    "company": "Garpez Transitarios SL",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Spain",
+    "country": "Spain",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 25/12/2019, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25transit%25&aeoCountry=ES&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
     "featured": false
   },
   {
@@ -1504,6 +2746,33 @@
     "services": "Swiss arm of the GO! Express & Logistics courier and logistics network. Holds general AEO status; the specific tier is not published by the Federal Office for Customs and Border Security."
   },
   {
+    "slug": "gosselin-forwarding-services",
+    "name": "Gosselin Forwarding Services",
+    "company": "Gosselin Forwarding Services",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Belgium",
+    "country": "Belgium",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 17/03/2019, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25forward%25&aeoCountry=BE&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
     "slug": "gpc-logistics-molsheim",
     "name": "GPC Logistic & Overseas",
     "company": "GPC Logistic & Overseas",
@@ -1536,6 +2805,60 @@
       "https://gpc-logistics.fr/nos-points-forts/oea-et-iata"
     ],
     "checked": "2026-12-02",
+    "featured": false
+  },
+  {
+    "slug": "grupalia-transitos-sl",
+    "name": "Grupalia Tránsitos SL",
+    "company": "Grupalia Tránsitos SL",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Spain",
+    "country": "Spain",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOS (Security and safety) status, effective 09/08/2013, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOS"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25transit%25&aeoCountry=ES&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "hecny-forwarding-ireland-limited",
+    "name": "Hecny Forwarding (Ireland) Limited",
+    "company": "Hecny Forwarding (Ireland) Limited",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Ireland",
+    "country": "Ireland",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 17/11/2021, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25forward%25&aeoCountry=IE&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
     "featured": false
   },
   {
@@ -1600,6 +2923,141 @@
       "https://www.hts-nederland.nl/nl/aeo-certificering"
     ],
     "checked": "2026-12-02",
+    "featured": false
+  },
+  {
+    "slug": "ibc-internationale-spedition-gmbh",
+    "name": "IBC Internationale Spedition GmbH",
+    "company": "IBC Internationale Spedition GmbH",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Austria",
+    "country": "Austria",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 16/12/2009, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=AT&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "ibero-logistica-e-transitos-lda",
+    "name": "Ibero Logística e Trânsitos Lda",
+    "company": "Ibero Logística e Trânsitos Lda",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Portugal",
+    "country": "Portugal",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOS (Security and safety) status, effective 23/06/2018, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOS"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25log%25&aeoCountry=PT&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "ibertransit-worldwide-logistics-slu",
+    "name": "Ibertransit Worldwide Logistics SLU",
+    "company": "Ibertransit Worldwide Logistics SLU",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Spain",
+    "country": "Spain",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 15/12/2024, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25transit%25&aeoCountry=ES&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "in-chain-logistics-lda",
+    "name": "In Chain Logistics Lda",
+    "company": "In Chain Logistics Lda",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Portugal",
+    "country": "Portugal",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 21/02/2018, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25log%25&aeoCountry=PT&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "intertransit-sa",
+    "name": "Intertransit SA",
+    "company": "Intertransit SA",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Spain",
+    "country": "Spain",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 10/02/2026, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25transit%25&aeoCountry=ES&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
     "featured": false
   },
   {
@@ -1696,6 +3154,33 @@
       "https://www.iscaforwarding.co.uk/aeo-certified"
     ],
     "checked": "2026-12-02",
+    "featured": false
+  },
+  {
+    "slug": "jas-forwarding-worldwide-belgium",
+    "name": "JAS Forwarding Worldwide (Belgium)",
+    "company": "JAS Forwarding Worldwide (Belgium)",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Belgium",
+    "country": "Belgium",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 16/06/2015, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25forward%25&aeoCountry=BE&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
     "featured": false
   },
   {
@@ -1804,6 +3289,141 @@
     "featured": false
   },
   {
+    "slug": "johann-huber-spedition-und-transportgesellschaft-m-b-h",
+    "name": "Johann Huber Spedition und Transportgesellschaft m.b.H.",
+    "company": "Johann Huber Spedition und Transportgesellschaft m.b.H.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Austria",
+    "country": "Austria",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 21/12/2010, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=AT&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "jomatir-logistics-s-a",
+    "name": "Jomatir - Logistics, S.A.",
+    "company": "Jomatir - Logistics, S.A.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Portugal",
+    "country": "Portugal",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 18/01/2021, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25log%25&aeoCountry=PT&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "josef-lex-co-internationale-speditions-und-lagerhausgesellschaft-m-b-h",
+    "name": "Josef Lex & Co. Internationale Speditions- und Lagerhausgesellschaft m.b.H.",
+    "company": "Josef Lex & Co. Internationale Speditions- und Lagerhausgesellschaft m.b.H.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Austria",
+    "country": "Austria",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 14/08/2009, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=AT&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "justlog-agentes-transitarios-lda",
+    "name": "Justlog - Agentes Transitários Lda",
+    "company": "Justlog - Agentes Transitários Lda",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Portugal",
+    "country": "Portugal",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 11/07/2018, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25log%25&aeoCountry=PT&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "k-log-logistica-s-a",
+    "name": "K-LOG, Logística, S.A.",
+    "company": "K-LOG, Logística, S.A.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Portugal",
+    "country": "Portugal",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 03/11/2020, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25log%25&aeoCountry=PT&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
     "region": "Basel-Stadt",
     "country": "Switzerland",
     "phone": "",
@@ -1859,6 +3479,33 @@
     "featured": false
   },
   {
+    "slug": "krl-forwarding-ireland-limited",
+    "name": "KRL Forwarding Ireland Limited",
+    "company": "KRL Forwarding Ireland Limited",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Ireland",
+    "country": "Ireland",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 22/04/2019, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25forward%25&aeoCountry=IE&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
     "slug": "kuehne-nagel-glattpark-opfikon",
     "name": "Kühne + Nagel Aktiengesellschaft",
     "company": "Kühne + Nagel Aktiengesellschaft",
@@ -1889,6 +3536,33 @@
     "sources": [
       "https://www.bazg.admin.ch/dam/it/sd-web/fJPTNZCnARWE/AEO-Firmen-Liste-internet%20-%20Stand_2026_05_01%20-alphabetisch.pdf",
       "https://www.local.ch/de/q/glattpark-opfikon/transport"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "kunsttrans-spedition-gmbh",
+    "name": "Kunsttrans Spedition GmbH",
+    "company": "Kunsttrans Spedition GmbH",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Austria",
+    "country": "Austria",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 10/05/2016, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=AT&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
     ],
     "featured": false
   },
@@ -1950,6 +3624,33 @@
     "name": "Lamprecht Transport AG",
     "company": "Lamprecht Transport AG",
     "services": "Basel-headquartered logistics partner for national and international road transport, with its own customs clearance facility at the Basel-Weil border crossing. Holds general AEO status; the specific tier is not published by the Federal Office for Customs and Border Security."
+  },
+  {
+    "slug": "lantimar-aduanas-y-transitos-sl",
+    "name": "Lantimar Aduanas y Tránsitos, SL",
+    "company": "Lantimar Aduanas y Tránsitos, SL",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Spain",
+    "country": "Spain",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 24/05/2012, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25transit%25&aeoCountry=ES&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
   },
   {
     "slug": "leman-norway-drammen",
@@ -2052,6 +3753,33 @@
     "featured": false
   },
   {
+    "slug": "logsped-speditionsgesellschaft-m-b-h",
+    "name": "LOGSPED Speditionsgesellschaft m.b.H.",
+    "company": "LOGSPED Speditionsgesellschaft m.b.H.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Austria",
+    "country": "Austria",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 09/01/2018, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=AT&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
     "slug": "mc-trinter-barcelona",
     "name": "M.C. Trinter",
     "company": "M.C. TRINTER S.A.",
@@ -2123,6 +3851,276 @@
     "featured": false
   },
   {
+    "slug": "maersk-logistics-services-portugal-lda",
+    "name": "Maersk Logistics & Services Portugal, Lda",
+    "company": "Maersk Logistics & Services Portugal, Lda",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Portugal",
+    "country": "Portugal",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 02/06/2024, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25log%25&aeoCountry=PT&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "mainfreight-forwarding-belgium",
+    "name": "Mainfreight Forwarding Belgium",
+    "company": "Mainfreight Forwarding Belgium",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Belgium",
+    "country": "Belgium",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 31/08/2023, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25forward%25&aeoCountry=BE&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "manipulaciones-portuarias-grupajes-y-transitos-sa",
+    "name": "Manipulaciones Portuarias Grupajes y Tránsitos SA",
+    "company": "Manipulaciones Portuarias Grupajes y Tránsitos SA",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Spain",
+    "country": "Spain",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 14/10/2013, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25transit%25&aeoCountry=ES&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "metransit-group-s-l",
+    "name": "Metransit Group, S.L.",
+    "company": "Metransit Group, S.L.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Spain",
+    "country": "Spain",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 25/03/2026, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25transit%25&aeoCountry=ES&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "mhm-internationale-speditionsgesellschaft-m-b-h",
+    "name": "MHM Internationale Speditionsgesellschaft m.b.H.",
+    "company": "MHM Internationale Speditionsgesellschaft m.b.H.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Austria",
+    "country": "Austria",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 10/12/2018, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=AT&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "mind4logistics-consolidacao-e-logistica-lda",
+    "name": "Mind4Logistics - Consolidação e Logística Lda",
+    "company": "Mind4Logistics - Consolidação e Logística Lda",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Portugal",
+    "country": "Portugal",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 03/10/2023, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25log%25&aeoCountry=PT&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "mpl-portugal-logistics-lda",
+    "name": "MPL Portugal Logistics, Lda",
+    "company": "MPL Portugal Logistics, Lda",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Portugal",
+    "country": "Portugal",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOS (Security and safety) status, effective 27/11/2017, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOS"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25log%25&aeoCountry=PT&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "msg-speditionsgesellschaft-m-b-h",
+    "name": "MSG Speditionsgesellschaft m.b.H.",
+    "company": "MSG Speditionsgesellschaft m.b.H.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Austria",
+    "country": "Austria",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 09/07/2008, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=AT&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "multicargo-transportes-e-logistica-lda",
+    "name": "Multicargo - Transportes e Logística Lda",
+    "company": "Multicargo - Transportes e Logística Lda",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Portugal",
+    "country": "Portugal",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 29/08/2018, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25log%25&aeoCountry=PT&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "mundus-spedition-ges-m-b-h",
+    "name": "MUNDUS Spedition Ges.m.b.H.",
+    "company": "MUNDUS Spedition Ges.m.b.H.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Austria",
+    "country": "Austria",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 05/07/2016, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=AT&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
     "region": "Zurich",
     "country": "Switzerland",
     "phone": "",
@@ -2148,6 +4146,33 @@
     "name": "Natco AG Internationale Transporte",
     "company": "Natco AG Internationale Transporte",
     "services": "Zurich-area international road freight forwarder. Holds general AEO status; the specific tier is not published by the Federal Office for Customs and Border Security."
+  },
+  {
+    "slug": "nieten-internationale-spedition-s-r-o",
+    "name": "Nieten Internationale Spedition, s.r.o.",
+    "company": "Nieten Internationale Spedition, s.r.o.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Czechia",
+    "country": "Czechia",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 07/08/2017, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=CZ&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
   },
   {
     "slug": "norsk-trailer-express-oslo",
@@ -2216,6 +4241,114 @@
     "featured": false
   },
   {
+    "slug": "novocargo-transitarios-s-a-u",
+    "name": "Novocargo Transitarios S.A.U.",
+    "company": "Novocargo Transitarios S.A.U.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Spain",
+    "country": "Spain",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 28/05/2012, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25transit%25&aeoCountry=ES&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "omega-pilzno-international-transport-spedition-godawski-godawski-sp-z-o-o",
+    "name": "Omega Pilzno International Transport & Spedition Godawski & Godawski Sp. z o.o.",
+    "company": "Omega Pilzno International Transport & Spedition Godawski & Godawski Sp. z o.o.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Poland",
+    "country": "Poland",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 23/11/2012, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=PL&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "omnium-transitarios-sl",
+    "name": "Omnium Transitarios SL",
+    "company": "Omnium Transitarios SL",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Spain",
+    "country": "Spain",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 01/10/2012, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25transit%25&aeoCountry=ES&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "ontime-logistics-speditions-gmbh",
+    "name": "ONTIME Logistics Speditions GmbH",
+    "company": "ONTIME Logistics Speditions GmbH",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Austria",
+    "country": "Austria",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOS (Security and safety) status, effective 14/11/2020, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOS"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=AT&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
     "slug": "beweship-vantaa",
     "name": "Oy Beweship Ab",
     "company": "Oy Beweship Ab",
@@ -2244,6 +4377,33 @@
     "sources": [
       "https://tulli.fi/businesses/customer-status-and-cooperation/customs-customer",
       "https://beweship.com/about"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "polsped-gerlach-sp-z-o-o",
+    "name": "Polsped-Gerlach Sp. z o.o.",
+    "company": "Polsped-Gerlach Sp. z o.o.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Poland",
+    "country": "Poland",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 18/02/2010, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=PL&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
     ],
     "featured": false
   },
@@ -2280,6 +4440,33 @@
     "featured": false
   },
   {
+    "slug": "procoex-transitarios-sa",
+    "name": "Procoex Transitarios SA",
+    "company": "Procoex Transitarios SA",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Spain",
+    "country": "Spain",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 18/06/2016, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25transit%25&aeoCountry=ES&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
     "region": "Basel-Landschaft",
     "country": "Switzerland",
     "phone": "",
@@ -2307,6 +4494,33 @@
     "name": "QCS-Quick Cargo Service AG",
     "company": "QCS-Quick Cargo Service AG",
     "services": "Basel-area air and sea cargo forwarder. Holds general AEO status; the specific tier is not published by the Federal Office for Customs and Border Security."
+  },
+  {
+    "slug": "quick-cargo-service-austria-spedition-gmbh",
+    "name": "Quick Cargo Service (Austria) Spedition GmbH",
+    "company": "Quick Cargo Service (Austria) Spedition GmbH",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Austria",
+    "country": "Austria",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 02/05/2016, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=AT&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
   },
   {
     "slug": "rhenus-logistics-ag-basel",
@@ -2340,6 +4554,33 @@
       "https://search.ch/tel/basel/wiesendamm-4/rhenus-logistics-ag.en.html"
     ],
     "checked": "2026-12-21",
+    "featured": false
+  },
+  {
+    "slug": "rocas-transitarios-sl",
+    "name": "Rocas Transitarios SL",
+    "company": "Rocas Transitarios SL",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Spain",
+    "country": "Spain",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 10/07/2022, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25transit%25&aeoCountry=ES&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
     "featured": false
   },
   {
@@ -2501,6 +4742,33 @@
     "featured": false
   },
   {
+    "slug": "sealogis-freight-forwarding-belgium",
+    "name": "Sealogis Freight Forwarding Belgium",
+    "company": "Sealogis Freight Forwarding Belgium",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Belgium",
+    "country": "Belgium",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 29/10/2016, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25forward%25&aeoCountry=BE&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
     "slug": "seaport-freight-services-felixstowe",
     "name": "Seaport Freight Services",
     "company": "Seaport Freight Services Ltd",
@@ -2568,6 +4836,33 @@
     "featured": false
   },
   {
+    "slug": "sertransit-s-l",
+    "name": "Sertransit, S.L.",
+    "company": "Sertransit, S.L.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Spain",
+    "country": "Spain",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 01/07/2019, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25transit%25&aeoCountry=ES&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
     "slug": "stella-operazioni-doganali-bologna",
     "name": "SGS Stella Operazioni Doganali",
     "company": "SGS Stella Operazioni Doganali S.r.l.",
@@ -2594,6 +4889,33 @@
       "https://www.stellanet.it/q/aeo"
     ],
     "checked": "2026-12-02",
+    "featured": false
+  },
+  {
+    "slug": "silvertrans-transitos-y-aduanas-sa",
+    "name": "Silvertrans Tránsitos y Aduanas SA",
+    "company": "Silvertrans Tránsitos y Aduanas SA",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Spain",
+    "country": "Spain",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 11/09/2013, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25transit%25&aeoCountry=ES&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
     "featured": false
   },
   {
@@ -2631,6 +4953,87 @@
     "featured": false
   },
   {
+    "slug": "slemr-spedition-s-r-o",
+    "name": "Slemr Spedition s.r.o.",
+    "company": "Slemr Spedition s.r.o.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Czechia",
+    "country": "Czechia",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 18/06/2016, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=CZ&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "sped-garant-s-r-o",
+    "name": "SPED-GARANT s.r.o.",
+    "company": "SPED-GARANT s.r.o.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Czechia",
+    "country": "Czechia",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 07/04/2015, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=CZ&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "sped-trans-spo-ka-cywilna",
+    "name": "Sped-Trans Spółka Cywilna",
+    "company": "Sped-Trans Spółka Cywilna",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Poland",
+    "country": "Poland",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 28/08/2013, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=PL&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
     "region": "Ticino",
     "country": "Switzerland",
     "phone": "",
@@ -2656,6 +5059,87 @@
     "name": "Spedimar Sagl",
     "company": "Spedimar Sagl",
     "services": "Chiasso-based maritime freight forwarder (name derives from the Italian \"spedizioni marittime\"). Holds general AEO status; the specific tier is not published by the Federal Office for Customs and Border Security."
+  },
+  {
+    "slug": "spedition-feico-spol-s-r-o",
+    "name": "Spedition Feico, spol. s r.o.",
+    "company": "Spedition Feico, spol. s r.o.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Czechia",
+    "country": "Czechia",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 04/01/2018, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=CZ&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "spedman-global-logistics-a-s",
+    "name": "Spedman Global Logistics a.s.",
+    "company": "Spedman Global Logistics a.s.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Czechia",
+    "country": "Czechia",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 30/11/2011, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=CZ&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "spedrapid-sp-z-o-o",
+    "name": "Spedrapid Sp. z o.o.",
+    "company": "Spedrapid Sp. z o.o.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Poland",
+    "country": "Poland",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 07/10/2019, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=PL&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
   },
   {
     "slug": "steveco-kotka",
@@ -2748,6 +5232,60 @@
     "services": "Winterthur-based logistics provider specialising in exhibition and trade-fair freight, with warehousing and multimodal transport. Holds general AEO status; the specific tier is not published by the Federal Office for Customs and Border Security."
   },
   {
+    "slug": "t-s-transped-sp-z-o-o",
+    "name": "T.S. Transped Sp. z o.o.",
+    "company": "T.S. Transped Sp. z o.o.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Poland",
+    "country": "Poland",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 16/05/2011, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=PL&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "tacisa-transitaria-s-l",
+    "name": "Tacisa Transitaria, S.L.",
+    "company": "Tacisa Transitaria, S.L.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Spain",
+    "country": "Spain",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 01/02/2011, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25transit%25&aeoCountry=ES&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
     "slug": "terramar-gdynia",
     "name": "Terramar Spedycja Miedzynarodowa",
     "company": "Terramar Spedycja Miedzynarodowa Sp. z o.o.",
@@ -2783,6 +5321,33 @@
     "featured": false
   },
   {
+    "slug": "terramar-spedycja-miedzynarodowa-sp-z-o-o",
+    "name": "Terramar Spedycja Międzynarodowa Sp. z o.o.",
+    "company": "Terramar Spedycja Międzynarodowa Sp. z o.o.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Poland",
+    "country": "Poland",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 16/04/2009, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=PL&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
     "region": "Basel-Landschaft",
     "country": "Switzerland",
     "phone": "",
@@ -2808,6 +5373,87 @@
     "name": "TISA Internationale Transporte AG",
     "company": "TISA Internationale Transporte AG",
     "services": "Pratteln-based international road freight forwarder. Holds general AEO status; the specific tier is not published by the Federal Office for Customs and Border Security."
+  },
+  {
+    "slug": "toll-global-forwarding-ab",
+    "name": "Toll Global Forwarding AB",
+    "company": "Toll Global Forwarding AB",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Sweden",
+    "country": "Sweden",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOF (Customs simplifications/Security and safety) status, effective 30/12/2010, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOF"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25forward%25&aeoCountry=SE&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "trans-ocean-transits-sl",
+    "name": "Trans Ocean Transits SL",
+    "company": "Trans Ocean Transits SL",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Spain",
+    "country": "Spain",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 14/08/2021, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25transit%25&aeoCountry=ES&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "trans-marine-spedycja-miedzynarodowa-i-agencja-celna-sp-z-o-o",
+    "name": "Trans-Marine Spedycja Międzynarodowa i Agencja Celna Sp. z o.o.",
+    "company": "Trans-Marine Spedycja Międzynarodowa i Agencja Celna Sp. z o.o.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Poland",
+    "country": "Poland",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 11/02/2011, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=PL&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
   },
   {
     "region": "Ticino",
@@ -2869,6 +5515,60 @@
       "https://www.transrad.be/en/aeo-certification"
     ],
     "checked": "2026-12-02",
+    "featured": false
+  },
+  {
+    "slug": "transuniverse-forwarding",
+    "name": "Transuniverse Forwarding",
+    "company": "Transuniverse Forwarding",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Belgium",
+    "country": "Belgium",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 26/10/2015, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25forward%25&aeoCountry=BE&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "tsg-forwarding-ab",
+    "name": "TSG Forwarding AB",
+    "company": "TSG Forwarding AB",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Sweden",
+    "country": "Sweden",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 21/04/2009, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25forward%25&aeoCountry=SE&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
     "featured": false
   },
   {
@@ -3058,6 +5758,33 @@
     "featured": false
   },
   {
+    "slug": "wolfsped-s-r-o",
+    "name": "Wolfsped s.r.o.",
+    "company": "Wolfsped s.r.o.",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Czechia",
+    "country": "Czechia",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 02/11/2015, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25sped%25&aeoCountry=CZ&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
+  },
+  {
     "region": "Geneva",
     "country": "Switzerland",
     "phone": "",
@@ -3084,6 +5811,33 @@
     "name": "World Courier (Switzerland) SA",
     "company": "World Courier (Switzerland) SA",
     "services": "Specialised time-critical and life-sciences courier, part of the World Courier network, handling urgent pharmaceutical and clinical-trial shipments with related customs clearance. Holds general AEO status; the specific tier is not published by the Federal Office for Customs and Border Security."
+  },
+  {
+    "slug": "xpo-global-forwarding-ireland-ltd",
+    "name": "XPO Global Forwarding Ireland Ltd",
+    "company": "XPO Global Forwarding Ireland Ltd",
+    "address": "",
+    "city": "",
+    "postcode": "",
+    "region": "Ireland",
+    "country": "Ireland",
+    "phone": "",
+    "website": "",
+    "services": "Customs agency / freight forwarder listed in the EU Commission AEO database. Holds AEOC (Customs simplifications) status, effective 06/04/2023, per the European Commission's EU-wide AEO database.",
+    "specialisms": [
+      "customs-clearance"
+    ],
+    "modes": [
+      "customs declarations"
+    ],
+    "aeoTypes": [
+      "AEOC"
+    ],
+    "checked": "2026-12-23",
+    "sources": [
+      "https://ec.europa.eu/taxation_customs/dds2/eos/aeo_consultation.jsp?Lang=en&holderName=%25forward%25&aeoCountry=IE&certificatesTypes=AEOC&certificatesTypes=AEOF&certificatesTypes=AEOS&Expand=true&offset=1&showRecordsCount=0"
+    ],
+    "featured": false
   },
   {
     "region": "Basel-Landschaft",

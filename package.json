@@ -6,7 +6,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "check-data": "node scripts/check-data.mjs"
+    "check-data": "node scripts/check-data.mjs && node scripts/check-risk-events.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.4",

@@ -1,0 +1,142 @@
+[
+  {
+    "slug": "red-sea-gulf-of-aden-attacks-resume-december-2026",
+    "date": "2026-12-22",
+    "headline": "Houthi attacks on shipping resume across the Red Sea, Gulf of Aden and Strait of Hormuz",
+    "summary": "After a quiet period with no corroborated attack since 24 August, a cluster of new strikes hit commercial shipping from mid-December: a tanker sank off Djibouti (16 Dec), vessels were hit in the Strait of Hormuz (17 Dec) and off Iraq, a tanker was struck at Yemen's Ras Isa (19 Dec) with all 26 crew abandoning ship, and an LNG tanker was set ablaze near Saudi Arabia's Jizan terminal (22 Dec). The Houthis have also called for shipping companies to withdraw vessels from Saudi Red Sea ports.",
+    "severity": "high",
+    "regions": ["Red Sea", "Gulf of Aden", "Strait of Hormuz"],
+    "routes": ["Asia-Europe (Suez)", "Middle East Gulf"],
+    "commodities": ["general cargo", "containers", "oil and gas"],
+    "tags": ["security", "war-risk", "canal-restriction"],
+    "sources": [
+      { "title": "Al Jazeera: Oil tanker sunk, four crew missing after attack off Djibouti", "url": "https://aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti" },
+      { "title": "gCaptain: LNG Tanker Set Ablaze as Fresh Attacks Rock Middle East Shipping", "url": "https://gcaptain.com/lng-tanker-set-ablaze-as-fresh-attacks-rock-middle-east-shipping/" },
+      { "title": "Riviera Maritime Media: Attacks on commercial ships again spread across Middle Eastern waters", "url": "https://www.rivieramm.com/news-content-hub/attacks-on-commercial-ships-again-spread-across-middle-eastern-waters" }
+    ],
+    "checked": "2026-12-29"
+  },
+  {
+    "slug": "panama-canal-draft-cut-december-2026",
+    "date": "2026-12-27",
+    "headline": "Panama Canal cuts Neopanamax draft limit again after record-low November rainfall",
+    "summary": "The Panama Canal Authority is reinstating draft restrictions less than a month after restoring full capacity: the maximum Neopanamax draft falls from 50ft to 49ft (14.93m) from 27 December, and the ACP has flagged a possible cut in daily transit slots from 34 to 32 between January and February 2027 if dry conditions persist.",
+    "severity": "medium",
+    "regions": ["Panama Canal"],
+    "routes": ["Transpacific", "Intra-Americas"],
+    "commodities": ["general cargo", "dry bulk", "LPG"],
+    "tags": ["canal-restriction", "weather", "drought"],
+    "sources": [
+      { "title": "gCaptain: Panama Canal Cuts Draft Limit After Record-Low November Rainfall", "url": "https://gcaptain.com/panama-canal-cuts-draft-limit-after-record-low-november-rainfall/" },
+      { "title": "Seatrade Maritime: Panama Canal to further cut Neo-Panamax locks draught", "url": "https://seatrade-maritime.com/maritime-transportation/panama-canal-to-further-cut-neo-panamax-locks-draught" }
+    ],
+    "checked": "2026-12-29"
+  },
+  {
+    "slug": "rotterdam-pipeline-fire-north-europe-congestion-december-2026",
+    "date": "2026-12-11",
+    "headline": "North Europe and UK ports stay congested after Rotterdam's Maasvlakte pipeline fire",
+    "summary": "Rotterdam is still recovering from a 6 December pipeline fire at Maasvlakte, with barge and feeder connections running 24-72 hours late. Terminals across the UK and North Europe are short of vehicle booking system slots, inland trucking and intermodal capacity, and are restricting empty container returns; the UK is the most delayed region. French tugboat strikes are suspended but could resume, and container/chassis shortages are tightening inland capacity across Germany and Benelux.",
+    "severity": "medium",
+    "regions": ["North Europe", "United Kingdom", "Rotterdam", "Benelux"],
+    "routes": ["Asia-Europe", "Intra-Europe"],
+    "commodities": ["containers", "general cargo"],
+    "tags": ["port-congestion", "infrastructure", "labour-action"],
+    "sources": [
+      { "title": "Flexport: North Europe and UK Port Congestion: What You Should Do Now", "url": "https://www.flexport.com/blog/north-europe-uk-port-congestion-dec-2026/" }
+    ],
+    "checked": "2026-12-29"
+  },
+  {
+    "slug": "portugal-nationwide-strikes-december-2026",
+    "date": "2026-12-13",
+    "headline": "Portugal's port administration strikes and a general strike disrupt mainland shipping through 13 December",
+    "summary": "SNTAP's nationwide port administration strikes, running in phases from 21 November to 13 December, halted ship operations across Portugal's mainland ports, in protest at proposed labour law changes. A first nationwide general strike in 12 years, called by CGTP and UGT, added a further day of disruption to cargo and passenger transport on 11 December.",
+    "severity": "medium",
+    "regions": ["Portugal"],
+    "routes": ["Intra-Europe"],
+    "commodities": ["general cargo"],
+    "tags": ["labour-action", "port-congestion"],
+    "sources": [
+      { "title": "Kuehne+Nagel: Port administration strikes halt ship operations across Portugal", "url": "https://mykn.kuehne-nagel.com/news/article/port-administration-strikes-halt-ship" },
+      { "title": "Tradlinx: Europe's 3-Day Strike Window: How LSPs Should Handle the 11-13 December Disruptions", "url": "https://www.tradlinx.com/blog/posts/europes-3-day-strike-window-how-lsps-should-handle-the-11-13-december-disruptions" }
+    ],
+    "checked": "2026-12-29"
+  },
+  {
+    "slug": "italy-rail-strike-december-2026",
+    "date": "2026-12-12",
+    "headline": "Italian rail unions stop services for a nationwide CGIL general strike",
+    "summary": "CGIL called a nationwide general strike for 12 December, with rail unions planning to stop services from 00:01 to 21:00 — part of a wider three-day window of overlapping European strikes (Portugal's general strike on 11 December and renewed Belgian port disruption) that logistics providers were warned to plan contingencies around.",
+    "severity": "low",
+    "regions": ["Italy"],
+    "routes": ["Intra-Europe"],
+    "commodities": ["general cargo"],
+    "tags": ["labour-action"],
+    "sources": [
+      { "title": "Tradlinx: Europe's 3-Day Strike Window: How LSPs Should Handle the 11-13 December Disruptions", "url": "https://www.tradlinx.com/blog/posts/europes-3-day-strike-window-how-lsps-should-handle-the-11-13-december-disruptions" }
+    ],
+    "checked": "2026-12-29"
+  },
+  {
+    "slug": "us-section-301-tariff-proposal-december-2026",
+    "date": "2026-12-03",
+    "headline": "US proposes new Section 301 tariffs on 14 economies, including China, the EU, India and Vietnam",
+    "summary": "The US administration unveiled proposed Section 301 tariffs on imports from 14 economies, with rates generally 15-20% and potentially up to 25% for India and 35% for Vietnam; the new tariffs would not stack on top of current ones. Written comments are due 5 January 2027, public hearings begin 25 January, and implementation could begin as early as March 2027 — importers were advised to map exposure by origin and tariff classification now.",
+    "severity": "medium",
+    "regions": ["United States"],
+    "routes": ["Asia-US", "Europe-US"],
+    "commodities": ["general cargo", "electronics"],
+    "tags": ["tariff", "trade-policy"],
+    "sources": [
+      { "title": "C.H. Robinson Edge Report: Freight Market Update, December 2026 — New U.S. tariff proposals are unveiled", "url": "https://www.chrobinson.com/en-gb/resources/insights-and-advisories/north-america-freight-insights/dec-2026-freight-market-update/customs/" },
+      { "title": "Air Cargo News: Proposed US tariffs could ramp up pressure on air cargo", "url": "https://www.aircargonews.net/supply-chains/2026/12/proposed-us-tariff-could-ramp-up-pressure-on-air-cargo/" }
+    ],
+    "checked": "2026-12-29"
+  },
+  {
+    "slug": "us-china-port-fee-pause-extended-december-2026",
+    "date": "2026-12-03",
+    "headline": "US and China extend their port-fee truce into January",
+    "summary": "The US and China have extended their suspension of reciprocal port fees on Chinese- and US-linked vessels from November into January, as part of the broader trade truce agreed in September. Shippers were told to treat 9 January 2027 as an important deadline when planning early-2027 ocean volumes and contracts, since the pause remains temporary.",
+    "severity": "low",
+    "regions": ["United States", "China"],
+    "routes": ["Transpacific"],
+    "commodities": ["general cargo", "containers"],
+    "tags": ["tariff", "trade-policy"],
+    "sources": [
+      { "title": "C.H. Robinson Edge Report: Freight Market Update, December 2026 — U.S.-China port-fee pause extended", "url": "https://www.chrobinson.com/en-gb/resources/insights-and-advisories/north-america-freight-insights/dec-2026-freight-market-update/customs/" }
+    ],
+    "checked": "2026-12-29"
+  },
+  {
+    "slug": "south-africa-terminal-cybersecurity-incident-december-2026",
+    "date": "2026-12-09",
+    "headline": "Cybersecurity incident affects container terminals in South Africa",
+    "summary": "A cybersecurity incident affecting South African container terminals was among several operational disruptions logged in international freight networks in week 50 of 2026, alongside the Rotterdam pipeline fire and French port industrial action; recovery efforts were under way as vessel schedules continued to be affected across the gateways involved.",
+    "severity": "medium",
+    "regions": ["South Africa"],
+    "routes": ["Asia-Africa", "Europe-Africa"],
+    "commodities": ["general cargo", "containers"],
+    "tags": ["cybersecurity", "port-congestion"],
+    "sources": [
+      { "title": "Green Worldwide Shipping: Freight Market Update, Week 50, 2026", "url": "https://www.greenworldwide.com/freight-market-update-week-50-2026/" }
+    ],
+    "checked": "2026-12-29"
+  },
+  {
+    "slug": "east-west-blank-sailings-into-january-2027",
+    "date": "2026-12-04",
+    "headline": "Carriers blank 37 East-West sailings into early January as peak-season congestion bites",
+    "summary": "Drewry's 4 December Cancelled Sailings Tracker identified 37 announced blank sailings among 723 scheduled voyages across the major East-West trade lanes between 7 December 2026 and 10 January 2027 — around 5% of capacity withdrawn — as stronger demand, European port congestion and peak-season surcharges pushed carriers to manage capacity into the new year.",
+    "severity": "medium",
+    "regions": ["Asia", "Europe", "North America"],
+    "routes": ["Asia-Europe", "Transpacific"],
+    "commodities": ["containers", "general cargo"],
+    "tags": ["port-congestion", "capacity"],
+    "sources": [
+      { "title": "Green Worldwide Shipping: Freight Market Update, Week 50, 2026", "url": "https://www.greenworldwide.com/freight-market-update-week-50-2026/" }
+    ],
+    "checked": "2026-12-29"
+  }
+]

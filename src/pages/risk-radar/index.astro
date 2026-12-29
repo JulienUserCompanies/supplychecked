@@ -1,0 +1,100 @@
+---
+import Base from '../../layouts/Base.astro';
+import { riskEvents, formatEventDate, riskRegions, riskRoutes, riskCommodities, severityLabel, lastRiskChecked } from '../../lib/riskEvents.mjs';
+
+const title = 'Risk radar: shipping disruption and freight risk alerts';
+const description = `Tracking ${riskEvents.length} current shipping disruptions, strikes, tariff moves and canal/port restrictions, tagged by region, route and commodity, with sources for every entry.`;
+---
+<Base title={title} description={description}>
+  <div class="wrap">
+    <p class="crumbs"><a href="/">Home</a> / Risk radar</p>
+    <h1>Risk radar</h1>
+    <p class="lede">Shipping disruptions, strikes, canal and port restrictions and trade-policy moves that affect freight routing right now — each one sourced, dated and tagged by region, route and commodity. Last checked {formatEventDate(lastRiskChecked)}.</p>
+
+    <div class="search" data-risk-search>
+      <label for="risk-q">Filter by region, route, commodity or keyword</label>
+      <input id="risk-q" type="search" placeholder="e.g. Red Sea, Panama, tariff, containers" autocomplete="off" />
+      <p class="hint small muted" aria-live="polite" data-risk-count>{riskEvents.length} events tracked</p>
+    </div>
+
+    <nav class="filters" aria-label="By region" style="margin-top:1rem">
+      {riskRegions.slice(0, 10).map(([name, n]) => <a class="chip" href="#" data-risk-chip={name}>{name} ({n})</a>)}
+    </nav>
+
+    {riskEvents.length === 0 ? (
+      <p class="register empty-note muted">No events logged yet. Check back soon.</p>
+    ) : (
+      <ol class="risk-list" id="risk-list">
+        {riskEvents.map((e) => {
+          const text = [e.headline, e.summary, ...(e.regions||[]), ...(e.routes||[]), ...(e.commodities||[]), ...(e.tags||[])].join(' ').toLowerCase();
+          return (
+            <li class="risk-card" data-text={text}>
+              <div class="risk-card-head">
+                <span class={`severity sev-${e.severity}`}>{severityLabel[e.severity] ?? e.severity}</span>
+                <time class="small muted" datetime={e.date}>{formatEventDate(e.date)}</time>
+              </div>
+              <h2>{e.headline}</h2>
+              <p>{e.summary}</p>
+              <p class="risk-tags">
+                {(e.regions||[]).map((r) => <span class="tag region">{r}</span>)}
+                {(e.routes||[]).map((r) => <span class="tag route">{r}</span>)}
+                {(e.commodities||[]).map((c) => <span class="tag commodity">{c}</span>)}
+              </p>
+              <p class="small muted risk-sources">
+                Sources: {(e.sources||[]).map((s, i) => <>{i > 0 && ', '}<a href={s.url} rel="nofollow noopener" target="_blank">{s.title}</a></>)}
+              </p>
+            </li>
+          );
+        })}
+      </ol>
+    )}
+
+    <p class="small muted" style="margin-top:1.5rem">Tracking {riskRegions.length} regions, {riskRoutes.length} trade lanes and {riskCommodities.length} commodity groups so far. This is an early read on disruption, not a substitute for your carrier's or forwarder's own advisory — always confirm routing decisions directly with them.</p>
+  </div>
+</Base>
+
+<style>
+  .risk-list { list-style: none; margin: 1.25rem 0 0; padding: 0; display: grid; gap: 1rem; }
+  .risk-card { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--brand); border-radius: 6px; padding: 1.1rem 1.25rem; }
+  .risk-card.sev-high, .risk-card:has(.sev-high) { border-left-color: var(--ri, #b3261e); }
+  .risk-card-head { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+  .risk-card h2 { font-size: var(--step-1); margin: 0.4rem 0 0.35rem; }
+  .risk-card p { margin: 0.35rem 0 0; }
+  .severity { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.04em; text-transform: uppercase; padding: 0.15rem 0.5rem; border-radius: 3px; border: 1px solid var(--line); }
+  .sev-high { color: #b3261e; border-color: #b3261e; }
+  .sev-medium { color: var(--accent); border-color: var(--accent); }
+  .sev-low { color: var(--muted); }
+  .risk-tags { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+  .tag { font-size: 0.72rem; padding: 0.1rem 0.45rem; border-radius: 3px; background: var(--brand-soft); color: var(--brand); }
+  .tag.route { background: transparent; border: 1px dashed var(--line); color: var(--muted); }
+  .tag.commodity { background: transparent; border: 1px solid var(--line); color: var(--muted); }
+  .risk-sources a { color: var(--muted); }
+</style>
+
+<script>
+  const input = document.getElementById('risk-q') as HTMLInputElement | null;
+  const list = document.getElementById('risk-list');
+  const out = document.querySelector('[data-risk-count]');
+  const items = list ? [...list.querySelectorAll<HTMLElement>('li[data-text]')] : [];
+  const total = items.length;
+  const apply = (val: string) => {
+    const terms = val.toLowerCase().trim().split(/\s+/).filter(Boolean);
+    let shown = 0;
+    for (const r of items) {
+      const ok = terms.every((t) => r.dataset.text!.includes(t));
+      r.hidden = !ok;
+      if (ok) shown++;
+    }
+    if (out) out.textContent = terms.length ? `${shown} of ${total} events match` : `${total} events tracked`;
+  };
+  input?.addEventListener('input', () => apply(input.value));
+  for (const chip of document.querySelectorAll<HTMLElement>('[data-risk-chip]')) {
+    chip.addEventListener('click', (ev) => {
+      ev.preventDefault();
+      if (!input) return;
+      input.value = chip.dataset.riskChip || '';
+      apply(input.value);
+      input.focus();
+    });
+  }
+</script>

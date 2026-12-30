@@ -138,5 +138,35 @@
       { "title": "Green Worldwide Shipping: Freight Market Update, Week 50, 2026", "url": "https://www.greenworldwide.com/freight-market-update-week-50-2026/" }
     ],
     "checked": "2026-12-29"
+  },
+  {
+    "slug": "houthis-order-evacuation-saudi-red-sea-ports-december-2026",
+    "date": "2026-12-30",
+    "headline": "Houthis order evacuation of all Saudi Red Sea ports after strikes on energy sites",
+    "summary": "Yemen's Houthis claimed strikes on Saudi energy infrastructure near Najran, Jazan and Yanbu plus an airport in Asir, in retaliation for coalition strikes on Houthi-held oil facilities, and issued a notice calling for the immediate evacuation of seven Saudi Red Sea ports including Jeddah, Yanbu and NEOM. UKMTO reported a tanker struck by an unknown projectile at the Jazan refinery, with the crew reported safe. The Houthis warned that non-complying shipping companies could see their vessels targeted.",
+    "severity": "high",
+    "regions": ["Red Sea", "Saudi Arabia"],
+    "routes": ["Asia-Europe (Suez)", "Middle East Gulf"],
+    "commodities": ["oil and gas", "general cargo", "containers"],
+    "tags": ["security", "war-risk", "canal-restriction"],
+    "sources": [
+      { "title": "Al Jazeera: Yemen's Houthis claim attacks on Saudi energy sites, warn Red Sea ports", "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports" }
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "slug": "us-centcom-disables-vessel-gulf-of-oman-december-2026",
+    "date": "2026-12-22",
+    "headline": "US aircraft disables Panama-flagged cargo ship in Gulf of Oman for breaching Iran blockade",
+    "summary": "CENTCOM said a US military aircraft struck and disabled the Panama-flagged commercial vessel M/V Ken in the Gulf of Oman on 22 December after it left Bandar Abbas and repeatedly evaded US forces attempting to enforce the naval blockade on Iran. No crew injuries were reported. CENTCOM said US forces have redirected 175 commercial vessels and disabled eight since the blockade began in July, underscoring continued enforcement risk for shipping transiting the Strait of Hormuz and Gulf of Oman.",
+    "severity": "high",
+    "regions": ["Strait of Hormuz", "Gulf of Oman"],
+    "routes": ["Middle East Gulf"],
+    "commodities": ["oil and gas", "general cargo"],
+    "tags": ["security", "war-risk", "sanctions"],
+    "sources": [
+      { "title": "Stars and Stripes: US aircraft disables vessel attempting to breach naval blockade, CENTCOM says", "url": "https://www.stripes.com/theaters/middle_east/2026-12-22/centcom-forces-disable-vessel-gulf-of-oman-23835307.html" }
+    ],
+    "checked": "2026-12-30"
   }
 ]

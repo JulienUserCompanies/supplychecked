@@ -168,5 +168,21 @@
       { "title": "Stars and Stripes: US aircraft disables vessel attempting to breach naval blockade, CENTCOM says", "url": "https://www.stripes.com/theaters/middle_east/2026-12-22/centcom-forces-disable-vessel-gulf-of-oman-23835307.html" }
     ],
     "checked": "2026-12-30"
+  },
+  {
+    "slug": "us-strikes-cuba-havana-shipyard-december-2026",
+    "date": "2026-12-28",
+    "headline": "US strikes Cuba's Havana naval shipyard, opening a new Caribbean war-risk front as tankers reroute",
+    "summary": "US F-35s struck a military facility and naval shipyard in Havana on 28 December, which Cuba said injured one person and prompted it to sever diplomatic relations with Washington and request emergency UN sessions; Trump warned of a far stronger response to any Cuban retaliation. Dry-bulk brokers reported no broad market disruption as of 30 December, but at least two US Gulf-bound LNG carriers diverted around the Florida Straits as a precaution.",
+    "severity": "high",
+    "regions": ["Caribbean", "Cuba", "United States"],
+    "routes": ["Intra-Americas", "US Gulf Coast"],
+    "commodities": ["oil and gas", "LNG", "general cargo"],
+    "tags": ["security", "war-risk", "sanctions"],
+    "sources": [
+      { "title": "Al Jazeera: US launches strike against Cuba, Trump says", "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba" },
+      { "title": "S&P Global: Cuba tensions have yet to move dry-bulk freight markets", "url": "https://www.spglobal.com/energy/en/news-research/latest-news/shipping/123026-cuba-tensions-have-yet-to-move-dry-bulk-freight-markets" }
+    ],
+    "checked": "2026-12-31"
   }
 ]

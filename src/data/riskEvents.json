@@ -5,14 +5,38 @@
     "headline": "Houthi attacks on shipping resume across the Red Sea, Gulf of Aden and Strait of Hormuz",
     "summary": "After a quiet period with no corroborated attack since 24 August, a cluster of new strikes hit commercial shipping from mid-December: a tanker sank off Djibouti (16 Dec), vessels were hit in the Strait of Hormuz (17 Dec) and off Iraq, a tanker was struck at Yemen's Ras Isa (19 Dec) with all 26 crew abandoning ship, and an LNG tanker was set ablaze near Saudi Arabia's Jizan terminal (22 Dec). The Houthis have also called for shipping companies to withdraw vessels from Saudi Red Sea ports.",
     "severity": "high",
-    "regions": ["Red Sea", "Gulf of Aden", "Strait of Hormuz"],
-    "routes": ["Asia-Europe (Suez)", "Middle East Gulf"],
-    "commodities": ["general cargo", "containers", "oil and gas"],
-    "tags": ["security", "war-risk", "canal-restriction"],
+    "regions": [
+      "Red Sea",
+      "Gulf of Aden",
+      "Strait of Hormuz"
+    ],
+    "routes": [
+      "Asia-Europe (Suez)",
+      "Middle East Gulf"
+    ],
+    "commodities": [
+      "general cargo",
+      "containers",
+      "oil and gas"
+    ],
+    "tags": [
+      "security",
+      "war-risk",
+      "canal-restriction"
+    ],
     "sources": [
-      { "title": "Al Jazeera: Oil tanker sunk, four crew missing after attack off Djibouti", "url": "https://aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti" },
-      { "title": "gCaptain: LNG Tanker Set Ablaze as Fresh Attacks Rock Middle East Shipping", "url": "https://gcaptain.com/lng-tanker-set-ablaze-as-fresh-attacks-rock-middle-east-shipping/" },
-      { "title": "Riviera Maritime Media: Attacks on commercial ships again spread across Middle Eastern waters", "url": "https://www.rivieramm.com/news-content-hub/attacks-on-commercial-ships-again-spread-across-middle-eastern-waters" }
+      {
+        "title": "Al Jazeera: Oil tanker sunk, four crew missing after attack off Djibouti",
+        "url": "https://aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti"
+      },
+      {
+        "title": "gCaptain: LNG Tanker Set Ablaze as Fresh Attacks Rock Middle East Shipping",
+        "url": "https://gcaptain.com/lng-tanker-set-ablaze-as-fresh-attacks-rock-middle-east-shipping/"
+      },
+      {
+        "title": "Riviera Maritime Media: Attacks on commercial ships again spread across Middle Eastern waters",
+        "url": "https://www.rivieramm.com/news-content-hub/attacks-on-commercial-ships-again-spread-across-middle-eastern-waters"
+      }
     ],
     "checked": "2026-12-29"
   },
@@ -22,13 +46,32 @@
     "headline": "Panama Canal cuts Neopanamax draft limit again after record-low November rainfall",
     "summary": "The Panama Canal Authority is reinstating draft restrictions less than a month after restoring full capacity: the maximum Neopanamax draft falls from 50ft to 49ft (14.93m) from 27 December, and the ACP has flagged a possible cut in daily transit slots from 34 to 32 between January and February 2027 if dry conditions persist.",
     "severity": "medium",
-    "regions": ["Panama Canal"],
-    "routes": ["Transpacific", "Intra-Americas"],
-    "commodities": ["general cargo", "dry bulk", "LPG"],
-    "tags": ["canal-restriction", "weather", "drought"],
+    "regions": [
+      "Panama Canal"
+    ],
+    "routes": [
+      "Transpacific",
+      "Intra-Americas"
+    ],
+    "commodities": [
+      "general cargo",
+      "dry bulk",
+      "LPG"
+    ],
+    "tags": [
+      "canal-restriction",
+      "weather",
+      "drought"
+    ],
     "sources": [
-      { "title": "gCaptain: Panama Canal Cuts Draft Limit After Record-Low November Rainfall", "url": "https://gcaptain.com/panama-canal-cuts-draft-limit-after-record-low-november-rainfall/" },
-      { "title": "Seatrade Maritime: Panama Canal to further cut Neo-Panamax locks draught", "url": "https://seatrade-maritime.com/maritime-transportation/panama-canal-to-further-cut-neo-panamax-locks-draught" }
+      {
+        "title": "gCaptain: Panama Canal Cuts Draft Limit After Record-Low November Rainfall",
+        "url": "https://gcaptain.com/panama-canal-cuts-draft-limit-after-record-low-november-rainfall/"
+      },
+      {
+        "title": "Seatrade Maritime: Panama Canal to further cut Neo-Panamax locks draught",
+        "url": "https://seatrade-maritime.com/maritime-transportation/panama-canal-to-further-cut-neo-panamax-locks-draught"
+      }
     ],
     "checked": "2026-12-29"
   },
@@ -38,12 +81,30 @@
     "headline": "North Europe and UK ports stay congested after Rotterdam's Maasvlakte pipeline fire",
     "summary": "Rotterdam is still recovering from a 6 December pipeline fire at Maasvlakte, with barge and feeder connections running 24-72 hours late. Terminals across the UK and North Europe are short of vehicle booking system slots, inland trucking and intermodal capacity, and are restricting empty container returns; the UK is the most delayed region. French tugboat strikes are suspended but could resume, and container/chassis shortages are tightening inland capacity across Germany and Benelux.",
     "severity": "medium",
-    "regions": ["North Europe", "United Kingdom", "Rotterdam", "Benelux"],
-    "routes": ["Asia-Europe", "Intra-Europe"],
-    "commodities": ["containers", "general cargo"],
-    "tags": ["port-congestion", "infrastructure", "labour-action"],
+    "regions": [
+      "North Europe",
+      "United Kingdom",
+      "Rotterdam",
+      "Benelux"
+    ],
+    "routes": [
+      "Asia-Europe",
+      "Intra-Europe"
+    ],
+    "commodities": [
+      "containers",
+      "general cargo"
+    ],
+    "tags": [
+      "port-congestion",
+      "infrastructure",
+      "labour-action"
+    ],
     "sources": [
-      { "title": "Flexport: North Europe and UK Port Congestion: What You Should Do Now", "url": "https://www.flexport.com/blog/north-europe-uk-port-congestion-dec-2026/" }
+      {
+        "title": "Flexport: North Europe and UK Port Congestion: What You Should Do Now",
+        "url": "https://www.flexport.com/blog/north-europe-uk-port-congestion-dec-2026/"
+      }
     ],
     "checked": "2026-12-29"
   },
@@ -53,13 +114,28 @@
     "headline": "Portugal's port administration strikes and a general strike disrupt mainland shipping through 13 December",
     "summary": "SNTAP's nationwide port administration strikes, running in phases from 21 November to 13 December, halted ship operations across Portugal's mainland ports, in protest at proposed labour law changes. A first nationwide general strike in 12 years, called by CGTP and UGT, added a further day of disruption to cargo and passenger transport on 11 December.",
     "severity": "medium",
-    "regions": ["Portugal"],
-    "routes": ["Intra-Europe"],
-    "commodities": ["general cargo"],
-    "tags": ["labour-action", "port-congestion"],
+    "regions": [
+      "Portugal"
+    ],
+    "routes": [
+      "Intra-Europe"
+    ],
+    "commodities": [
+      "general cargo"
+    ],
+    "tags": [
+      "labour-action",
+      "port-congestion"
+    ],
     "sources": [
-      { "title": "Kuehne+Nagel: Port administration strikes halt ship operations across Portugal", "url": "https://mykn.kuehne-nagel.com/news/article/port-administration-strikes-halt-ship" },
-      { "title": "Tradlinx: Europe's 3-Day Strike Window: How LSPs Should Handle the 11-13 December Disruptions", "url": "https://www.tradlinx.com/blog/posts/europes-3-day-strike-window-how-lsps-should-handle-the-11-13-december-disruptions" }
+      {
+        "title": "Kuehne+Nagel: Port administration strikes halt ship operations across Portugal",
+        "url": "https://mykn.kuehne-nagel.com/news/article/port-administration-strikes-halt-ship"
+      },
+      {
+        "title": "Tradlinx: Europe's 3-Day Strike Window: How LSPs Should Handle the 11-13 December Disruptions",
+        "url": "https://www.tradlinx.com/blog/posts/europes-3-day-strike-window-how-lsps-should-handle-the-11-13-december-disruptions"
+      }
     ],
     "checked": "2026-12-29"
   },
@@ -67,14 +143,25 @@
     "slug": "italy-rail-strike-december-2026",
     "date": "2026-12-12",
     "headline": "Italian rail unions stop services for a nationwide CGIL general strike",
-    "summary": "CGIL called a nationwide general strike for 12 December, with rail unions planning to stop services from 00:01 to 21:00 — part of a wider three-day window of overlapping European strikes (Portugal's general strike on 11 December and renewed Belgian port disruption) that logistics providers were warned to plan contingencies around.",
+    "summary": "CGIL called a nationwide general strike for 12 December, with rail unions planning to stop services from 00:01 to 21:00 \u2014 part of a wider three-day window of overlapping European strikes (Portugal's general strike on 11 December and renewed Belgian port disruption) that logistics providers were warned to plan contingencies around.",
     "severity": "low",
-    "regions": ["Italy"],
-    "routes": ["Intra-Europe"],
-    "commodities": ["general cargo"],
-    "tags": ["labour-action"],
+    "regions": [
+      "Italy"
+    ],
+    "routes": [
+      "Intra-Europe"
+    ],
+    "commodities": [
+      "general cargo"
+    ],
+    "tags": [
+      "labour-action"
+    ],
     "sources": [
-      { "title": "Tradlinx: Europe's 3-Day Strike Window: How LSPs Should Handle the 11-13 December Disruptions", "url": "https://www.tradlinx.com/blog/posts/europes-3-day-strike-window-how-lsps-should-handle-the-11-13-december-disruptions" }
+      {
+        "title": "Tradlinx: Europe's 3-Day Strike Window: How LSPs Should Handle the 11-13 December Disruptions",
+        "url": "https://www.tradlinx.com/blog/posts/europes-3-day-strike-window-how-lsps-should-handle-the-11-13-december-disruptions"
+      }
     ],
     "checked": "2026-12-29"
   },
@@ -82,15 +169,32 @@
     "slug": "us-section-301-tariff-proposal-december-2026",
     "date": "2026-12-03",
     "headline": "US proposes new Section 301 tariffs on 14 economies, including China, the EU, India and Vietnam",
-    "summary": "The US administration unveiled proposed Section 301 tariffs on imports from 14 economies, with rates generally 15-20% and potentially up to 25% for India and 35% for Vietnam; the new tariffs would not stack on top of current ones. Written comments are due 5 January 2027, public hearings begin 25 January, and implementation could begin as early as March 2027 — importers were advised to map exposure by origin and tariff classification now.",
+    "summary": "The US administration unveiled proposed Section 301 tariffs on imports from 14 economies, with rates generally 15-20% and potentially up to 25% for India and 35% for Vietnam; the new tariffs would not stack on top of current ones. Written comments are due 5 January 2027, public hearings begin 25 January, and implementation could begin as early as March 2027 \u2014 importers were advised to map exposure by origin and tariff classification now.",
     "severity": "medium",
-    "regions": ["United States"],
-    "routes": ["Asia-US", "Europe-US"],
-    "commodities": ["general cargo", "electronics"],
-    "tags": ["tariff", "trade-policy"],
+    "regions": [
+      "United States"
+    ],
+    "routes": [
+      "Asia-US",
+      "Europe-US"
+    ],
+    "commodities": [
+      "general cargo",
+      "electronics"
+    ],
+    "tags": [
+      "tariff",
+      "trade-policy"
+    ],
     "sources": [
-      { "title": "C.H. Robinson Edge Report: Freight Market Update, December 2026 — New U.S. tariff proposals are unveiled", "url": "https://www.chrobinson.com/en-gb/resources/insights-and-advisories/north-america-freight-insights/dec-2026-freight-market-update/customs/" },
-      { "title": "Air Cargo News: Proposed US tariffs could ramp up pressure on air cargo", "url": "https://www.aircargonews.net/supply-chains/2026/12/proposed-us-tariff-could-ramp-up-pressure-on-air-cargo/" }
+      {
+        "title": "C.H. Robinson Edge Report: Freight Market Update, December 2026 \u2014 New U.S. tariff proposals are unveiled",
+        "url": "https://www.chrobinson.com/en-gb/resources/insights-and-advisories/north-america-freight-insights/dec-2026-freight-market-update/customs/"
+      },
+      {
+        "title": "Air Cargo News: Proposed US tariffs could ramp up pressure on air cargo",
+        "url": "https://www.aircargonews.net/supply-chains/2026/12/proposed-us-tariff-could-ramp-up-pressure-on-air-cargo/"
+      }
     ],
     "checked": "2026-12-29"
   },
@@ -100,12 +204,26 @@
     "headline": "US and China extend their port-fee truce into January",
     "summary": "The US and China have extended their suspension of reciprocal port fees on Chinese- and US-linked vessels from November into January, as part of the broader trade truce agreed in September. Shippers were told to treat 9 January 2027 as an important deadline when planning early-2027 ocean volumes and contracts, since the pause remains temporary.",
     "severity": "low",
-    "regions": ["United States", "China"],
-    "routes": ["Transpacific"],
-    "commodities": ["general cargo", "containers"],
-    "tags": ["tariff", "trade-policy"],
+    "regions": [
+      "United States",
+      "China"
+    ],
+    "routes": [
+      "Transpacific"
+    ],
+    "commodities": [
+      "general cargo",
+      "containers"
+    ],
+    "tags": [
+      "tariff",
+      "trade-policy"
+    ],
     "sources": [
-      { "title": "C.H. Robinson Edge Report: Freight Market Update, December 2026 — U.S.-China port-fee pause extended", "url": "https://www.chrobinson.com/en-gb/resources/insights-and-advisories/north-america-freight-insights/dec-2026-freight-market-update/customs/" }
+      {
+        "title": "C.H. Robinson Edge Report: Freight Market Update, December 2026 \u2014 U.S.-China port-fee pause extended",
+        "url": "https://www.chrobinson.com/en-gb/resources/insights-and-advisories/north-america-freight-insights/dec-2026-freight-market-update/customs/"
+      }
     ],
     "checked": "2026-12-29"
   },
@@ -115,12 +233,26 @@
     "headline": "Cybersecurity incident affects container terminals in South Africa",
     "summary": "A cybersecurity incident affecting South African container terminals was among several operational disruptions logged in international freight networks in week 50 of 2026, alongside the Rotterdam pipeline fire and French port industrial action; recovery efforts were under way as vessel schedules continued to be affected across the gateways involved.",
     "severity": "medium",
-    "regions": ["South Africa"],
-    "routes": ["Asia-Africa", "Europe-Africa"],
-    "commodities": ["general cargo", "containers"],
-    "tags": ["cybersecurity", "port-congestion"],
+    "regions": [
+      "South Africa"
+    ],
+    "routes": [
+      "Asia-Africa",
+      "Europe-Africa"
+    ],
+    "commodities": [
+      "general cargo",
+      "containers"
+    ],
+    "tags": [
+      "cybersecurity",
+      "port-congestion"
+    ],
     "sources": [
-      { "title": "Green Worldwide Shipping: Freight Market Update, Week 50, 2026", "url": "https://www.greenworldwide.com/freight-market-update-week-50-2026/" }
+      {
+        "title": "Green Worldwide Shipping: Freight Market Update, Week 50, 2026",
+        "url": "https://www.greenworldwide.com/freight-market-update-week-50-2026/"
+      }
     ],
     "checked": "2026-12-29"
   },
@@ -128,14 +260,30 @@
     "slug": "east-west-blank-sailings-into-january-2027",
     "date": "2026-12-04",
     "headline": "Carriers blank 37 East-West sailings into early January as peak-season congestion bites",
-    "summary": "Drewry's 4 December Cancelled Sailings Tracker identified 37 announced blank sailings among 723 scheduled voyages across the major East-West trade lanes between 7 December 2026 and 10 January 2027 — around 5% of capacity withdrawn — as stronger demand, European port congestion and peak-season surcharges pushed carriers to manage capacity into the new year.",
+    "summary": "Drewry's 4 December Cancelled Sailings Tracker identified 37 announced blank sailings among 723 scheduled voyages across the major East-West trade lanes between 7 December 2026 and 10 January 2027 \u2014 around 5% of capacity withdrawn \u2014 as stronger demand, European port congestion and peak-season surcharges pushed carriers to manage capacity into the new year.",
     "severity": "medium",
-    "regions": ["Asia", "Europe", "North America"],
-    "routes": ["Asia-Europe", "Transpacific"],
-    "commodities": ["containers", "general cargo"],
-    "tags": ["port-congestion", "capacity"],
+    "regions": [
+      "Asia",
+      "Europe",
+      "North America"
+    ],
+    "routes": [
+      "Asia-Europe",
+      "Transpacific"
+    ],
+    "commodities": [
+      "containers",
+      "general cargo"
+    ],
+    "tags": [
+      "port-congestion",
+      "capacity"
+    ],
     "sources": [
-      { "title": "Green Worldwide Shipping: Freight Market Update, Week 50, 2026", "url": "https://www.greenworldwide.com/freight-market-update-week-50-2026/" }
+      {
+        "title": "Green Worldwide Shipping: Freight Market Update, Week 50, 2026",
+        "url": "https://www.greenworldwide.com/freight-market-update-week-50-2026/"
+      }
     ],
     "checked": "2026-12-29"
   },
@@ -145,12 +293,29 @@
     "headline": "Houthis order evacuation of all Saudi Red Sea ports after strikes on energy sites",
     "summary": "Yemen's Houthis claimed strikes on Saudi energy infrastructure near Najran, Jazan and Yanbu plus an airport in Asir, in retaliation for coalition strikes on Houthi-held oil facilities, and issued a notice calling for the immediate evacuation of seven Saudi Red Sea ports including Jeddah, Yanbu and NEOM. UKMTO reported a tanker struck by an unknown projectile at the Jazan refinery, with the crew reported safe. The Houthis warned that non-complying shipping companies could see their vessels targeted.",
     "severity": "high",
-    "regions": ["Red Sea", "Saudi Arabia"],
-    "routes": ["Asia-Europe (Suez)", "Middle East Gulf"],
-    "commodities": ["oil and gas", "general cargo", "containers"],
-    "tags": ["security", "war-risk", "canal-restriction"],
+    "regions": [
+      "Red Sea",
+      "Saudi Arabia"
+    ],
+    "routes": [
+      "Asia-Europe (Suez)",
+      "Middle East Gulf"
+    ],
+    "commodities": [
+      "oil and gas",
+      "general cargo",
+      "containers"
+    ],
+    "tags": [
+      "security",
+      "war-risk",
+      "canal-restriction"
+    ],
     "sources": [
-      { "title": "Al Jazeera: Yemen's Houthis claim attacks on Saudi energy sites, warn Red Sea ports", "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports" }
+      {
+        "title": "Al Jazeera: Yemen's Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+        "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+      }
     ],
     "checked": "2026-12-30"
   },
@@ -160,12 +325,27 @@
     "headline": "US aircraft disables Panama-flagged cargo ship in Gulf of Oman for breaching Iran blockade",
     "summary": "CENTCOM said a US military aircraft struck and disabled the Panama-flagged commercial vessel M/V Ken in the Gulf of Oman on 22 December after it left Bandar Abbas and repeatedly evaded US forces attempting to enforce the naval blockade on Iran. No crew injuries were reported. CENTCOM said US forces have redirected 175 commercial vessels and disabled eight since the blockade began in July, underscoring continued enforcement risk for shipping transiting the Strait of Hormuz and Gulf of Oman.",
     "severity": "high",
-    "regions": ["Strait of Hormuz", "Gulf of Oman"],
-    "routes": ["Middle East Gulf"],
-    "commodities": ["oil and gas", "general cargo"],
-    "tags": ["security", "war-risk", "sanctions"],
+    "regions": [
+      "Strait of Hormuz",
+      "Gulf of Oman"
+    ],
+    "routes": [
+      "Middle East Gulf"
+    ],
+    "commodities": [
+      "oil and gas",
+      "general cargo"
+    ],
+    "tags": [
+      "security",
+      "war-risk",
+      "sanctions"
+    ],
     "sources": [
-      { "title": "Stars and Stripes: US aircraft disables vessel attempting to breach naval blockade, CENTCOM says", "url": "https://www.stripes.com/theaters/middle_east/2026-12-22/centcom-forces-disable-vessel-gulf-of-oman-23835307.html" }
+      {
+        "title": "Stars and Stripes: US aircraft disables vessel attempting to breach naval blockade, CENTCOM says",
+        "url": "https://www.stripes.com/theaters/middle_east/2026-12-22/centcom-forces-disable-vessel-gulf-of-oman-23835307.html"
+      }
     ],
     "checked": "2026-12-30"
   },
@@ -175,14 +355,93 @@
     "headline": "US strikes Cuba's Havana naval shipyard, opening a new Caribbean war-risk front as tankers reroute",
     "summary": "US F-35s struck a military facility and naval shipyard in Havana on 28 December, which Cuba said injured one person and prompted it to sever diplomatic relations with Washington and request emergency UN sessions; Trump warned of a far stronger response to any Cuban retaliation. Dry-bulk brokers reported no broad market disruption as of 30 December, but at least two US Gulf-bound LNG carriers diverted around the Florida Straits as a precaution.",
     "severity": "high",
-    "regions": ["Caribbean", "Cuba", "United States"],
-    "routes": ["Intra-Americas", "US Gulf Coast"],
-    "commodities": ["oil and gas", "LNG", "general cargo"],
-    "tags": ["security", "war-risk", "sanctions"],
+    "regions": [
+      "Caribbean",
+      "Cuba",
+      "United States"
+    ],
+    "routes": [
+      "Intra-Americas",
+      "US Gulf Coast"
+    ],
+    "commodities": [
+      "oil and gas",
+      "LNG",
+      "general cargo"
+    ],
+    "tags": [
+      "security",
+      "war-risk",
+      "sanctions"
+    ],
     "sources": [
-      { "title": "Al Jazeera: US launches strike against Cuba, Trump says", "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba" },
-      { "title": "S&P Global: Cuba tensions have yet to move dry-bulk freight markets", "url": "https://www.spglobal.com/energy/en/news-research/latest-news/shipping/123026-cuba-tensions-have-yet-to-move-dry-bulk-freight-markets" }
+      {
+        "title": "Al Jazeera: US launches strike against Cuba, Trump says",
+        "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+      },
+      {
+        "title": "S&P Global: Cuba tensions have yet to move dry-bulk freight markets",
+        "url": "https://www.spglobal.com/energy/en/news-research/latest-news/shipping/123026-cuba-tensions-have-yet-to-move-dry-bulk-freight-markets"
+      }
     ],
     "checked": "2026-12-31"
+  },
+  {
+    "slug": "gulf-hormuz-incidents-pass-250-december-2026",
+    "date": "2026-12-24",
+    "headline": "Christmas Eve tanker attack pushes confirmed Gulf shipping incidents past 250 since March",
+    "summary": "A Christmas Eve strike on the Nicaragua-flagged tanker Al Tarf in the Gulf of Oman killed two seafarers and injured three, one of six attacks the Joint Maritime Information Center logged that week, bringing confirmed vessel-related security incidents since 1 March to 251. The IMO counted 184 confirmed maritime incidents and 32 seafarer fatalities as of 26 December, with Strait of Hormuz transits running at roughly a third of pre-war levels and about 149 vessels holding at anchorages east of the strait.",
+    "severity": "high",
+    "regions": [
+      "Gulf of Oman",
+      "Strait of Hormuz"
+    ],
+    "routes": [
+      "Middle East Gulf"
+    ],
+    "commodities": [
+      "oil and gas",
+      "general cargo"
+    ],
+    "tags": [
+      "security",
+      "war-risk"
+    ],
+    "sources": [
+      {
+        "title": "gCaptain: Deadly Christmas Attacks on Shipping Push Gulf Maritime Crisis Past 250 Incidents",
+        "url": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/"
+      }
+    ],
+    "checked": "2027-01-01"
+  },
+  {
+    "slug": "qatarenergy-cuts-petronet-2027-lng-supply-december-2026",
+    "date": "2026-12-14",
+    "headline": "QatarEnergy cuts Petronet's 2027 LNG supply by a third as Hormuz force majeure persists",
+    "summary": "Petronet LNG, India's top gas importer, said QatarEnergy's 2027 Annual Delivery Program cuts its Annual Contract Quantity by a third, to about 5 million tonnes from a contracted 7.5 million, citing damage to Qatari production facilities. The force majeure Qatar declared in March over Strait of Hormuz disruption continues, and Petronet has passed the shortfall on to offtakers BPCL, GAIL and IOC while offering extra unloading slots and regasification capacity to soften the impact.",
+    "severity": "medium",
+    "regions": [
+      "Qatar",
+      "India",
+      "Strait of Hormuz"
+    ],
+    "routes": [
+      "Middle East Gulf"
+    ],
+    "commodities": [
+      "LNG"
+    ],
+    "tags": [
+      "capacity",
+      "war-risk"
+    ],
+    "sources": [
+      {
+        "title": "Petroleum Gas Journal: QatarEnergy Cuts Petronet's 2027 LNG Supply by a Third",
+        "url": "https://pgjonline.com/news/2026/december/25-million-metric-tons-qatarenergy-cuts-petronets-2027-lng-supply-by-a-third"
+      }
+    ],
+    "checked": "2027-01-01"
   }
 ]
